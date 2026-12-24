@@ -1,0 +1,7 @@
+Date,Description,Amount,Category,Status,Balance
+2026-11-02,BIG,"-1,234.56",Transfers,Posted,1
+2026-11-02,BIGGER,"12,345,678.90",Transfers,Posted,1
+2026-11-03,SMALL,-0.05,Fees,Posted,1
+2026-11-03,ZERO,0.00,Adjustments,Posted,1
+2026-11-04,BACK,"1,234.56",Transfers,Posted,1
+2026-11-04,UNDO,0.05,Refunds,Posted,1

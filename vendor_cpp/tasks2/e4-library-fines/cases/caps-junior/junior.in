@@ -1,0 +1,6 @@
+REPORT 2027-03-31
+HOLIDAY 2026-11-26
+LOAN card=J2401 item=B43 out=2026-11-02 cost=60.00
+LOAN card=J2402 item=B44 out=2026-11-02 cost=3.33
+LOAN card=J2403 item=B45 out=2026-11-02 cost=40.00 back=2026-12-22
+LOAN card=J2403 item=B46 out=2026-11-02 cost=40.00 back=2026-12-04

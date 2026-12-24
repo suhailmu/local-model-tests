@@ -1,0 +1,10 @@
+REPORT 2026-12-31
+# loans
+LOAN card=A2603 item=B72 out=2026-11-04 cost=40.00 back=2026-12-15
+HOLIDAY 2026-12-01
+
+LOAN card=A2604 item=B73 out=2026-11-03 cost=40.00 back=2026-12-02
+HOLIDAY 2026-11-25
+# trailing comment
+HOLIDAY 2026-12-01
+

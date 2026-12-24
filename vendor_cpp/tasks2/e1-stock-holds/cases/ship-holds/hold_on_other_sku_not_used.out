@@ -1,0 +1,9 @@
+HELD O-1 S-3 5
+HELD O-2 S-4 5
+REJECT O-1 S-4 short 1
+REJECT O-2 S-3 short 1
+SHIP O-1 S-3 A:5
+SHIP O-2 S-4 A:3
+S-4 2 held 2
+  A 2
+END

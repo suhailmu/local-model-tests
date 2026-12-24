@@ -1,0 +1,268 @@
+[
+ {
+  "id": "puzzle0",
+  "kind": "puzzle",
+  "q": "Five researchers (Ana, Bo, Cleo, Dev, Eli) give one talk each, in slots 1 to 5. Each presents a different study type (RCT, cohort, case series, meta-analysis, registry) on a different disease (asthma, sepsis, lupus, gout, stroke).\n- Ana does not present the case series.\n- Ana presents before Dev.\n- The person presenting the meta-analysis speaks before the person who studies lupus.\n- Exactly 1 talks come between Bo's talk and the asthma talk.\n- Dev presents after Cleo.\n- Exactly 0 talks come between Eli's talk and the stroke talk.\n- The RCT is not about asthma.\n- Bo does not present the meta-analysis.\n- The RCT is not about gout.\n- Exactly 2 talks come between Dev's talk and the asthma talk.\n- Bo does not present the cohort.\n- Exactly 1 talks come between Ana's talk and the lupus talk.\n- Eli does not study lupus.\n- Eli does not present the RCT.\n- The person presenting the cohort speaks before the person who studies sepsis.\n- Bo does not present the registry.\n- The person presenting the case series speaks before the person who studies sepsis.\n- Bo and Cleo present back to back.\n- The case series is not about stroke.\n- Ana does not present the cohort.\n- Exactly 0 talks come between Bo's talk and the gout talk.\n- Bo does not present the RCT.\n- Exactly 2 talks come between Cleo's talk and the sepsis talk.\nWork out the full schedule. End with one line in exactly this form, slots in order 1 to 5:\nANSWER: name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease",
+  "a": "Ana/meta-analysis/asthma; Cleo/cohort/gout; Bo/case series/lupus; Dev/RCT/stroke; Eli/registry/sepsis",
+  "n_clues": 23
+ },
+ {
+  "id": "puzzle1",
+  "kind": "puzzle",
+  "q": "Five researchers (Ana, Bo, Cleo, Dev, Eli) give one talk each, in slots 1 to 5. Each presents a different study type (RCT, cohort, case series, meta-analysis, registry) on a different disease (asthma, sepsis, lupus, gout, stroke).\n- The meta-analysis is not about asthma.\n- The meta-analysis is not about stroke.\n- The person presenting the cohort speaks after the person who studies asthma.\n- Exactly 1 talks come between Eli's talk and the asthma talk.\n- The person presenting the case series speaks before the person who studies asthma.\n- Eli does not present the registry.\n- The person presenting the registry speaks after the person who studies lupus.\n- Exactly 2 talks come between Cleo's talk and the lupus talk.\n- Exactly 0 talks come between Eli's talk and the lupus talk.\n- The person presenting the meta-analysis speaks before the person who studies gout.\n- Dev does not present the registry.\n- Exactly 2 talks come between Eli's talk and the sepsis talk.\n- Exactly 3 talks come between Cleo's talk and the stroke talk.\n- Ana and Eli present back to back.\n- The cohort is not about stroke.\n- The case series is not about sepsis.\n- The person presenting the RCT speaks after the person who studies asthma.\n- The RCT is not about gout.\n- Exactly 1 talks come between Dev's talk and the lupus talk.\nWork out the full schedule. End with one line in exactly this form, slots in order 1 to 5:\nANSWER: name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease",
+  "a": "Eli/case series/stroke; Ana/meta-analysis/lupus; Bo/registry/asthma; Dev/RCT/sepsis; Cleo/cohort/gout",
+  "n_clues": 19
+ },
+ {
+  "id": "puzzle2",
+  "kind": "puzzle",
+  "q": "Five researchers (Ana, Bo, Cleo, Dev, Eli) give one talk each, in slots 1 to 5. Each presents a different study type (RCT, cohort, case series, meta-analysis, registry) on a different disease (asthma, sepsis, lupus, gout, stroke).\n- Cleo and Bo present back to back.\n- The RCT is not about asthma.\n- Cleo and Ana present back to back.\n- The person presenting the cohort speaks after the person who studies stroke.\n- The person presenting the registry speaks after the person who studies stroke.\n- Exactly 0 talks come between Bo's talk and the stroke talk.\n- The person presenting the RCT speaks after the person who studies stroke.\n- The person presenting the registry speaks after the person who studies lupus.\n- Bo does not present the cohort.\n- Eli does not present the cohort.\n- Exactly 1 talks come between Eli's talk and the sepsis talk.\n- Eli and Bo present back to back.\n- The person presenting the meta-analysis speaks before the person who studies gout.\n- Exactly 1 talks come between Dev's talk and the lupus talk.\n- Exactly 2 talks come between Eli's talk and the gout talk.\n- The person presenting the case series speaks before the person who studies lupus.\n- Eli does not present the case series.\n- Eli presents before Bo.\n- The person presenting the cohort speaks after the person who studies sepsis.\nWork out the full schedule. End with one line in exactly this form, slots in order 1 to 5:\nANSWER: name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease",
+  "a": "Dev/case series/asthma; Eli/meta-analysis/stroke; Bo/RCT/lupus; Cleo/registry/sepsis; Ana/cohort/gout",
+  "n_clues": 19
+ },
+ {
+  "id": "puzzle3",
+  "kind": "puzzle",
+  "q": "Five researchers (Ana, Bo, Cleo, Dev, Eli) give one talk each, in slots 1 to 5. Each presents a different study type (RCT, cohort, case series, meta-analysis, registry) on a different disease (asthma, sepsis, lupus, gout, stroke).\n- Dev does not present the meta-analysis.\n- Bo does not present the case series.\n- Bo does not present the cohort.\n- Dev presents after Bo.\n- Bo does not present the registry.\n- The cohort is not about stroke.\n- Cleo presents before Ana.\n- Exactly 1 talks come between Eli's talk and the lupus talk.\n- The person presenting the case series speaks before the person who studies sepsis.\n- The person presenting the meta-analysis speaks before the person who studies sepsis.\n- Eli does not present the case series.\n- Exactly 0 talks come between Dev's talk and the gout talk.\n- Exactly 2 talks come between Dev's talk and the lupus talk.\n- The person presenting the RCT speaks before the person who studies gout.\n- Eli does not present the RCT.\n- Exactly 2 talks come between Ana's talk and the stroke talk.\n- The person presenting the registry speaks after the person who studies stroke.\n- Dev and Ana present back to back.\n- The person presenting the case series speaks before the person who studies gout.\n- The person presenting the meta-analysis speaks before the person who studies asthma.\n- Exactly 1 talks come between Bo's talk and the sepsis talk.\n- The person presenting the registry speaks before the person who studies gout.\n- Ana does not study stroke.\n- The person presenting the cohort speaks after the person who studies lupus.\n- The person presenting the cohort speaks after the person who studies sepsis.\n- Bo does not study stroke.\n- Bo presents before Eli.\nWork out the full schedule. End with one line in exactly this form, slots in order 1 to 5:\nANSWER: name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease",
+  "a": "Bo/meta-analysis/lupus; Cleo/case series/stroke; Eli/registry/sepsis; Dev/RCT/asthma; Ana/cohort/gout",
+  "n_clues": 27
+ },
+ {
+  "id": "puzzle4",
+  "kind": "puzzle",
+  "q": "Five researchers (Ana, Bo, Cleo, Dev, Eli) give one talk each, in slots 1 to 5. Each presents a different study type (RCT, cohort, case series, meta-analysis, registry) on a different disease (asthma, sepsis, lupus, gout, stroke).\n- The case series is not about lupus.\n- The meta-analysis is not about lupus.\n- The person presenting the meta-analysis speaks before the person who studies gout.\n- Ana presents after Bo.\n- The person presenting the meta-analysis speaks before the person who studies asthma.\n- Bo does not study asthma.\n- Exactly 0 talks come between Bo's talk and the stroke talk.\n- Exactly 0 talks come between Cleo's talk and the sepsis talk.\n- Exactly 2 talks come between Cleo's talk and the lupus talk.\n- Exactly 3 talks come between Dev's talk and the stroke talk.\n- The person presenting the case series speaks before the person who studies gout.\n- Eli and Bo present back to back.\n- The RCT is not about asthma.\n- The person presenting the RCT speaks before the person who studies asthma.\n- The person presenting the RCT speaks after the person who studies stroke.\n- Ana does not present the cohort.\n- Bo presents before Eli.\n- Dev does not study sepsis.\n- The registry is not about gout.\n- Cleo does not study lupus.\n- Eli does not present the case series.\n- Ana does not present the RCT.\n- Bo does not present the meta-analysis.\n- Bo and Cleo present back to back.\n- The registry is not about stroke.\n- Ana presents after Cleo.\nWork out the full schedule. End with one line in exactly this form, slots in order 1 to 5:\nANSWER: name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease",
+  "a": "Cleo/meta-analysis/stroke; Bo/case series/sepsis; Eli/RCT/gout; Ana/registry/lupus; Dev/cohort/asthma",
+  "n_clues": 26
+ },
+ {
+  "id": "puzzle5",
+  "kind": "puzzle",
+  "q": "Five researchers (Ana, Bo, Cleo, Dev, Eli) give one talk each, in slots 1 to 5. Each presents a different study type (RCT, cohort, case series, meta-analysis, registry) on a different disease (asthma, sepsis, lupus, gout, stroke).\n- Bo does not study sepsis.\n- The registry is not about asthma.\n- Exactly 0 talks come between Bo's talk and the asthma talk.\n- The cohort is not about sepsis.\n- Eli presents after Ana.\n- The registry is not about stroke.\n- Cleo does not present the cohort.\n- The person presenting the cohort speaks before the person who studies gout.\n- The case series is not about stroke.\n- Ana does not study asthma.\n- Eli does not present the RCT.\n- The person presenting the case series speaks before the person who studies lupus.\n- The RCT is not about gout.\n- The person presenting the meta-analysis speaks after the person who studies lupus.\n- Exactly 2 talks come between Dev's talk and the sepsis talk.\n- Cleo does not present the registry.\n- The person presenting the cohort speaks before the person who studies lupus.\n- Exactly 0 talks come between Bo's talk and the gout talk.\n- Bo and Eli present back to back.\n- Exactly 0 talks come between Dev's talk and the lupus talk.\n- Dev does not present the cohort.\n- Dev presents after Bo.\n- Cleo presents before Ana.\n- The person presenting the case series speaks before the person who studies gout.\nWork out the full schedule. End with one line in exactly this form, slots in order 1 to 5:\nANSWER: name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease",
+  "a": "Cleo/RCT/stroke; Ana/case series/sepsis; Eli/cohort/asthma; Bo/registry/lupus; Dev/meta-analysis/gout",
+  "n_clues": 24
+ },
+ {
+  "id": "puzzle6",
+  "kind": "puzzle",
+  "q": "Five researchers (Ana, Bo, Cleo, Dev, Eli) give one talk each, in slots 1 to 5. Each presents a different study type (RCT, cohort, case series, meta-analysis, registry) on a different disease (asthma, sepsis, lupus, gout, stroke).\n- Exactly 1 talks come between Dev's talk and the asthma talk.\n- The RCT is not about gout.\n- The person presenting the case series speaks after the person who studies asthma.\n- Eli does not present the RCT.\n- The case series is not about gout.\n- Exactly 2 talks come between Dev's talk and the lupus talk.\n- Bo presents after Cleo.\n- Exactly 2 talks come between Ana's talk and the stroke talk.\n- Cleo does not present the registry.\n- Cleo does not present the RCT.\n- Bo and Eli present back to back.\n- Exactly 1 talks come between Bo's talk and the gout talk.\n- Exactly 0 talks come between Eli's talk and the lupus talk.\n- The person presenting the meta-analysis speaks after the person who studies asthma.\n- The cohort is not about asthma.\n- The person presenting the case series speaks after the person who studies stroke.\n- Dev presents after Eli.\nWork out the full schedule. End with one line in exactly this form, slots in order 1 to 5:\nANSWER: name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease",
+  "a": "Cleo/cohort/stroke; Bo/RCT/lupus; Eli/registry/asthma; Ana/meta-analysis/gout; Dev/case series/sepsis",
+  "n_clues": 17
+ },
+ {
+  "id": "puzzle7",
+  "kind": "puzzle",
+  "q": "Five researchers (Ana, Bo, Cleo, Dev, Eli) give one talk each, in slots 1 to 5. Each presents a different study type (RCT, cohort, case series, meta-analysis, registry) on a different disease (asthma, sepsis, lupus, gout, stroke).\n- The person presenting the case series speaks before the person who studies stroke.\n- The registry is not about gout.\n- Eli does not present the cohort.\n- Bo does not study lupus.\n- The person presenting the registry speaks before the person who studies sepsis.\n- Bo does not study asthma.\n- The person presenting the cohort speaks after the person who studies sepsis.\n- The person presenting the registry speaks before the person who studies lupus.\n- Exactly 1 talks come between Eli's talk and the sepsis talk.\n- Exactly 2 talks come between Eli's talk and the lupus talk.\n- Exactly 2 talks come between Bo's talk and the asthma talk.\n- The RCT is not about gout.\n- The cohort is not about sepsis.\n- The person presenting the meta-analysis speaks after the person who studies stroke.\n- Exactly 0 talks come between Ana's talk and the stroke talk.\n- Exactly 0 talks come between Bo's talk and the lupus talk.\n- Eli and Ana present back to back.\n- The person presenting the RCT speaks before the person who studies lupus.\n- Cleo presents before Bo.\n- Ana presents after Eli.\nWork out the full schedule. End with one line in exactly this form, slots in order 1 to 5:\nANSWER: name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease",
+  "a": "Cleo/case series/asthma; Eli/registry/stroke; Ana/meta-analysis/gout; Bo/RCT/sepsis; Dev/cohort/lupus",
+  "n_clues": 20
+ },
+ {
+  "id": "puzzle8",
+  "kind": "puzzle",
+  "q": "Five researchers (Ana, Bo, Cleo, Dev, Eli) give one talk each, in slots 1 to 5. Each presents a different study type (RCT, cohort, case series, meta-analysis, registry) on a different disease (asthma, sepsis, lupus, gout, stroke).\n- Cleo and Dev present back to back.\n- The person presenting the registry speaks after the person who studies asthma.\n- Eli does not present the registry.\n- The meta-analysis is not about lupus.\n- Eli does not present the case series.\n- Exactly 2 talks come between Bo's talk and the sepsis talk.\n- Dev does not present the cohort.\n- Cleo does not present the cohort.\n- Exactly 1 talks come between Bo's talk and the lupus talk.\n- Bo does not present the case series.\n- Bo does not study gout.\n- Ana does not present the case series.\n- Cleo does not present the RCT.\n- Ana presents before Bo.\n- The person presenting the registry speaks after the person who studies lupus.\n- The person presenting the meta-analysis speaks before the person who studies gout.\n- Cleo does not present the registry.\n- Exactly 3 talks come between Dev's talk and the gout talk.\n- The meta-analysis is not about asthma.\n- The RCT is not about asthma.\n- Bo does not study asthma.\n- The cohort is not about stroke.\n- Ana presents after Dev.\n- The registry is not about asthma.\nWork out the full schedule. End with one line in exactly this form, slots in order 1 to 5:\nANSWER: name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease",
+  "a": "Dev/meta-analysis/sepsis; Cleo/case series/lupus; Ana/cohort/asthma; Bo/registry/stroke; Eli/RCT/gout",
+  "n_clues": 24
+ },
+ {
+  "id": "puzzle9",
+  "kind": "puzzle",
+  "q": "Five researchers (Ana, Bo, Cleo, Dev, Eli) give one talk each, in slots 1 to 5. Each presents a different study type (RCT, cohort, case series, meta-analysis, registry) on a different disease (asthma, sepsis, lupus, gout, stroke).\n- Cleo does not present the RCT.\n- Exactly 2 talks come between Ana's talk and the lupus talk.\n- Bo presents before Dev.\n- The case series is not about sepsis.\n- Exactly 3 talks come between Bo's talk and the asthma talk.\n- Bo does not study lupus.\n- Eli presents after Cleo.\n- The case series is not about stroke.\n- Eli presents before Dev.\n- The cohort is not about gout.\n- Bo does not study gout.\n- The person presenting the cohort speaks after the person who studies gout.\n- Dev and Ana present back to back.\n- The person presenting the registry speaks after the person who studies stroke.\n- Eli does not present the RCT.\n- Cleo does not study sepsis.\n- The person presenting the meta-analysis speaks before the person who studies sepsis.\n- The person presenting the RCT speaks before the person who studies gout.\n- Exactly 0 talks come between Cleo's talk and the sepsis talk.\n- Ana does not present the meta-analysis.\nWork out the full schedule. End with one line in exactly this form, slots in order 1 to 5:\nANSWER: name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease",
+  "a": "Bo/RCT/stroke; Cleo/meta-analysis/lupus; Eli/registry/sepsis; Dev/case series/gout; Ana/cohort/asthma",
+  "n_clues": 20
+ },
+ {
+  "id": "puzzle10",
+  "kind": "puzzle",
+  "q": "Five researchers (Ana, Bo, Cleo, Dev, Eli) give one talk each, in slots 1 to 5. Each presents a different study type (RCT, cohort, case series, meta-analysis, registry) on a different disease (asthma, sepsis, lupus, gout, stroke).\n- The meta-analysis is not about sepsis.\n- The person presenting the registry speaks after the person who studies lupus.\n- Exactly 2 talks come between Cleo's talk and the asthma talk.\n- Dev does not study sepsis.\n- Ana does not present the registry.\n- The case series is not about stroke.\n- Bo does not present the cohort.\n- Eli does not present the cohort.\n- The meta-analysis is not about asthma.\n- Ana presents after Cleo.\n- Exactly 1 talks come between Bo's talk and the asthma talk.\n- Cleo does not study sepsis.\n- The person presenting the cohort speaks before the person who studies sepsis.\n- Dev does not study stroke.\n- Exactly 1 talks come between Dev's talk and the lupus talk.\n- Exactly 1 talks come between Cleo's talk and the stroke talk.\n- Bo and Cleo present back to back.\n- The person presenting the cohort speaks before the person who studies gout.\n- The person presenting the RCT speaks after the person who studies gout.\nWork out the full schedule. End with one line in exactly this form, slots in order 1 to 5:\nANSWER: name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease",
+  "a": "Dev/cohort/asthma; Eli/meta-analysis/stroke; Bo/case series/lupus; Cleo/registry/gout; Ana/RCT/sepsis",
+  "n_clues": 19
+ },
+ {
+  "id": "puzzle11",
+  "kind": "puzzle",
+  "q": "Five researchers (Ana, Bo, Cleo, Dev, Eli) give one talk each, in slots 1 to 5. Each presents a different study type (RCT, cohort, case series, meta-analysis, registry) on a different disease (asthma, sepsis, lupus, gout, stroke).\n- The RCT is not about asthma.\n- Cleo does not present the registry.\n- Exactly 0 talks come between Cleo's talk and the lupus talk.\n- Exactly 1 talks come between Dev's talk and the sepsis talk.\n- The person presenting the case series speaks before the person who studies stroke.\n- The person presenting the cohort speaks before the person who studies stroke.\n- Bo does not present the RCT.\n- Exactly 2 talks come between Eli's talk and the gout talk.\n- The cohort is not about gout.\n- Ana presents before Cleo.\n- Ana does not present the cohort.\n- The person presenting the RCT speaks after the person who studies stroke.\n- The person presenting the case series speaks before the person who studies asthma.\n- The person presenting the case series speaks before the person who studies gout.\n- The case series is not about lupus.\n- Cleo presents after Eli.\n- The meta-analysis is not about sepsis.\n- Exactly 3 talks come between Cleo's talk and the sepsis talk.\n- The person presenting the cohort speaks before the person who studies lupus.\n- Exactly 0 talks come between Ana's talk and the stroke talk.\n- Eli does not present the meta-analysis.\n- Dev does not present the registry.\n- The person presenting the meta-analysis speaks before the person who studies gout.\n- Bo presents before Ana.\n- The case series is not about gout.\n- Bo does not present the registry.\nWork out the full schedule. End with one line in exactly this form, slots in order 1 to 5:\nANSWER: name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease",
+  "a": "Bo/case series/sepsis; Eli/cohort/asthma; Dev/meta-analysis/stroke; Ana/registry/lupus; Cleo/RCT/gout",
+  "n_clues": 26
+ },
+ {
+  "id": "puzzle12",
+  "kind": "puzzle",
+  "q": "Five researchers (Ana, Bo, Cleo, Dev, Eli) give one talk each, in slots 1 to 5. Each presents a different study type (RCT, cohort, case series, meta-analysis, registry) on a different disease (asthma, sepsis, lupus, gout, stroke).\n- Exactly 0 talks come between Eli's talk and the sepsis talk.\n- Dev does not present the registry.\n- Cleo and Eli present back to back.\n- The person presenting the cohort speaks after the person who studies stroke.\n- Eli presents before Cleo.\n- Dev does not present the RCT.\n- The cohort is not about asthma.\n- The cohort is not about gout.\n- Exactly 0 talks come between Dev's talk and the sepsis talk.\n- Exactly 2 talks come between Bo's talk and the lupus talk.\n- The meta-analysis is not about lupus.\n- Ana does not study asthma.\n- Exactly 2 talks come between Cleo's talk and the asthma talk.\n- The person presenting the case series speaks after the person who studies sepsis.\n- Eli does not study lupus.\n- Eli and Bo present back to back.\n- The meta-analysis is not about sepsis.\n- The person presenting the RCT speaks before the person who studies stroke.\n- Dev does not study gout.\n- Dev does not present the case series.\n- The registry is not about gout.\n- Dev presents before Ana.\n- Exactly 1 talks come between Dev's talk and the stroke talk.\n- The RCT is not about gout.\n- Ana does not study sepsis.\nWork out the full schedule. End with one line in exactly this form, slots in order 1 to 5:\nANSWER: name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease",
+  "a": "Dev/meta-analysis/asthma; Bo/RCT/sepsis; Eli/registry/stroke; Cleo/case series/gout; Ana/cohort/lupus",
+  "n_clues": 25
+ },
+ {
+  "id": "puzzle13",
+  "kind": "puzzle",
+  "q": "Five researchers (Ana, Bo, Cleo, Dev, Eli) give one talk each, in slots 1 to 5. Each presents a different study type (RCT, cohort, case series, meta-analysis, registry) on a different disease (asthma, sepsis, lupus, gout, stroke).\n- Cleo does not present the registry.\n- The person presenting the registry speaks after the person who studies gout.\n- The registry is not about stroke.\n- The meta-analysis is not about gout.\n- Exactly 1 talks come between Ana's talk and the sepsis talk.\n- Eli presents before Cleo.\n- Eli does not present the case series.\n- The cohort is not about lupus.\n- Exactly 0 talks come between Dev's talk and the sepsis talk.\n- The person presenting the cohort speaks after the person who studies stroke.\n- Dev presents before Cleo.\n- Cleo does not present the cohort.\n- The person presenting the registry speaks before the person who studies asthma.\n- Dev presents after Ana.\n- The person presenting the meta-analysis speaks before the person who studies lupus.\n- Exactly 1 talks come between Eli's talk and the gout talk.\n- Exactly 0 talks come between Cleo's talk and the asthma talk.\n- The person presenting the RCT speaks before the person who studies sepsis.\n- Exactly 0 talks come between Bo's talk and the lupus talk.\n- Exactly 0 talks come between Cleo's talk and the sepsis talk.\n- Eli does not study gout.\n- The person presenting the cohort speaks after the person who studies gout.\nWork out the full schedule. End with one line in exactly this form, slots in order 1 to 5:\nANSWER: name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease; name/study type/disease",
+  "a": "Ana/RCT/gout; Dev/meta-analysis/stroke; Eli/registry/sepsis; Cleo/case series/lupus; Bo/cohort/asthma",
+  "n_clues": 22
+ },
+ {
+  "id": "knaves14",
+  "kind": "knaves",
+  "q": "On an island, knights always tell the truth and knaves always lie. Seven islanders speak:\n- Ann: \"At least one of Gus and Ben is a knight.\"\n- Ben: \"Exactly 4 of the seven of us are knights.\"\n- Cat: \"If Ann is a knight, then Ben is a knave.\"\n- Dan: \"If Gus is a knight, then Ann is a knave.\"\n- Eve: \"If Fay is a knight, then Gus is a knave.\"\n- Fay: \"If Ann is a knight, then Cat is a knave.\"\n- Gus: \"If Ben is a knight, then Eve is a knave.\"\nWho are the knights? End with one line in exactly this form, names in alphabetical order:\nANSWER: name, name, ...",
+  "a": "Ann, Ben, Fay, Gus"
+ },
+ {
+  "id": "knaves15",
+  "kind": "knaves",
+  "q": "On an island, knights always tell the truth and knaves always lie. Seven islanders speak:\n- Ann: \"Dan is a knave.\"\n- Ben: \"Cat and Dan are the same type.\"\n- Cat: \"If Eve is a knight, then Gus is a knave.\"\n- Dan: \"Gus is a knave.\"\n- Eve: \"If Dan is a knight, then Ben is a knave.\"\n- Fay: \"Cat and Ben are the same type.\"\n- Gus: \"At least one of Cat and Eve is a knight.\"\nWho are the knights? End with one line in exactly this form, names in alphabetical order:\nANSWER: name, name, ...",
+  "a": "Ann, Ben, Eve, Gus"
+ },
+ {
+  "id": "knaves16",
+  "kind": "knaves",
+  "q": "On an island, knights always tell the truth and knaves always lie. Seven islanders speak:\n- Ann: \"Dan is a knave.\"\n- Ben: \"At least one of Gus and Ann is a knight.\"\n- Cat: \"If Eve is a knight, then Ann is a knave.\"\n- Dan: \"Eve and Ann are the same type.\"\n- Eve: \"Exactly 4 of the seven of us are knights.\"\n- Fay: \"Dan is a knave.\"\n- Gus: \"Exactly 3 of the seven of us are knights.\"\nWho are the knights? End with one line in exactly this form, names in alphabetical order:\nANSWER: name, name, ...",
+  "a": "Cat, Dan"
+ },
+ {
+  "id": "knaves17",
+  "kind": "knaves",
+  "q": "On an island, knights always tell the truth and knaves always lie. Seven islanders speak:\n- Ann: \"If Dan is a knight, then Cat is a knave.\"\n- Ben: \"Cat is a knave.\"\n- Cat: \"At least one of Fay and Eve is a knight.\"\n- Dan: \"Exactly 3 of the seven of us are knights.\"\n- Eve: \"Cat is a knave.\"\n- Fay: \"Exactly 3 of the seven of us are knights.\"\n- Gus: \"Exactly 2 of the seven of us are knights.\"\nWho are the knights? End with one line in exactly this form, names in alphabetical order:\nANSWER: name, name, ...",
+  "a": "Cat, Dan, Fay"
+ },
+ {
+  "id": "knaves18",
+  "kind": "knaves",
+  "q": "On an island, knights always tell the truth and knaves always lie. Seven islanders speak:\n- Ann: \"Fay and Eve are the same type.\"\n- Ben: \"Fay is a knave.\"\n- Cat: \"If Dan is a knight, then Ann is a knave.\"\n- Dan: \"Exactly 3 of the seven of us are knights.\"\n- Eve: \"Gus is a knave.\"\n- Fay: \"At least one of Eve and Cat is a knight.\"\n- Gus: \"Eve is a knave.\"\nWho are the knights? End with one line in exactly this form, names in alphabetical order:\nANSWER: name, name, ...",
+  "a": "Ann, Cat, Eve, Fay"
+ },
+ {
+  "id": "knaves19",
+  "kind": "knaves",
+  "q": "On an island, knights always tell the truth and knaves always lie. Seven islanders speak:\n- Ann: \"If Ben is a knight, then Cat is a knave.\"\n- Ben: \"If Gus is a knight, then Dan is a knave.\"\n- Cat: \"Exactly 4 of the seven of us are knights.\"\n- Dan: \"If Gus is a knight, then Eve is a knave.\"\n- Eve: \"Exactly 2 of the seven of us are knights.\"\n- Fay: \"Exactly 2 of the seven of us are knights.\"\n- Gus: \"Eve and Cat are the same type.\"\nWho are the knights? End with one line in exactly this form, names in alphabetical order:\nANSWER: name, name, ...",
+  "a": "Ann, Dan, Gus"
+ },
+ {
+  "id": "knaves20",
+  "kind": "knaves",
+  "q": "On an island, knights always tell the truth and knaves always lie. Seven islanders speak:\n- Ann: \"At least one of Ben and Cat is a knight.\"\n- Ben: \"Dan is a knave.\"\n- Cat: \"At least one of Eve and Fay is a knight.\"\n- Dan: \"At least one of Cat and Eve is a knight.\"\n- Eve: \"Fay and Gus are the same type.\"\n- Fay: \"Ann is a knave.\"\n- Gus: \"At least one of Ben and Eve is a knight.\"\nWho are the knights? End with one line in exactly this form, names in alphabetical order:\nANSWER: name, name, ...",
+  "a": "Ann, Ben, Gus"
+ },
+ {
+  "id": "knaves21",
+  "kind": "knaves",
+  "q": "On an island, knights always tell the truth and knaves always lie. Seven islanders speak:\n- Ann: \"At least one of Ben and Cat is a knight.\"\n- Ben: \"Exactly 5 of the seven of us are knights.\"\n- Cat: \"Exactly 2 of the seven of us are knights.\"\n- Dan: \"Fay and Eve are the same type.\"\n- Eve: \"At least one of Dan and Cat is a knight.\"\n- Fay: \"Exactly 3 of the seven of us are knights.\"\n- Gus: \"Cat and Dan are the same type.\"\nWho are the knights? End with one line in exactly this form, names in alphabetical order:\nANSWER: name, name, ...",
+  "a": "Dan, Eve, Fay"
+ },
+ {
+  "id": "knaves22",
+  "kind": "knaves",
+  "q": "On an island, knights always tell the truth and knaves always lie. Seven islanders speak:\n- Ann: \"If Ben is a knight, then Fay is a knave.\"\n- Ben: \"Exactly 5 of the seven of us are knights.\"\n- Cat: \"At least one of Eve and Fay is a knight.\"\n- Dan: \"At least one of Gus and Fay is a knight.\"\n- Eve: \"At least one of Fay and Ann is a knight.\"\n- Fay: \"Ben and Dan are the same type.\"\n- Gus: \"If Dan is a knight, then Ben is a knave.\"\nWho are the knights? End with one line in exactly this form, names in alphabetical order:\nANSWER: name, name, ...",
+  "a": "Ben, Cat, Dan, Eve, Fay"
+ },
+ {
+  "id": "knaves23",
+  "kind": "knaves",
+  "q": "On an island, knights always tell the truth and knaves always lie. Seven islanders speak:\n- Ann: \"Eve and Fay are the same type.\"\n- Ben: \"Fay is a knave.\"\n- Cat: \"If Eve is a knight, then Fay is a knave.\"\n- Dan: \"If Eve is a knight, then Cat is a knave.\"\n- Eve: \"Exactly 5 of the seven of us are knights.\"\n- Fay: \"If Eve is a knight, then Dan is a knave.\"\n- Gus: \"If Dan is a knight, then Ben is a knave.\"\nWho are the knights? End with one line in exactly this form, names in alphabetical order:\nANSWER: name, name, ...",
+  "a": "Cat, Dan, Fay, Gus"
+ },
+ {
+  "id": "knaves24",
+  "kind": "knaves",
+  "q": "On an island, knights always tell the truth and knaves always lie. Seven islanders speak:\n- Ann: \"Fay and Cat are the same type.\"\n- Ben: \"Ann and Gus are the same type.\"\n- Cat: \"Exactly 4 of the seven of us are knights.\"\n- Dan: \"If Gus is a knight, then Ann is a knave.\"\n- Eve: \"Exactly 4 of the seven of us are knights.\"\n- Fay: \"If Ben is a knight, then Cat is a knave.\"\n- Gus: \"At least one of Fay and Cat is a knight.\"\nWho are the knights? End with one line in exactly this form, names in alphabetical order:\nANSWER: name, name, ...",
+  "a": "Dan, Fay, Gus"
+ },
+ {
+  "id": "knaves25",
+  "kind": "knaves",
+  "q": "On an island, knights always tell the truth and knaves always lie. Seven islanders speak:\n- Ann: \"At least one of Gus and Dan is a knight.\"\n- Ben: \"If Cat is a knight, then Eve is a knave.\"\n- Cat: \"Exactly 2 of the seven of us are knights.\"\n- Dan: \"At least one of Cat and Eve is a knight.\"\n- Eve: \"At least one of Gus and Ann is a knight.\"\n- Fay: \"If Ann is a knight, then Gus is a knave.\"\n- Gus: \"Exactly 2 of the seven of us are knights.\"\nWho are the knights? End with one line in exactly this form, names in alphabetical order:\nANSWER: name, name, ...",
+  "a": "Ann, Ben, Dan, Eve, Fay"
+ },
+ {
+  "id": "knaves26",
+  "kind": "knaves",
+  "q": "On an island, knights always tell the truth and knaves always lie. Seven islanders speak:\n- Ann: \"Gus is a knave.\"\n- Ben: \"At least one of Eve and Cat is a knight.\"\n- Cat: \"Exactly 4 of the seven of us are knights.\"\n- Dan: \"Cat is a knave.\"\n- Eve: \"If Cat is a knight, then Gus is a knave.\"\n- Fay: \"Eve is a knave.\"\n- Gus: \"At least one of Ben and Dan is a knight.\"\nWho are the knights? End with one line in exactly this form, names in alphabetical order:\nANSWER: name, name, ...",
+  "a": "Ben, Cat, Fay, Gus"
+ },
+ {
+  "id": "knaves27",
+  "kind": "knaves",
+  "q": "On an island, knights always tell the truth and knaves always lie. Seven islanders speak:\n- Ann: \"Gus is a knave.\"\n- Ben: \"At least one of Eve and Ann is a knight.\"\n- Cat: \"Gus and Ben are the same type.\"\n- Dan: \"Fay and Gus are the same type.\"\n- Eve: \"If Ann is a knight, then Cat is a knave.\"\n- Fay: \"Ben is a knave.\"\n- Gus: \"Exactly 5 of the seven of us are knights.\"\nWho are the knights? End with one line in exactly this form, names in alphabetical order:\nANSWER: name, name, ...",
+  "a": "Ann, Ben, Dan, Eve"
+ },
+ {
+  "id": "stats28",
+  "kind": "stats",
+  "q": "A trial randomised 640 patients 1:1 to drug or placebo. In the drug arm 31 patients had an observed event and 13 dropped out; 2 of those dropouts were later found in registry follow-up to have had the event before the study ended. In the placebo arm 76 had an observed event and 23 dropped out, 4 of whom were later found to have had the event. All other dropouts were event-free. Using the intention-to-treat population and all known events, give the absolute risk reduction in percentage points (2 decimals), the number needed to treat (round up to a whole number) and the relative risk reduction in percent (1 decimal). End with one line in exactly this form:\nANSWER: ARR; NNT; RRR",
+  "a": "14.69; 7; 58.8"
+ },
+ {
+  "id": "stats29",
+  "kind": "stats",
+  "q": "A disease affects 4% of 100,000 people screened. Everyone has test A (sensitivity 78%, specificity 94%). Only people positive on test A have test B (sensitivity 90%, specificity 92%, independent of test A given disease status). A person is called positive only if both tests are positive. Give the positive predictive value of a final positive result in percent (1 decimal) and the number of diseased people the programme misses (nearest whole number). End with one line in exactly this form:\nANSWER: PPV; missed",
+  "a": "85.9; 1192"
+ },
+ {
+  "id": "stats30",
+  "kind": "stats",
+  "q": "A trial randomised 1758 patients 1:1 to drug or placebo. In the drug arm 54 patients had an observed event and 11 dropped out; 3 of those dropouts were later found in registry follow-up to have had the event before the study ended. In the placebo arm 113 had an observed event and 15 dropped out, 4 of whom were later found to have had the event. All other dropouts were event-free. Using the intention-to-treat population and all known events, give the absolute risk reduction in percentage points (2 decimals), the number needed to treat (round up to a whole number) and the relative risk reduction in percent (1 decimal). End with one line in exactly this form:\nANSWER: ARR; NNT; RRR",
+  "a": "6.83; 15; 51.3"
+ },
+ {
+  "id": "stats31",
+  "kind": "stats",
+  "q": "A disease affects 3% of 100,000 people screened. Everyone has test A (sensitivity 94%, specificity 96%). Only people positive on test A have test B (sensitivity 85%, specificity 96%, independent of test A given disease status). A person is called positive only if both tests are positive. Give the positive predictive value of a final positive result in percent (1 decimal) and the number of diseased people the programme misses (nearest whole number). End with one line in exactly this form:\nANSWER: PPV; missed",
+  "a": "93.9; 603"
+ },
+ {
+  "id": "stats32",
+  "kind": "stats",
+  "q": "A trial randomised 680 patients 1:1 to drug or placebo. In the drug arm 50 patients had an observed event and 14 dropped out; 3 of those dropouts were later found in registry follow-up to have had the event before the study ended. In the placebo arm 106 had an observed event and 26 dropped out, 4 of whom were later found to have had the event. All other dropouts were event-free. Using the intention-to-treat population and all known events, give the absolute risk reduction in percentage points (2 decimals), the number needed to treat (round up to a whole number) and the relative risk reduction in percent (1 decimal). End with one line in exactly this form:\nANSWER: ARR; NNT; RRR",
+  "a": "16.76; 6; 51.8"
+ },
+ {
+  "id": "stats33",
+  "kind": "stats",
+  "q": "A disease affects 3% of 100,000 people screened. Everyone has test A (sensitivity 70%, specificity 95%). Only people positive on test A have test B (sensitivity 80%, specificity 94%, independent of test A given disease status). A person is called positive only if both tests are positive. Give the positive predictive value of a final positive result in percent (1 decimal) and the number of diseased people the programme misses (nearest whole number). End with one line in exactly this form:\nANSWER: PPV; missed",
+  "a": "85.2; 1320"
+ },
+ {
+  "id": "stats34",
+  "kind": "stats",
+  "q": "A trial randomised 974 patients 1:1 to drug or placebo. In the drug arm 37 patients had an observed event and 18 dropped out; 2 of those dropouts were later found in registry follow-up to have had the event before the study ended. In the placebo arm 58 had an observed event and 22 dropped out, 4 of whom were later found to have had the event. All other dropouts were event-free. Using the intention-to-treat population and all known events, give the absolute risk reduction in percentage points (2 decimals), the number needed to treat (round up to a whole number) and the relative risk reduction in percent (1 decimal). End with one line in exactly this form:\nANSWER: ARR; NNT; RRR",
+  "a": "4.72; 22; 37.1"
+ },
+ {
+  "id": "stats35",
+  "kind": "stats",
+  "q": "A disease affects 8% of 100,000 people screened. Everyone has test A (sensitivity 74%, specificity 80%). Only people positive on test A have test B (sensitivity 84%, specificity 83%, independent of test A given disease status). A person is called positive only if both tests are positive. Give the positive predictive value of a final positive result in percent (1 decimal) and the number of diseased people the programme misses (nearest whole number). End with one line in exactly this form:\nANSWER: PPV; missed",
+  "a": "61.4; 3027"
+ },
+ {
+  "id": "stats36",
+  "kind": "stats",
+  "q": "A trial randomised 1194 patients 1:1 to drug or placebo. In the drug arm 20 patients had an observed event and 10 dropped out; 3 of those dropouts were later found in registry follow-up to have had the event before the study ended. In the placebo arm 75 had an observed event and 12 dropped out, 2 of whom were later found to have had the event. All other dropouts were event-free. Using the intention-to-treat population and all known events, give the absolute risk reduction in percentage points (2 decimals), the number needed to treat (round up to a whole number) and the relative risk reduction in percent (1 decimal). End with one line in exactly this form:\nANSWER: ARR; NNT; RRR",
+  "a": "9.05; 12; 70.1"
+ },
+ {
+  "id": "stats37",
+  "kind": "stats",
+  "q": "A disease affects 6% of 100,000 people screened. Everyone has test A (sensitivity 86%, specificity 76%). Only people positive on test A have test B (sensitivity 88%, specificity 70%, independent of test A given disease status). A person is called positive only if both tests are positive. Give the positive predictive value of a final positive result in percent (1 decimal) and the number of diseased people the programme misses (nearest whole number). End with one line in exactly this form:\nANSWER: PPV; missed",
+  "a": "40.2; 1459"
+ },
+ {
+  "id": "stats38",
+  "kind": "stats",
+  "q": "A trial randomised 732 patients 1:1 to drug or placebo. In the drug arm 27 patients had an observed event and 19 dropped out; 5 of those dropouts were later found in registry follow-up to have had the event before the study ended. In the placebo arm 54 had an observed event and 9 dropped out, 5 of whom were later found to have had the event. All other dropouts were event-free. Using the intention-to-treat population and all known events, give the absolute risk reduction in percentage points (2 decimals), the number needed to treat (round up to a whole number) and the relative risk reduction in percent (1 decimal). End with one line in exactly this form:\nANSWER: ARR; NNT; RRR",
+  "a": "7.38; 14; 45.8"
+ },
+ {
+  "id": "stats39",
+  "kind": "stats",
+  "q": "A disease affects 4% of 100,000 people screened. Everyone has test A (sensitivity 85%, specificity 85%). Only people positive on test A have test B (sensitivity 93%, specificity 95%, independent of test A given disease status). A person is called positive only if both tests are positive. Give the positive predictive value of a final positive result in percent (1 decimal) and the number of diseased people the programme misses (nearest whole number). End with one line in exactly this form:\nANSWER: PPV; missed",
+  "a": "81.5; 838"
+ },
+ {
+  "id": "stats40",
+  "kind": "stats",
+  "q": "A trial randomised 1612 patients 1:1 to drug or placebo. In the drug arm 20 patients had an observed event and 15 dropped out; 4 of those dropouts were later found in registry follow-up to have had the event before the study ended. In the placebo arm 74 had an observed event and 29 dropped out, 4 of whom were later found to have had the event. All other dropouts were event-free. Using the intention-to-treat population and all known events, give the absolute risk reduction in percentage points (2 decimals), the number needed to treat (round up to a whole number) and the relative risk reduction in percent (1 decimal). End with one line in exactly this form:\nANSWER: ARR; NNT; RRR",
+  "a": "6.70; 15; 69.2"
+ },
+ {
+  "id": "stats41",
+  "kind": "stats",
+  "q": "A disease affects 6% of 100,000 people screened. Everyone has test A (sensitivity 72%, specificity 75%). Only people positive on test A have test B (sensitivity 93%, specificity 70%, independent of test A given disease status). A person is called positive only if both tests are positive. Give the positive predictive value of a final positive result in percent (1 decimal) and the number of diseased people the programme misses (nearest whole number). End with one line in exactly this form:\nANSWER: PPV; missed",
+  "a": "36.3; 1982"
+ }
+]

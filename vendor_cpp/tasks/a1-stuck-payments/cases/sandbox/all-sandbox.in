@@ -1,0 +1,5 @@
+2026-12-03 10:00:00 CREATE pay=P3801 merchant=M900 amount=100 env=sandbox
+2026-12-03 10:00:01 SEND pay=P3801 try=1
+2026-12-03 10:00:10 CREATE pay=P3802 merchant=M901 amount=200 env=sandbox
+2026-12-03 10:00:11 SEND pay=P3802 try=1
+2026-12-03 11:00:00 HEARTBEAT ok

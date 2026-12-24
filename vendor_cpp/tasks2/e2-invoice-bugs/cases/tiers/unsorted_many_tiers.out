@@ -1,0 +1,12 @@
+INVOICE C-23 Juniper 2026-11
+  data 50 4.00
+  ping 9 0.18
+  TOTAL 4.18
+INVOICE C-24 Kestrel 2026-11
+  data 201 11.53
+  ping 10 0.20
+  TOTAL 11.73
+INVOICE C-25 Lumen 2026-11
+  data 20000 340.50
+  ping 250 1.70
+  TOTAL 342.20

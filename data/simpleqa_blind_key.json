@@ -1,0 +1,402 @@
+{
+ "sqa1016": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa1032": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa1049": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa1060": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa1061": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa1070": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa1176": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa1190": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa1221": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa1230": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa1254": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa1324": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa1385": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa1391": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa150": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa1731": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa1755": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa1782": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa1838": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa1929": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa1955": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa1965": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa1990": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa213": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa2250": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa2277": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa2307": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa2313": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa237": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa2382": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa2391": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa2407": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa2551": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa2570": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa2604": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa2625": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa2693": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa2783": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa2813": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa2817": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa2832": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa2849": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa285": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa2885": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa2892": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa2960": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa2966": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa299": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa3005": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa3007": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa3037": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa3066": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa308": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa3120": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa3153": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa3202": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa3228": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa3247": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa3265": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa3285": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa3317": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa3328": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa342": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa3442": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa3536": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa3547": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa3553": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa3564": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa3593": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa3597": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa3644": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa3685": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa3704": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa3814": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa3945": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa3958": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa3967": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa4063": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa4097": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa4100": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa4157": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa4165": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa4188": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa4198": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa4251": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa4291": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa455": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa466": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa5": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa589": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa669": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa687": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa69": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa692": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa693": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa761": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa815": [
+  "glimmer",
+  "qwen4"
+ ],
+ "sqa862": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa867": [
+  "qwen4",
+  "glimmer"
+ ],
+ "sqa890": [
+  "qwen4",
+  "glimmer"
+ ]
+}

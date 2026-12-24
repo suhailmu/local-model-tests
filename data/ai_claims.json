@@ -1,0 +1,218 @@
+[
+ {
+  "id": "2612.35509v1-not_stated",
+  "paper": "2612.35509v1",
+  "claim": "SRI gave fewer false positives on Qwen3-4B than on Gemma 2-2B.",
+  "label": "not_stated"
+ },
+ {
+  "id": "2612.37545v1-contradicted",
+  "paper": "2612.37545v1",
+  "claim": "On the four reasoning benchmarks, the abstract reports that Basil outperforms the diffusion models of 1.7B to 8B parameters.",
+  "label": "contradicted"
+ },
+ {
+  "id": "2612.32306v1-supported",
+  "paper": "2612.32306v1",
+  "claim": "With a planted driver, at least one of the standard retrieval methods found driver evidence less often than random selection.",
+  "label": "supported"
+ },
+ {
+  "id": "2612.37545v1-supported",
+  "paper": "2612.37545v1",
+  "claim": "Taken at the reported figures, Basil's speed at its best accuracy is less than two thirds of its speed in FP8.",
+  "label": "supported"
+ },
+ {
+  "id": "2612.37247v1-contradicted",
+  "paper": "2612.37247v1",
+  "claim": "For interval growth in UCSD, the model with the MRI crop had a lower Brier loss than the geometry model.",
+  "label": "contradicted"
+ },
+ {
+  "id": "2612.32306v1-contradicted",
+  "paper": "2612.32306v1",
+  "claim": "On the held-out corpora, Cora repeated the gain that it gave dense retrieval on the development corpus.",
+  "label": "contradicted"
+ },
+ {
+  "id": "2612.37124v1-not_stated",
+  "paper": "2612.37124v1",
+  "claim": "The 32-layer reranker gains more from the agent's query than the 12-layer reranker does.",
+  "label": "not_stated"
+ },
+ {
+  "id": "2612.28226v1-contradicted",
+  "paper": "2612.28226v1",
+  "claim": "The graph that the kernel chose had the same capture as the safest measured graph.",
+  "label": "contradicted"
+ },
+ {
+  "id": "2612.28226v1-not_stated",
+  "paper": "2612.28226v1",
+  "claim": "The kernel predicts capture equally well for models larger than 8B.",
+  "label": "not_stated"
+ },
+ {
+  "id": "2612.31446v1-supported",
+  "paper": "2612.31446v1",
+  "claim": "revive validated 74.1% of the Linux functions that were in its scope, so most of the Linux functions that it did not validate were outside its scope.",
+  "label": "supported"
+ },
+ {
+  "id": "2612.36184v1-supported",
+  "paper": "2612.36184v1",
+  "claim": "The compression reduced the total number of CLUTRR rules by less than 10%.",
+  "label": "supported"
+ },
+ {
+  "id": "2612.36500v1-supported",
+  "paper": "2612.36500v1",
+  "claim": "On PrimeVul, the strongest non-VERA baseline in the main comparison scored between 0.74 and 0.76 F1.",
+  "label": "supported"
+ },
+ {
+  "id": "2612.36500v1-contradicted",
+  "paper": "2612.36500v1",
+  "claim": "Measured in F1 points, VERA's lead over the strongest baseline in the main comparison was larger on SVEN than on PrimeVul.",
+  "label": "contradicted"
+ },
+ {
+  "id": "2612.36184v1-not_stated",
+  "paper": "2612.36184v1",
+  "claim": "CBM-Cortex is more accurate than DeepSeek-R1-Distill-Qwen-32B on two-hop questions.",
+  "label": "not_stated"
+ },
+ {
+  "id": "2612.36500v1-not_stated",
+  "paper": "2612.36500v1",
+  "claim": "On DiverseVul, VERA with Qwen-7B outperformed Vul-RAG.",
+  "label": "not_stated"
+ },
+ {
+  "id": "2612.37174v1-supported",
+  "paper": "2612.37174v1",
+  "claim": "At least one analysis found 11 significant typical-outlet differences for these 31 outlets, and most of the 11 were not significant as statements about outlets of this kind.",
+  "label": "supported"
+ },
+ {
+  "id": "2612.36344v1-not_stated",
+  "paper": "2612.36344v1",
+  "claim": "In the ALFWorld study, the configurations that gained near 10 points lost that gain on the sealed scenes.",
+  "label": "not_stated"
+ },
+ {
+  "id": "2612.35509v1-supported",
+  "paper": "2612.35509v1",
+  "claim": "On Qwen3-4B, the SRI threshold missed the SynthID watermark for more than half of the key mixtures.",
+  "label": "supported"
+ },
+ {
+  "id": "2612.36184v1-contradicted",
+  "paper": "2612.36184v1",
+  "claim": "The transfer to withheld mother combinations added fewer points of accuracy than CBM-Cortex's lead over the 32B language model on ten-hop questions.",
+  "label": "contradicted"
+ },
+ {
+  "id": "2612.37124v1-supported",
+  "paper": "2612.37124v1",
+  "claim": "In the later-hop comparison on MuSiQue, seeing the agent's query more than made up for 20 fewer layers.",
+  "label": "supported"
+ },
+ {
+  "id": "2612.28226v1-supported",
+  "paper": "2612.28226v1",
+  "claim": "For Llama-3.1-8B, the safest six-agent graph is not the densest one.",
+  "label": "supported"
+ },
+ {
+  "id": "2612.36344v1-contradicted",
+  "paper": "2612.36344v1",
+  "claim": "Without an extra assumption, SWE-bench Verified has enough repositories to pay the 15.0-bit price for a claim about new repositories.",
+  "label": "contradicted"
+ },
+ {
+  "id": "2612.37124v1-contradicted",
+  "paper": "2612.37124v1",
+  "claim": "With the linking entity masked, the 12-layer reranker still scored at least as well as the 32-layer reranker that saw the question alone.",
+  "label": "contradicted"
+ },
+ {
+  "id": "2612.35509v1-contradicted",
+  "paper": "2612.35509v1",
+  "claim": "With enough repetitions, the SRI threshold would reveal any watermark.",
+  "label": "contradicted"
+ },
+ {
+  "id": "2612.36344v1-supported",
+  "paper": "2612.36344v1",
+  "claim": "For new tasks on SWE-bench Verified, the gain that survives 15.0 bits is more than 10 points smaller than the observed gain.",
+  "label": "supported"
+ },
+ {
+  "id": "2612.37174v1-contradicted",
+  "paper": "2612.37174v1",
+  "claim": "The studentized permutation test held its level no matter how much more dispersed one group was than the other.",
+  "label": "contradicted"
+ },
+ {
+  "id": "2612.37247v1-not_stated",
+  "paper": "2612.37247v1",
+  "claim": "Second contours changed more labels for annualized growth than for interval growth.",
+  "label": "not_stated"
+ },
+ {
+  "id": "2612.37545v1-not_stated",
+  "paper": "2612.37545v1",
+  "claim": "Basil generates tokens faster than autoregressive models of its size.",
+  "label": "not_stated"
+ },
+ {
+  "id": "2612.37174v1-not_stated",
+  "paper": "2612.37174v1",
+  "claim": "The listed disinformation outlets published fewer articles than the established newsrooms.",
+  "label": "not_stated"
+ },
+ {
+  "id": "2612.36721v1-not_stated",
+  "paper": "2612.36721v1",
+  "claim": "At query distance 4, learned positions were more accurate than rotary positions.",
+  "label": "not_stated"
+ },
+ {
+  "id": "2612.36721v1-supported",
+  "paper": "2612.36721v1",
+  "claim": "On the NLGraph slice, a program that never looks at which nodes are connected could label every test item correctly.",
+  "label": "supported"
+ },
+ {
+  "id": "2612.31446v1-contradicted",
+  "paper": "2612.31446v1",
+  "claim": "On loop-free functions, revive's lead over destiva was larger than its lead over alive2.",
+  "label": "contradicted"
+ },
+ {
+  "id": "2612.37247v1-supported",
+  "paper": "2612.37247v1",
+  "claim": "In MC-RC2, the reported gain of the MRI crop over blank inputs was negative for interval growth above 20% and positive for annualized growth above 20%.",
+  "label": "supported"
+ },
+ {
+  "id": "2612.36721v1-contradicted",
+  "paper": "2612.36721v1",
+  "claim": "The authors treat the match between counts and labels on the NLGraph slice as an annotation error.",
+  "label": "contradicted"
+ },
+ {
+  "id": "2612.32306v1-not_stated",
+  "paper": "2612.32306v1",
+  "claim": "With a planted driver, Cora with dense retrieval beats Cora with BM25.",
+  "label": "not_stated"
+ },
+ {
+  "id": "2612.31446v1-not_stated",
+  "paper": "2612.31446v1",
+  "claim": "revive verifies functions faster than destiva does.",
+  "label": "not_stated"
+ }
+]

@@ -1,0 +1,5 @@
+Date,Description,Amount,Category,Status,Balance
+2026-11-02,HOUSE SALE,"9,999,999.99",Property,Posted,1
+2026-11-03,HOUSE SALE 2,"9,999,999.99",Property,Posted,1
+2026-11-04,HOUSE SALE 3,"9,999,999.99",Property,Posted,1
+2026-11-05,PURCHASE,"-8,500,000.00",Property,Posted,1

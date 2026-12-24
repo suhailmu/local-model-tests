@@ -1,0 +1,16 @@
+HELD O-1 S-2 8
+HELD O-2 S-2 10
+REJECT O-1 S-2 short 1
+S-2 20 held 18
+  A 10
+  B 10
+END
+SHIP O-1 S-2 A:10
+S-2 10 held 10
+  B 10
+END
+REJECT O-2 S-2 short 2
+SHIP O-2 S-2 B:10 C:2
+S-2 3
+  C 3
+END

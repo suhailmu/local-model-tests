@@ -1,0 +1,7 @@
+INVOICE A-1 Solo 2027-01
+  api 12345 123.45
+  TOTAL 123.45
+INVOICE A-2 Duo Ltd 2027-01
+  api 3 0.03
+  backup 80 65.00
+  TOTAL 65.03

@@ -1,0 +1,9 @@
+X0004 monthly 88365 2444 2026-08-18 2027-06-08   -> breaks: float P*(u/d)
+X0005 monthly 5683320 1856 2027-05-18 2028-06-19   -> breaks: float P*(u/d)
+X0006 monthly 64926 1770 2030-11-12 2031-06-05   -> breaks: float P/d*u
+X0007 monthly 4104328 3793 2027-07-05 2029-09-15   -> breaks: float P/d*u
+X0000 annual 7793268 2768 2027-11-06 2029-02-08   -> breaks: float A/12*(m+u/d), int32 A*(m*d+u)
+X0001 annual 7728 3836 2029-08-15 2031-02-25   -> breaks: float A/12*(m+u/d)
+X0002 annual 4197760 4100 2031-10-19 2034-02-26   -> breaks: float A/12*m + A/12*u/d, float per-part floor, int A//12 first, int per-part
+X0003 annual 36980 4896 2029-07-14 2029-11-24   -> breaks: float A/12*m + A/12*u/d, float per-part floor, int A//12 first, int per-part
+X0008 annual 7312432 2522 2027-06-20 2029-09-08   -> breaks: float per-part floor, int A//12 first, int per-part, int32 A*(m*d+u)

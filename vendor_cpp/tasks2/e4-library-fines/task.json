@@ -1,0 +1,20 @@
+{
+  "id": "e4-library-fines",
+  "title": "Library overdue fines: interacting rules from a librarian's email (closed days, grace, renewals, caps, junior cards)",
+  "kind": "inference",
+  "langs": ["cpp"],
+  "limits": {"cpp": {"time_s": 2, "mem_mb": 256}},
+  "compare": "tokens",
+  "groups": {
+    "sample": 1,
+    "due-dates": 1,
+    "counting": 1,
+    "grace": 1,
+    "renewals": 1,
+    "caps-junior": 1,
+    "totals-order": 1,
+    "noise": 1,
+    "calendar": 1,
+    "combined": 2
+  }
+}

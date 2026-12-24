@@ -1,0 +1,16 @@
+REPORT 2026-12-11
+# nightly export 2026-12-11 23:00
+LOAN card=A1001 item=B5512 out=2026-10-02 cost=24.99 back=2026-11-02
+LOAN card=A1001 item=B6620 out=2026-11-10 cost=18.50
+LOAN card=J2002 item=B7781 out=2026-10-01 cost=12.00 back=2026-11-28
+LOAN card=A1003 item=B8890 out=2026-11-05 cost=30.00 back=2026-11-30
+LOAN card=A1003 item=B8891 out=2026-11-05 cost=30.00 back=2026-12-07
+RENEW item=B6620 on=2026-11-28
+LOAN card=A1004 item=B9001 out=2026-10-14 cost=3.50 back=2026-12-10
+LOAN card=A1005 item=B9100 out=2026-11-12 cost=40.00 back=2026-12-09
+LOAN card=A1007 item=B9150 out=2026-11-09 cost=22.00 back=2026-12-03
+RENEW item=B9100 on=2026-12-04
+
+HOLIDAY 2026-11-26
+LOAN card=J2006 item=B9200 out=2026-09-01 cost=40.00
+HOLIDAY 2026-11-26

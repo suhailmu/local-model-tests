@@ -1,0 +1,569 @@
+[
+ {
+  "id": "2612.36721v1",
+  "title": "Removing Shortcuts Is Not Enough: Auditing Graph Reasoning",
+  "primary": "cs.AI",
+  "cats": [
+   "cs.AI",
+   "cs.LG"
+  ],
+  "published": "2026-12-22T10:28:11Z"
+ },
+ {
+  "id": "2612.36849v1",
+  "title": "Know-Surgery: An Agent-Ready Workbench for Knowledge Injection, Editing, and Unlearning in LLMs and VLMs",
+  "primary": "cs.AI",
+  "cats": [
+   "cs.AI"
+  ],
+  "published": "2026-12-22T11:44:27Z"
+ },
+ {
+  "id": "2612.36903v1",
+  "title": "Beyond Initial Skills: Contrast-Guided Skill Evolution for Robust Learning in LLM Agents",
+  "primary": "cs.AI",
+  "cats": [
+   "cs.AI"
+  ],
+  "published": "2026-12-22T12:19:40Z"
+ },
+ {
+  "id": "2612.36340v1",
+  "title": "One Score for All: Robust OOD Detection across Pretrained Classifiers",
+  "primary": "cs.AI",
+  "cats": [
+   "cs.AI"
+  ],
+  "published": "2026-12-22T05:58:49Z"
+ },
+ {
+  "id": "2612.37536v1",
+  "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+  "primary": "cs.AI",
+  "cats": [
+   "cs.AI"
+  ],
+  "published": "2026-12-22T17:26:59Z"
+ },
+ {
+  "id": "2612.36344v1",
+  "title": "How Much of Agent-Benchmark Progress Is Certifiable?",
+  "primary": "cs.AI",
+  "cats": [
+   "cs.AI",
+   "cs.LG"
+  ],
+  "published": "2026-12-22T06:03:14Z"
+ },
+ {
+  "id": "2612.37124v1",
+  "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
+  "primary": "cs.CL",
+  "cats": [
+   "cs.CL",
+   "cs.AI",
+   "cs.IR"
+  ],
+  "published": "2026-12-22T14:09:55Z"
+ },
+ {
+  "id": "2612.37174v1",
+  "title": "More Than Meets the Label: An Outlet-Level Framework for Estimands, Inference and Evaluation in Source-Labeled News",
+  "primary": "cs.CL",
+  "cats": [
+   "cs.CL"
+  ],
+  "published": "2026-12-22T14:32:29Z"
+ },
+ {
+  "id": "2612.37043v1",
+  "title": "Weighing the scales: Language models as judges of regulatory impact assessments",
+  "primary": "cs.CL",
+  "cats": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "published": "2026-12-22T13:34:49Z"
+ },
+ {
+  "id": "2612.36752v1",
+  "title": "Prepare to Commit: Four-State On-Policy Self-Distillation for Proactive Video Response Timing",
+  "primary": "cs.CL",
+  "cats": [
+   "cs.CL"
+  ],
+  "published": "2026-12-22T10:45:10Z"
+ },
+ {
+  "id": "2612.35509v1",
+  "title": "Signals and Limits of Black-Box Text Watermark Detection",
+  "primary": "cs.CL",
+  "cats": [
+   "cs.CL",
+   "cs.CR"
+  ],
+  "published": "2026-12-21T18:58:36Z"
+ },
+ {
+  "id": "2612.34997v1",
+  "title": "Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution",
+  "primary": "cs.CL",
+  "cats": [
+   "cs.CL"
+  ],
+  "published": "2026-12-21T15:20:07Z"
+ },
+ {
+  "id": "2612.37247v1",
+  "title": "What Do MRI Pixels Add to Vestibular Schwannoma Growth Prediction? Paired Tests of Image Content and Growth Labels",
+  "primary": "cs.CV",
+  "cats": [
+   "cs.CV"
+  ],
+  "published": "2026-12-22T15:10:58Z"
+ },
+ {
+  "id": "2612.36840v1",
+  "title": "CAPT: Cross-modal Anchored Prompt Tuning for Universal Cross-Domain Retrieval",
+  "primary": "cs.CV",
+  "cats": [
+   "cs.CV"
+  ],
+  "published": "2026-12-22T11:37:30Z"
+ },
+ {
+  "id": "2612.37752v1",
+  "title": "CoWTracker2: Motion-Aware Sparse Point Tracking by Warping",
+  "primary": "cs.CV",
+  "cats": [
+   "cs.CV"
+  ],
+  "published": "2026-12-22T18:59:56Z"
+ },
+ {
+  "id": "2612.36617v1",
+  "title": "TopTree: Generating 3D Tree Models from Aerial Images",
+  "primary": "cs.CV",
+  "cats": [
+   "cs.CV",
+   "cs.LG"
+  ],
+  "published": "2026-12-22T09:21:38Z"
+ },
+ {
+  "id": "2612.36259v1",
+  "title": "SyncTAP: Tracking Any Point from Unsynchronized Multi-View Videos",
+  "primary": "cs.CV",
+  "cats": [
+   "cs.CV"
+  ],
+  "published": "2026-12-22T04:32:32Z"
+ },
+ {
+  "id": "2612.37155v1",
+  "title": "How Many Frames Does It Take? A Multimodal Benchmark for Animal Video Re-Identification",
+  "primary": "cs.CV",
+  "cats": [
+   "cs.CV"
+  ],
+  "published": "2026-12-22T14:25:02Z"
+ },
+ {
+  "id": "2612.37641v1",
+  "title": "Unified Adversarial Discovery of Discrete and Continuous Symmetries",
+  "primary": "cs.LG",
+  "cats": [
+   "cs.LG"
+  ],
+  "published": "2026-12-22T18:17:50Z"
+ },
+ {
+  "id": "2612.36880v1",
+  "title": "Conformal Inference on the Number of Changepoints with Corrupted Observations",
+  "primary": "cs.LG",
+  "cats": [
+   "cs.LG"
+  ],
+  "published": "2026-12-22T12:03:23Z"
+ },
+ {
+  "id": "2612.36351v1",
+  "title": "Elastic Rank Allocation for Fine-Grained Quality-Latency Control in Diffusion Transformers",
+  "primary": "cs.LG",
+  "cats": [
+   "cs.LG",
+   "cs.CV"
+  ],
+  "published": "2026-12-22T06:08:23Z"
+ },
+ {
+  "id": "2612.36184v1",
+  "title": "From Rules to Concepts and Back: Learning Relational Abstractions for Multi-Hop Reasoning",
+  "primary": "cs.LG",
+  "cats": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "published": "2026-12-22T03:13:28Z"
+ },
+ {
+  "id": "2612.37545v1",
+  "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+  "primary": "cs.LG",
+  "cats": [
+   "cs.LG"
+  ],
+  "published": "2026-12-22T17:32:39Z"
+ },
+ {
+  "id": "2612.36372v1",
+  "title": "How Cut Layers and Protocols Shape the Generalization of Split Learning",
+  "primary": "cs.LG",
+  "cats": [
+   "cs.LG"
+  ],
+  "published": "2026-12-22T06:22:01Z"
+ },
+ {
+  "id": "2612.34886v1",
+  "title": "Managing Data Consistency and Uncertainty in Knowledge Representations for Robot Household Applications",
+  "primary": "cs.RO",
+  "cats": [
+   "cs.RO",
+   "cs.AI"
+  ],
+  "published": "2026-12-21T14:27:52Z"
+ },
+ {
+  "id": "2612.36161v1",
+  "title": "DexDual: Coordination-Aware and Contact-Guided Action Generation for High-DoF Bimanual Dexterous Manipulation",
+  "primary": "cs.RO",
+  "cats": [
+   "cs.RO"
+  ],
+  "published": "2026-12-22T02:56:33Z"
+ },
+ {
+  "id": "2612.35051v1",
+  "title": "Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management",
+  "primary": "cs.RO",
+  "cats": [
+   "cs.RO",
+   "cs.HC"
+  ],
+  "published": "2026-12-21T15:43:56Z"
+ },
+ {
+  "id": "2612.36163v1",
+  "title": "HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own",
+  "primary": "cs.RO",
+  "cats": [
+   "cs.RO",
+   "cs.AI"
+  ],
+  "published": "2026-12-22T02:56:44Z"
+ },
+ {
+  "id": "2612.36147v1",
+  "title": "Hydrodynamics-Aware Sim-to-Real Direct-Thruster Control for Underwater Robots under Coupled Motion and Flow Disturbances",
+  "primary": "cs.RO",
+  "cats": [
+   "cs.RO"
+  ],
+  "published": "2026-12-22T02:33:32Z"
+ },
+ {
+  "id": "2612.37657v1",
+  "title": "PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh",
+  "primary": "cs.RO",
+  "cats": [
+   "cs.RO"
+  ],
+  "published": "2026-12-22T18:25:03Z"
+ },
+ {
+  "id": "2612.32714v1",
+  "title": "Detecting Malicious Activity in the Age of Adaptive Adversaries: The Case for Invariant Evidence",
+  "primary": "cs.CR",
+  "cats": [
+   "cs.CR"
+  ],
+  "published": "2026-12-20T01:39:31Z"
+ },
+ {
+  "id": "2612.34805v1",
+  "title": "FraudZero: Taxonomy-Guided Privacy-Preserving Aggregation for Cross-Institution Fraud Reporting",
+  "primary": "cs.CR",
+  "cats": [
+   "cs.CR"
+  ],
+  "published": "2026-12-21T13:47:40Z"
+ },
+ {
+  "id": "2612.34498v2",
+  "title": "SRS: From Detection to Secret Recovery in Image Steganalysis",
+  "primary": "cs.CR",
+  "cats": [
+   "cs.CR",
+   "cs.CV"
+  ],
+  "published": "2026-12-21T10:44:00Z"
+ },
+ {
+  "id": "2612.31856v1",
+  "title": "Loose Bounds Move Bytes: Certifying Quantized KV Cache Reads",
+  "primary": "cs.CR",
+  "cats": [
+   "cs.CR",
+   "cs.CL"
+  ],
+  "published": "2026-12-19T02:41:41Z"
+ },
+ {
+  "id": "2612.37007v1",
+  "title": "S3C2 Summit 2026-02: Industry Secure Supply Chain Summit",
+  "primary": "cs.CR",
+  "cats": [
+   "cs.CR"
+  ],
+  "published": "2026-12-22T13:16:58Z"
+ },
+ {
+  "id": "2612.32266v1",
+  "title": "ARCAE: Reproducible Authenticated Image Protection with Parallel Content-Keyed Scheduling on Multicore and GPU Systems",
+  "primary": "cs.CR",
+  "cats": [
+   "cs.CR"
+  ],
+  "published": "2026-12-19T15:14:26Z"
+ },
+ {
+  "id": "2612.34037v1",
+  "title": "T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory",
+  "primary": "cs.IR",
+  "cats": [
+   "cs.IR",
+   "cs.AI"
+  ],
+  "published": "2026-12-21T05:08:48Z"
+ },
+ {
+  "id": "2612.32306v1",
+  "title": "What Passage-Level Judges Cannot See: Outcome Signals for Corpus-Level Questions",
+  "primary": "cs.IR",
+  "cats": [
+   "cs.IR",
+   "cs.CL"
+  ],
+  "published": "2026-12-19T15:40:03Z"
+ },
+ {
+  "id": "2612.28748v1",
+  "title": "Generalize or Remember? Rethinking Generative Recommendation from a Data-Centric Perspective",
+  "primary": "cs.IR",
+  "cats": [
+   "cs.IR"
+  ],
+  "published": "2026-12-17T14:13:29Z"
+ },
+ {
+  "id": "2612.30575v1",
+  "title": "GReCF: Generative Recommendation via Continuous-Space Collaborative Filtering",
+  "primary": "cs.IR",
+  "cats": [
+   "cs.IR",
+   "cs.AI"
+  ],
+  "published": "2026-12-18T11:54:03Z"
+ },
+ {
+  "id": "2612.26479v1",
+  "title": "Stochastic Generalised Second-Price Auctions",
+  "primary": "cs.IR",
+  "cats": [
+   "cs.IR",
+   "cs.LG"
+  ],
+  "published": "2026-12-16T12:34:25Z"
+ },
+ {
+  "id": "2612.37623v1",
+  "title": "BR-Tax-Law: A Test Collection for Statutory Article Retrieval in Brazilian Portuguese",
+  "primary": "cs.IR",
+  "cats": [
+   "cs.IR"
+  ],
+  "published": "2026-12-22T18:10:18Z"
+ },
+ {
+  "id": "2612.36500v1",
+  "title": "VERA: Verified Evidence Retrieval and Alignment for RAG-based Vulnerability Detection",
+  "primary": "cs.SE",
+  "cats": [
+   "cs.SE"
+  ],
+  "published": "2026-12-22T08:00:09Z"
+ },
+ {
+  "id": "2612.31446v1",
+  "title": "Interactive Translation Validation for Real-World Systems",
+  "primary": "cs.SE",
+  "cats": [
+   "cs.SE"
+  ],
+  "published": "2026-12-18T14:55:06Z"
+ },
+ {
+  "id": "2612.32520v1",
+  "title": "SERSEM++: Block-Aware Membership Inference in Code Language Models",
+  "primary": "cs.SE",
+  "cats": [
+   "cs.SE",
+   "cs.CR"
+  ],
+  "published": "2026-12-19T19:16:40Z"
+ },
+ {
+  "id": "2612.36539v1",
+  "title": "Toxicity in Open Source: Does It Hit Gaming Projects Differently?",
+  "primary": "cs.SE",
+  "cats": [
+   "cs.SE"
+  ],
+  "published": "2026-12-22T08:30:16Z"
+ },
+ {
+  "id": "2612.30917v1",
+  "title": "Beyond AI for Software Engineering: When Agent Skills Leave the Codebase",
+  "primary": "cs.SE",
+  "cats": [
+   "cs.SE",
+   "cs.AI"
+  ],
+  "published": "2026-12-18T15:01:37Z"
+ },
+ {
+  "id": "2612.32710v1",
+  "title": "An Anatomy of Agent-Specific Bugs in LLM-Based Multi-Agent Systems",
+  "primary": "cs.SE",
+  "cats": [
+   "cs.SE",
+   "cs.MA"
+  ],
+  "published": "2026-12-20T01:30:05Z"
+ },
+ {
+  "id": "2612.37514v1",
+  "title": "From Narrative to Scene: Translating Life Review Interviews into 3D Virtual Reality Design Specifications for VR Reminiscence Therapy for People with Dementia",
+  "primary": "cs.HC",
+  "cats": [
+   "cs.HC"
+  ],
+  "published": "2026-12-22T17:18:26Z"
+ },
+ {
+  "id": "2612.37122v1",
+  "title": "Tools for Thought: AI Tools for Evolving Thinking in Evolving Environments",
+  "primary": "cs.HC",
+  "cats": [
+   "cs.HC"
+  ],
+  "published": "2026-12-22T14:09:36Z"
+ },
+ {
+  "id": "2612.32562v1",
+  "title": "Framing substitution and proxy confidence: a qualitative study of medical students' LLM use during clerkships",
+  "primary": "cs.HC",
+  "cats": [
+   "cs.HC"
+  ],
+  "published": "2026-12-19T20:22:44Z"
+ },
+ {
+  "id": "2612.34785v1",
+  "title": "ClarifyVA: Uncertainty-Aware Proactive Clarification for Human-LLM Agent Collaborative Visual Analytics",
+  "primary": "cs.HC",
+  "cats": [
+   "cs.HC"
+  ],
+  "published": "2026-12-21T13:36:49Z"
+ },
+ {
+  "id": "2612.30904v1",
+  "title": "Beyond the HUD: A Multimodal Pilot Study of Player Immersion in Video Games",
+  "primary": "cs.HC",
+  "cats": [
+   "cs.HC"
+  ],
+  "published": "2026-12-18T14:55:35Z"
+ },
+ {
+  "id": "2612.33296v1",
+  "title": "Ambiguity as Interface: Deferring Commitment in Generative Authoring",
+  "primary": "cs.HC",
+  "cats": [
+   "cs.HC"
+  ],
+  "published": "2026-12-20T14:21:40Z"
+ },
+ {
+  "id": "2612.30161v1",
+  "title": "GateTree: Gated Context Sharing for Adaptive Multi-Agent Collaboration",
+  "primary": "cs.MA",
+  "cats": [
+   "cs.MA"
+  ],
+  "published": "2026-12-18T06:50:30Z"
+ },
+ {
+  "id": "2612.33081v1",
+  "title": "Information compartmentalization and decision-process modeling in a multi-agent organizational simulation",
+  "primary": "cs.MA",
+  "cats": [
+   "cs.MA"
+  ],
+  "published": "2026-12-20T09:59:10Z"
+ },
+ {
+  "id": "2612.28226v1",
+  "title": "LOKI: Debate Network Safety via Local Kernels",
+  "primary": "cs.MA",
+  "cats": [
+   "cs.MA",
+   "cs.AI"
+  ],
+  "published": "2026-12-17T09:11:52Z"
+ },
+ {
+  "id": "2612.34836v1",
+  "title": "Separating Active State from Historical Output: Memory-Aware Programming Patterns for Agent-Based Economic Models",
+  "primary": "cs.MA",
+  "cats": [
+   "cs.MA",
+   "cs.SE"
+  ],
+  "published": "2026-12-21T14:03:23Z"
+ },
+ {
+  "id": "2612.29219v1",
+  "title": "Learning to Bargain Through an Allocation-Sensitive Value Bridge",
+  "primary": "cs.MA",
+  "cats": [
+   "cs.MA",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "published": "2026-12-17T17:34:12Z"
+ },
+ {
+  "id": "2612.24593v2",
+  "title": "Guiding Social Norm Formation among LLM Agents through Agent-Based Modeling",
+  "primary": "cs.MA",
+  "cats": [
+   "cs.MA",
+   "cs.AI"
+  ],
+  "published": "2026-12-15T14:46:35Z"
+ }
+]

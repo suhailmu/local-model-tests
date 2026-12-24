@@ -1,0 +1,10 @@
+INVOICE C-1 Acme Ltd 2026-11
+  api 800 11.25
+  storage 40 0.92
+  TOTAL 12.17
+INVOICE C-2 Birch & Sons 2026-11
+  api 67 1.01
+  sms 3 0.11
+  TOTAL 1.12
+INVOICE C-3 Cobalt Labs 2026-11
+  TOTAL 0.00

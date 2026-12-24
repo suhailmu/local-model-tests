@@ -1,0 +1,10 @@
+REPORT 2026-12-31
+HOLIDAY 2026-11-26
+LOAN card=C2505 item=B54 out=2026-11-03 cost=40.00 back=2026-11-30
+LOAN card=A2506 item=B55 out=2026-11-03 cost=40.00 back=2026-11-30
+LOAN card=A2506 item=B56 out=2026-11-20 cost=40.00 back=2026-12-11
+LOAN card=J0001 item=B57 out=2026-11-03 cost=40.00 back=2026-12-03
+LOAN card=B2507 item=B58 out=2026-11-03 cost=40.00 back=2026-11-30
+LOAN card=A2508 item=B59 out=2026-11-03 cost=40.00 back=2026-11-26
+LOAN card=A2508 item=B60 out=2026-11-03 cost=40.00 back=2026-12-07
+LOAN card=A2508 item=B61 out=2026-11-03 cost=40.00 back=2026-12-07

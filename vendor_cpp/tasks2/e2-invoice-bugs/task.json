@@ -1,0 +1,16 @@
+{
+  "id": "e2-invoice-bugs",
+  "title": "Fix the usage invoicer from a bug report: tier limits sorted as text, floating-point money, idle customers dropped",
+  "kind": "bugfix",
+  "langs": ["cpp"],
+  "limits": {"cpp": {"time_s": 2, "mem_mb": 256}},
+  "compare": "exact",
+  "groups": {
+    "sample": 1,
+    "unchanged": 1,
+    "tiers": 1,
+    "rounding": 1,
+    "no-usage": 1,
+    "combined": 2
+  }
+}

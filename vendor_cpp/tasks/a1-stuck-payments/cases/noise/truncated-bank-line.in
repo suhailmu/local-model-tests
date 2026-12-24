@@ -1,0 +1,11 @@
+2026-12-03 09:00:00 CREATE pay=P5101 merchant=M120 amount=500
+2026-12-03 09:00:01 SEND pay=P5101 try=1
+2026-12-03T14:0
+----- log rotated -----
+2026-12-03 09:05:00 CREATE pay=P5102 merchant=M121 amount=600
+2026-12-03 09:05:01 SEND pay=P5102 try=1
+2026-12-03T14:06:00Z BANK pay=P5102 try=1 result=APPROVED
+2026-12-03T14:06:00Z BANK pay=P5102 try=1 result=APPROVED
+2026-12-03T14:06:00Z BANK pay=P5102 try=1 result=APPROVED
+WARN slow response from bank gateway
+2026-12-03 09:30:00 HEARTBEAT ok

@@ -1,0 +1,254 @@
+[
+ {
+  "id": "42633619-supported",
+  "pmid": "42633619",
+  "claim": "Adding incentive spirometry to cardiac rehabilitation did not significantly shorten the hospital stay.",
+  "label": "supported"
+ },
+ {
+  "id": "42633619-contradicted",
+  "pmid": "42633619",
+  "claim": "Walking distance improved after surgery compared with before surgery in both groups.",
+  "label": "contradicted"
+ },
+ {
+  "id": "42633619-not_stated",
+  "pmid": "42633619",
+  "claim": "Patients given incentive spirometry were more satisfied with their rehabilitation than patients who were not.",
+  "label": "not_stated"
+ },
+ {
+  "id": "42918761-supported",
+  "pmid": "42918761",
+  "claim": "The trial did not meet its primary endpoint.",
+  "label": "supported"
+ },
+ {
+  "id": "42918761-contradicted",
+  "pmid": "42918761",
+  "claim": "Ruxolitinib lowered platelet counts more effectively than best available therapy.",
+  "label": "contradicted"
+ },
+ {
+  "id": "42918761-not_stated",
+  "pmid": "42918761",
+  "claim": "Ruxolitinib reduced the rate of thrombotic events compared with best available therapy.",
+  "label": "not_stated"
+ },
+ {
+  "id": "42204408-supported",
+  "pmid": "42204408",
+  "claim": "Because the comparison group was a waitlist, the trial cannot attribute the benefit specifically to the mechanisms of ACT.",
+  "label": "supported"
+ },
+ {
+  "id": "42204408-contradicted",
+  "pmid": "42204408",
+  "claim": "Every participant assigned to the intervention group completed the study.",
+  "label": "contradicted"
+ },
+ {
+  "id": "42204408-not_stated",
+  "pmid": "42204408",
+  "claim": "The improvement in executive function lasted at least six months after the sessions ended.",
+  "label": "not_stated"
+ },
+ {
+  "id": "42241028-supported",
+  "pmid": "42241028",
+  "claim": "The benefit of light therapy for daytime sleepiness came from an exploratory secondary outcome.",
+  "label": "supported"
+ },
+ {
+  "id": "42241028-contradicted",
+  "pmid": "42241028",
+  "claim": "By the end of treatment, daytime sleepiness had already improved significantly more with light therapy than with placebo light.",
+  "label": "contradicted"
+ },
+ {
+  "id": "42241028-not_stated",
+  "pmid": "42241028",
+  "claim": "The placebo light was dimmer than the active light.",
+  "label": "not_stated"
+ },
+ {
+  "id": "43196450-supported",
+  "pmid": "43196450",
+  "claim": "By median, treatment finished 16 days sooner when both sessions were given in the same week.",
+  "label": "supported"
+ },
+ {
+  "id": "43196450-contradicted",
+  "pmid": "43196450",
+  "claim": "The trial enrolled all the patients it had planned to enrol.",
+  "label": "contradicted"
+ },
+ {
+  "id": "43196450-not_stated",
+  "pmid": "43196450",
+  "claim": "More than 70% of patients in each group became stone-free.",
+  "label": "not_stated"
+ },
+ {
+  "id": "42805482-supported",
+  "pmid": "42805482",
+  "claim": "About one in five patients in the whole cohort developed sepsis-associated liver dysfunction.",
+  "label": "supported"
+ },
+ {
+  "id": "42805482-contradicted",
+  "pmid": "42805482",
+  "claim": "The total number of circulating endothelial cells separated patients who later developed liver dysfunction from those who did not.",
+  "label": "contradicted"
+ },
+ {
+  "id": "42805482-not_stated",
+  "pmid": "42805482",
+  "claim": "Patients who developed liver dysfunction had higher 28-day mortality than those who did not.",
+  "label": "not_stated"
+ },
+ {
+  "id": "43030262-supported",
+  "pmid": "43030262",
+  "claim": "Most patients weighed less at discharge than at admission.",
+  "label": "supported"
+ },
+ {
+  "id": "43030262-contradicted",
+  "pmid": "43030262",
+  "claim": "The admission NRS-2002 result was significantly associated with length of stay.",
+  "label": "contradicted"
+ },
+ {
+  "id": "43030262-not_stated",
+  "pmid": "43030262",
+  "claim": "Patients who received parenteral nutrition lost less weight than those who did not.",
+  "label": "not_stated"
+ },
+ {
+  "id": "42448103-supported",
+  "pmid": "42448103",
+  "claim": "Residents needed many more repetitions of endotracheal intubation than of tourniquet application before they were likely to feel mastery.",
+  "label": "supported"
+ },
+ {
+  "id": "42448103-contradicted",
+  "pmid": "42448103",
+  "claim": "The number of procedures performed discriminated self-perceived mastery equally well for every skill.",
+  "label": "contradicted"
+ },
+ {
+  "id": "42448103-not_stated",
+  "pmid": "42448103",
+  "claim": "Residents' self-perceived mastery agreed with their instructors' ratings of their skill.",
+  "label": "not_stated"
+ },
+ {
+  "id": "41555214-supported",
+  "pmid": "41555214",
+  "claim": "After adjustment, monozygotic dichorionic twins weighed less at birth than dizygotic dichorionic twins.",
+  "label": "supported"
+ },
+ {
+  "id": "41555214-contradicted",
+  "pmid": "41555214",
+  "claim": "Ultrasound assigned chorionicity correctly in every pregnancy.",
+  "label": "contradicted"
+ },
+ {
+  "id": "41555214-not_stated",
+  "pmid": "41555214",
+  "claim": "Adding cell-free DNA zygosity testing lowered the rate of twin-to-twin transfusion syndrome.",
+  "label": "not_stated"
+ },
+ {
+  "id": "41777119-supported",
+  "pmid": "41777119",
+  "claim": "Adding nucleoside analogues to Peg-IFN gave no better HBsAg clearance than Peg-IFN alone.",
+  "label": "supported"
+ },
+ {
+  "id": "41777119-contradicted",
+  "pmid": "41777119",
+  "claim": "ALT flares were more common with combination therapy than with Peg-IFN alone.",
+  "label": "contradicted"
+ },
+ {
+  "id": "41777119-not_stated",
+  "pmid": "41777119",
+  "claim": "Combination therapy lowered the incidence of liver cancer compared with nucleoside analogues.",
+  "label": "not_stated"
+ },
+ {
+  "id": "42641306-supported",
+  "pmid": "42641306",
+  "claim": "Working memory was the only cognitive domain that improved significantly.",
+  "label": "supported"
+ },
+ {
+  "id": "42641306-contradicted",
+  "pmid": "42641306",
+  "claim": "The analysis pooled open-label as well as double-blind trials.",
+  "label": "contradicted"
+ },
+ {
+  "id": "42641306-not_stated",
+  "pmid": "42641306",
+  "claim": "Adjunctive minocycline reduced the rate of psychiatric rehospitalisation.",
+  "label": "not_stated"
+ },
+ {
+  "id": "42836441-supported",
+  "pmid": "42836441",
+  "claim": "The pain reduction with virtual reality was statistically significant but below the usual threshold for clinical importance.",
+  "label": "supported"
+ },
+ {
+  "id": "42836441-contradicted",
+  "pmid": "42836441",
+  "claim": "Virtual reality reduced functional disability significantly more than exercise did.",
+  "label": "contradicted"
+ },
+ {
+  "id": "42836441-not_stated",
+  "pmid": "42836441",
+  "claim": "Virtual reality cost more to deliver than exercise-based treatment.",
+  "label": "not_stated"
+ },
+ {
+  "id": "43121030-supported",
+  "pmid": "43121030",
+  "claim": "Laboratory reporter assays supported a regulatory effect for more than one of the highlighted variants.",
+  "label": "supported"
+ },
+ {
+  "id": "43121030-contradicted",
+  "pmid": "43121030",
+  "claim": "Enrichment of allele-specific expression in selection regions was equally strong in every population comparison.",
+  "label": "contradicted"
+ },
+ {
+  "id": "43121030-not_stated",
+  "pmid": "43121030",
+  "claim": "The haplotypes derived from yak lowered calf mortality at high altitude.",
+  "label": "not_stated"
+ },
+ {
+  "id": "43055153-supported",
+  "pmid": "43055153",
+  "claim": "The maximum likelihood framework correctly described how components of palatable mixtures were weighted, but not how reliable the judgements became.",
+  "label": "supported"
+ },
+ {
+  "id": "43055153-contradicted",
+  "pmid": "43055153",
+  "claim": "Mixtures containing citric acid followed the same reliability-weighted pattern as mixtures containing sucrose.",
+  "label": "contradicted"
+ },
+ {
+  "id": "43055153-not_stated",
+  "pmid": "43055153",
+  "claim": "Female rats weighted odor more heavily than male rats did.",
+  "label": "not_stated"
+ }
+]

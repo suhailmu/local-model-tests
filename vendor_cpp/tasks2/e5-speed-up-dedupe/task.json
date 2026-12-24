@@ -1,0 +1,18 @@
+{
+  "id": "e5-speed-up-dedupe",
+  "title": "Make a slow contact de-duplicator fast without changing its output (first-match merge order, filled-in keys)",
+  "kind": "algorithm",
+  "langs": ["cpp"],
+  "limits": {"cpp": {"time_s": 2, "mem_mb": 512}},
+  "compare": "exact",
+  "groups": {
+    "sample": 1,
+    "quirks": 1,
+    "merge-order": 1,
+    "fill-rules": 1,
+    "malformed": 1,
+    "random": 2,
+    "large": 2
+  },
+  "generated": ["large"]
+}

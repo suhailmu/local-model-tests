@@ -1,0 +1,17 @@
+{
+  "id": "e1-stock-holds",
+  "title": "Add stock holds (HOLD, RELEASE, holds in SHIP and REPORT) to an existing stock program without changing anything else",
+  "kind": "feature",
+  "langs": ["cpp"],
+  "limits": {"cpp": {"time_s": 2, "mem_mb": 256}},
+  "compare": "exact",
+  "groups": {
+    "sample": 1,
+    "old-behaviour": 2,
+    "holds": 1,
+    "ship-holds": 1,
+    "release": 1,
+    "new-errors": 1,
+    "combined": 2
+  }
+}

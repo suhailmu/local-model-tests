@@ -1,0 +1,4 @@
+REPORT 2028-03-31
+LOAN card=A2701 item=B80 out=2028-02-08 cost=40.00 back=2028-03-03
+LOAN card=A2702 item=B81 out=2028-02-01 cost=40.00 back=2028-03-06
+LOAN card=J2703 item=B82 out=2028-01-20 cost=40.00

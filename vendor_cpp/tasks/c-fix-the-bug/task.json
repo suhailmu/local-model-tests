@@ -1,0 +1,11 @@
+{
+  "id": "c-fix-the-bug",
+  "title": "Fix the daily sales report (integer overflow and a stale pointer into a vector)",
+  "kind": "bugfix",
+  "langs": ["cpp"],
+  "limits": {"cpp": {"time_s": 30.0, "mem_mb": 256}},
+  "compare": "tokens",
+  "groups": {"sample": 1, "small": 1, "overflow": 2, "invalidation": 2, "large": 2},
+  "generated": ["large"],
+  "cpp_sanitize": true
+}

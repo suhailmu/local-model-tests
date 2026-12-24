@@ -1,0 +1,11 @@
+HELD O-1 H-1 20
+HELD O-2 H-1 20
+HELD O-1 H-1 30
+REJECT HOLD O-3 H-1 short 1
+REJECT HOLD O-3 H-1 short 1
+HELD O-3 H-1 5
+REJECT HOLD O-4 H-2 short 1
+H-1 55 held 55
+  A 50
+  B 5
+END

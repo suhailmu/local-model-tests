@@ -1,0 +1,602 @@
+[
+ {
+  "id": "mmlu6050",
+  "cat": "health",
+  "a": "I"
+ },
+ {
+  "id": "mmlu6702",
+  "cat": "health",
+  "a": "E"
+ },
+ {
+  "id": "mmlu6074",
+  "cat": "health",
+  "a": "E"
+ },
+ {
+  "id": "mmlu6706",
+  "cat": "health",
+  "a": "H"
+ },
+ {
+  "id": "mmlu6463",
+  "cat": "health",
+  "a": "F"
+ },
+ {
+  "id": "mmlu6581",
+  "cat": "health",
+  "a": "A"
+ },
+ {
+  "id": "mmlu6070",
+  "cat": "health",
+  "a": "H"
+ },
+ {
+  "id": "mmlu6243",
+  "cat": "health",
+  "a": "H"
+ },
+ {
+  "id": "mmlu6245",
+  "cat": "health",
+  "a": "A"
+ },
+ {
+  "id": "mmlu6137",
+  "cat": "health",
+  "a": "D"
+ },
+ {
+  "id": "mmlu6775",
+  "cat": "health",
+  "a": "A"
+ },
+ {
+  "id": "mmlu6057",
+  "cat": "health",
+  "a": "D"
+ },
+ {
+  "id": "mmlu6203",
+  "cat": "health",
+  "a": "D"
+ },
+ {
+  "id": "mmlu6275",
+  "cat": "health",
+  "a": "A"
+ },
+ {
+  "id": "mmlu6665",
+  "cat": "health",
+  "a": "C"
+ },
+ {
+  "id": "mmlu6680",
+  "cat": "health",
+  "a": "I"
+ },
+ {
+  "id": "mmlu6521",
+  "cat": "health",
+  "a": "C"
+ },
+ {
+  "id": "mmlu6541",
+  "cat": "health",
+  "a": "D"
+ },
+ {
+  "id": "mmlu6796",
+  "cat": "health",
+  "a": "G"
+ },
+ {
+  "id": "mmlu6226",
+  "cat": "health",
+  "a": "J"
+ },
+ {
+  "id": "mmlu6637",
+  "cat": "health",
+  "a": "C"
+ },
+ {
+  "id": "mmlu6112",
+  "cat": "health",
+  "a": "C"
+ },
+ {
+  "id": "mmlu6155",
+  "cat": "health",
+  "a": "C"
+ },
+ {
+  "id": "mmlu6529",
+  "cat": "health",
+  "a": "F"
+ },
+ {
+  "id": "mmlu6451",
+  "cat": "health",
+  "a": "J"
+ },
+ {
+  "id": "mmlu6020",
+  "cat": "health",
+  "a": "A"
+ },
+ {
+  "id": "mmlu6647",
+  "cat": "health",
+  "a": "B"
+ },
+ {
+  "id": "mmlu6407",
+  "cat": "health",
+  "a": "J"
+ },
+ {
+  "id": "mmlu6527",
+  "cat": "health",
+  "a": "C"
+ },
+ {
+  "id": "mmlu6285",
+  "cat": "health",
+  "a": "I"
+ },
+ {
+  "id": "mmlu6195",
+  "cat": "health",
+  "a": "A"
+ },
+ {
+  "id": "mmlu6690",
+  "cat": "health",
+  "a": "A"
+ },
+ {
+  "id": "mmlu6076",
+  "cat": "health",
+  "a": "H"
+ },
+ {
+  "id": "mmlu6184",
+  "cat": "health",
+  "a": "E"
+ },
+ {
+  "id": "mmlu6446",
+  "cat": "health",
+  "a": "H"
+ },
+ {
+  "id": "mmlu6194",
+  "cat": "health",
+  "a": "A"
+ },
+ {
+  "id": "mmlu6692",
+  "cat": "health",
+  "a": "I"
+ },
+ {
+  "id": "mmlu6601",
+  "cat": "health",
+  "a": "I"
+ },
+ {
+  "id": "mmlu6422",
+  "cat": "health",
+  "a": "I"
+ },
+ {
+  "id": "mmlu6543",
+  "cat": "health",
+  "a": "E"
+ },
+ {
+  "id": "mmlu6153",
+  "cat": "health",
+  "a": "B"
+ },
+ {
+  "id": "mmlu6547",
+  "cat": "health",
+  "a": "B"
+ },
+ {
+  "id": "mmlu6718",
+  "cat": "health",
+  "a": "G"
+ },
+ {
+  "id": "mmlu6237",
+  "cat": "health",
+  "a": "I"
+ },
+ {
+  "id": "mmlu6596",
+  "cat": "health",
+  "a": "D"
+ },
+ {
+  "id": "mmlu3044",
+  "cat": "biology",
+  "a": "I"
+ },
+ {
+  "id": "mmlu2804",
+  "cat": "biology",
+  "a": "B"
+ },
+ {
+  "id": "mmlu3390",
+  "cat": "biology",
+  "a": "B"
+ },
+ {
+  "id": "mmlu2842",
+  "cat": "biology",
+  "a": "E"
+ },
+ {
+  "id": "mmlu3125",
+  "cat": "biology",
+  "a": "J"
+ },
+ {
+  "id": "mmlu3483",
+  "cat": "biology",
+  "a": "E"
+ },
+ {
+  "id": "mmlu2975",
+  "cat": "biology",
+  "a": "D"
+ },
+ {
+  "id": "mmlu2878",
+  "cat": "biology",
+  "a": "A"
+ },
+ {
+  "id": "mmlu3466",
+  "cat": "biology",
+  "a": "D"
+ },
+ {
+  "id": "mmlu3033",
+  "cat": "biology",
+  "a": "H"
+ },
+ {
+  "id": "mmlu3128",
+  "cat": "biology",
+  "a": "F"
+ },
+ {
+  "id": "mmlu3454",
+  "cat": "biology",
+  "a": "G"
+ },
+ {
+  "id": "mmlu2959",
+  "cat": "biology",
+  "a": "H"
+ },
+ {
+  "id": "mmlu3422",
+  "cat": "biology",
+  "a": "H"
+ },
+ {
+  "id": "mmlu3111",
+  "cat": "biology",
+  "a": "D"
+ },
+ {
+  "id": "mmlu2953",
+  "cat": "biology",
+  "a": "J"
+ },
+ {
+  "id": "mmlu2911",
+  "cat": "biology",
+  "a": "E"
+ },
+ {
+  "id": "mmlu2889",
+  "cat": "biology",
+  "a": "F"
+ },
+ {
+  "id": "mmlu3318",
+  "cat": "biology",
+  "a": "D"
+ },
+ {
+  "id": "mmlu3258",
+  "cat": "biology",
+  "a": "E"
+ },
+ {
+  "id": "mmlu3075",
+  "cat": "biology",
+  "a": "J"
+ },
+ {
+  "id": "mmlu3191",
+  "cat": "biology",
+  "a": "C"
+ },
+ {
+  "id": "mmlu3089",
+  "cat": "biology",
+  "a": "B"
+ },
+ {
+  "id": "mmlu3458",
+  "cat": "biology",
+  "a": "I"
+ },
+ {
+  "id": "mmlu3095",
+  "cat": "biology",
+  "a": "G"
+ },
+ {
+  "id": "mmlu2987",
+  "cat": "biology",
+  "a": "D"
+ },
+ {
+  "id": "mmlu3448",
+  "cat": "biology",
+  "a": "G"
+ },
+ {
+  "id": "mmlu3524",
+  "cat": "biology",
+  "a": "C"
+ },
+ {
+  "id": "mmlu3203",
+  "cat": "biology",
+  "a": "D"
+ },
+ {
+  "id": "mmlu3237",
+  "cat": "biology",
+  "a": "I"
+ },
+ {
+  "id": "mmlu3364",
+  "cat": "biology",
+  "a": "D"
+ },
+ {
+  "id": "mmlu3392",
+  "cat": "biology",
+  "a": "E"
+ },
+ {
+  "id": "mmlu3302",
+  "cat": "biology",
+  "a": "J"
+ },
+ {
+  "id": "mmlu3425",
+  "cat": "biology",
+  "a": "C"
+ },
+ {
+  "id": "mmlu2983",
+  "cat": "biology",
+  "a": "I"
+ },
+ {
+  "id": "mmlu10712",
+  "cat": "computer science",
+  "a": "E"
+ },
+ {
+  "id": "mmlu10447",
+  "cat": "computer science",
+  "a": "H"
+ },
+ {
+  "id": "mmlu10577",
+  "cat": "computer science",
+  "a": "H"
+ },
+ {
+  "id": "mmlu10552",
+  "cat": "computer science",
+  "a": "D"
+ },
+ {
+  "id": "mmlu10645",
+  "cat": "computer science",
+  "a": "F"
+ },
+ {
+  "id": "mmlu10689",
+  "cat": "computer science",
+  "a": "G"
+ },
+ {
+  "id": "mmlu10648",
+  "cat": "computer science",
+  "a": "J"
+ },
+ {
+  "id": "mmlu10406",
+  "cat": "computer science",
+  "a": "E"
+ },
+ {
+  "id": "mmlu10382",
+  "cat": "computer science",
+  "a": "B"
+ },
+ {
+  "id": "mmlu10397",
+  "cat": "computer science",
+  "a": "G"
+ },
+ {
+  "id": "mmlu10704",
+  "cat": "computer science",
+  "a": "D"
+ },
+ {
+  "id": "mmlu10699",
+  "cat": "computer science",
+  "a": "E"
+ },
+ {
+  "id": "mmlu10571",
+  "cat": "computer science",
+  "a": "H"
+ },
+ {
+  "id": "mmlu10499",
+  "cat": "computer science",
+  "a": "J"
+ },
+ {
+  "id": "mmlu10390",
+  "cat": "computer science",
+  "a": "E"
+ },
+ {
+  "id": "mmlu10767",
+  "cat": "computer science",
+  "a": "H"
+ },
+ {
+  "id": "mmlu10668",
+  "cat": "computer science",
+  "a": "A"
+ },
+ {
+  "id": "mmlu10637",
+  "cat": "computer science",
+  "a": "C"
+ },
+ {
+  "id": "mmlu10686",
+  "cat": "computer science",
+  "a": "D"
+ },
+ {
+  "id": "mmlu10650",
+  "cat": "computer science",
+  "a": "D"
+ },
+ {
+  "id": "mmlu10589",
+  "cat": "computer science",
+  "a": "A"
+ },
+ {
+  "id": "mmlu10738",
+  "cat": "computer science",
+  "a": "A"
+ },
+ {
+  "id": "mmlu10463",
+  "cat": "computer science",
+  "a": "H"
+ },
+ {
+  "id": "mmlu10732",
+  "cat": "computer science",
+  "a": "B"
+ },
+ {
+  "id": "mmlu10581",
+  "cat": "computer science",
+  "a": "H"
+ },
+ {
+  "id": "mmlu2131",
+  "cat": "psychology",
+  "a": "E"
+ },
+ {
+  "id": "mmlu2149",
+  "cat": "psychology",
+  "a": "C"
+ },
+ {
+  "id": "mmlu2738",
+  "cat": "psychology",
+  "a": "C"
+ },
+ {
+  "id": "mmlu2024",
+  "cat": "psychology",
+  "a": "G"
+ },
+ {
+  "id": "mmlu2254",
+  "cat": "psychology",
+  "a": "E"
+ },
+ {
+  "id": "mmlu2060",
+  "cat": "psychology",
+  "a": "F"
+ },
+ {
+  "id": "mmlu2706",
+  "cat": "psychology",
+  "a": "J"
+ },
+ {
+  "id": "mmlu2719",
+  "cat": "psychology",
+  "a": "D"
+ },
+ {
+  "id": "mmlu2218",
+  "cat": "psychology",
+  "a": "C"
+ },
+ {
+  "id": "mmlu2044",
+  "cat": "psychology",
+  "a": "B"
+ },
+ {
+  "id": "mmlu2754",
+  "cat": "psychology",
+  "a": "H"
+ },
+ {
+  "id": "mmlu2482",
+  "cat": "psychology",
+  "a": "I"
+ },
+ {
+  "id": "mmlu2235",
+  "cat": "psychology",
+  "a": "A"
+ },
+ {
+  "id": "mmlu2309",
+  "cat": "psychology",
+  "a": "H"
+ },
+ {
+  "id": "mmlu2683",
+  "cat": "psychology",
+  "a": "F"
+ }
+]

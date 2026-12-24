@@ -1,0 +1,18 @@
+MONTH 2026-11
+# price lists: units up to the limit at that price; * is every unit above the highest limit
+PRICE api 500 0.0150
+PRICE api 10000 0.0125
+PRICE api * 0.0100
+PRICE storage * 0.0230
+PRICE sms 1000 0.0350
+PRICE sms * 0.0300
+CUSTOMER C-1 Acme Ltd
+CUSTOMER C-2 Birch & Sons
+CUSTOMER C-3 Cobalt Labs
+USE 2026-11-02 C-1 api 600
+USE 2026-11-02 C-1 storage 40
+USE 2026-11-03 C-2 api 67
+USE 2026-11-15 C-1 api 200
+USE 2026-10-31 C-3 api 100
+USE 2026-11-20 C-2 sms 3
+USE 2026-11-21 C-9 api 50

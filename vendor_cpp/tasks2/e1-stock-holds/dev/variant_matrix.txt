@@ -1,0 +1,14 @@
+variant                            sample old-behaviou        holds   ship-holds      release   new-errors     combined   score
+oracle                               pass         pass         pass         pass         pass         pass         pass   1.00
+ship-ignores-other-holds             FAIL         pass         pass         FAIL         FAIL         pass         FAIL   0.44
+own-hold-not-used-by-ship            FAIL         pass         FAIL         FAIL         pass         pass         FAIL   0.44
+hold-not-consumed-by-ship            FAIL         pass         FAIL         FAIL         FAIL         pass         FAIL   0.33
+whole-hold-dropped-on-ship           FAIL         pass         pass         FAIL         FAIL         pass         FAIL   0.44
+short-ignores-own-hold               pass         pass         pass         FAIL         pass         pass         FAIL   0.67
+hold-replaces-not-adds               pass         pass         FAIL         pass         pass         pass         FAIL   0.67
+release-silent-when-nothing-held         FAIL         pass         FAIL         pass         FAIL         pass         FAIL   0.44
+rejected-ship-consumes-hold          pass         pass         pass         FAIL         pass         pass         FAIL   0.67
+picks-by-location-name               FAIL         FAIL         pass         pass         pass         pass         FAIL   0.44
+error-lines-skip-blank-lines         pass         FAIL         pass         pass         pass         FAIL         FAIL   0.44
+report-hides-held                    FAIL         pass         FAIL         FAIL         FAIL         pass         FAIL   0.33
+quantities-as-32-bit-int             pass         FAIL         FAIL         pass         pass         pass         pass   0.67

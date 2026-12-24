@@ -1,0 +1,7 @@
+REPORT 2026-12-03
+LOAN card=A2205 item=B97 out=2026-10-01 cost=40.00 back=2026-11-03
+LOAN card=A2205 item=B27 out=2026-11-10 cost=40.00
+LOAN card=A2206 item=B98 out=2026-10-01 cost=40.00 back=2026-11-03
+LOAN card=A2206 item=B28 out=2026-11-09 cost=40.00
+LOAN card=A2207 item=B99 out=2026-10-01 cost=40.00 back=2026-11-03
+LOAN card=A2207 item=B29 out=2026-11-11 cost=40.00

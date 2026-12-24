@@ -1,0 +1,11 @@
+variant                            sample    unchanged        tiers     rounding     no-usage     combined   score
+oracle                               pass         pass         pass         pass         pass         pass   1.00
+unfixed (the shipped program)         FAIL         pass         FAIL         FAIL         FAIL         FAIL   0.14
+tiers-and-empty-fixed-only           FAIL         pass         pass         FAIL         pass         FAIL   0.43
+tiers-and-rounding-fixed-only         FAIL         pass         pass         pass         FAIL         FAIL   0.43
+rounding-and-empty-fixed-only         FAIL         pass         FAIL         pass         pass         FAIL   0.43
+double-lines-rounded-with-llround         FAIL         pass         pass         FAIL         pass         FAIL   0.43
+exact-but-total-from-unrounded         FAIL         pass         pass         FAIL         pass         FAIL   0.43
+exact-but-each-tier-rounded          pass         pass         pass         FAIL         pass         FAIL   0.57
+exact-half-even                      FAIL         pass         pass         FAIL         pass         FAIL   0.43
+empty-means-no-customer-lines         FAIL         pass         pass         pass         FAIL         FAIL   0.43

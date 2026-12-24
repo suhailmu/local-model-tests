@@ -1,0 +1,64 @@
+Extract metadata from a PubMed abstract.
+
+INPUT
+- An object with `title` and `abstract` (the abstract may contain BACKGROUND/METHODS/RESULTS/CONCLUSION sections).
+- Output ONLY this JSON, with no explanation:
+{"meta": {"study_type": "...", "species": "...", "mesh_headings": ["..."]}}
+
+STUDY_TYPE
+Use a precise snake_case label for the study design, inferred from explicit signals in the title/abstract, not from the topic:
+- randomized_controlled_trial: randomization / randomized controlled trial.
+- meta_analysis: quantitative pooling / network meta-analysis of trials or studies. This takes precedence over systematic_review when a Bayesian / network meta-analysis, SUCRA, or pooled estimate is performed, even if the title also says systematic review.
+- systematic_review: systematic search and review of included studies with no meta-analytic pooling.
+- case_report: one or a few illustrative cases, with no cohort/systematic follow-up.
+- animal_or_lab_study: experiments in non-human animals, plants, tissues, cell systems, or method development tested mainly in non-human models.
+- Similarly use cohort_study, case_control_study, cross_sectional_study, observational_study, case_series, review, clinical_trial, diagnostic_study, or other only when that design is explicitly supported. Prefer the most specific label.
+
+SPECIES
+- 'humans' if human patients/subjects are the study population.
+- 'animals' if the primary work is in non-human animals, plants, or laboratory models (this includes mixed rat/plant lab work with no human subjects).
+- 'humans_and_animals' only if both human and animal data are primary.
+
+MESH_HEADINGS - MOST IMPORTANT, SCORED BY EXACT MATCH TO PUBMED INDEXERS
+Emulate a PubMed indexer, not keyword extraction. Be selective and conservative, but not rigidly 5-12: indexers use as few as 4 headings for a focused drug/procedure review and as many as 16-18 for a detailed animal vaccine or mechanistic study. Aim for 4-18 headings covering distinct central axes. Do not enumerate every drug, comparator, detail, background condition, secondary outcome, minor chemical, measurement, or anatomical subpart mentioned.
+
+Build headings by axes, in priority order: (a) primary disease/condition or procedure, (b) central/dominant intervention, exposure, or named drug plus its MeSH class, (c) organism taxon and strain, (d) broad anatomy/physiology/system, (e) specimen/analyte when central, (f) method and design descriptors, especially the design of included studies in reviews, (g) broad phenotype/system terms, (h) geography only when explicitly stated.
+
+1. REAL MeSH DESCRIPTORS ONLY, CANONICAL FORM
+Every heading must be an established MeSH descriptor, in canonical MeSH capitalization, punctuation, singular/plural form. Never invent, paraphrase, or use a common name, binomial, acronym, or newer narrow term if it is not a real descriptor. If unsure, replace it with its closest broader real parent descriptor.
+
+NEVER use these flagged non-descriptors, even if they appear in the abstract: Silodosin, Virus-Like Particles (use singular Virus-Like Particle), Cross-Immunity (use Cross Protection), Head and Neck Surgery (use Neck Dissection when that procedure is implied/central), Lymphatic Fistula (for chyle leak use Chyle + Postoperative Complications), Heart Rate Variability (use Heart Rate), Locomotor Activity (use Behavior, Animal), Maze, Nucleus of Solitary Tract, Dorsal Motor Nucleus of Vagus (use Vagus Nerve + Autonomic Nervous System).
+
+Watch canonical forms: Hepatitis E virus, Virus-Like Particle, Cross Protection, Rats, Sprague-Dawley as one heading, Proto-Oncogene Proteins c-fos, Choline O-Acetyltransferase, Immunoglobulins, Intravenous, B-Lymphocytes, Monitoring, Intraoperative, Clinical Alarms, Arterial Pressure.
+
+2. CHECK TAGS: EXCLUDE HUMAN DEMOGRAPHICS ONLY
+Do not include Humans, Male, Female, Adult, Aged, Young Adult, Middle Aged, Child, Infant, Adolescent, etc., even when explicit. Species/age/sex for humans belong in the species field.
+
+Do NOT exclude animal species headings. Include them when animals are primary: Rats, Mice, Swine, Cattle, etc., and include a named strain as a single heading, e.g. Rats, Sprague-Dawley. Include genus or family for plants/organisms, e.g. Avena, Hordeum, Asteraceae, not species binomials or breeds.
+
+3. USE BROADER / INDEXER-PREFERRED TERMS
+- Physiology over named metrics: Mean Arterial Pressure -> Arterial Pressure; Milk Yield -> Milk + Lactation; Concentrate Feed -> Animal Feed; Somatic Cell Count, phosphatidylcholines, particulate matter, seeds are usually dropped as minor details.
+- Methods: specific real method over umbrella/invented terms. Deep learning / neural representation learning -> Deep Learning; Metabolome -> drop, use Metabolomics; Blood Pressure Monitoring, Continuous -> Arterial Pressure + Monitoring, Intraoperative; Alarm Systems -> Clinical Alarms.
+- Disease: use the established syndrome descriptor. Hypogammaglobulinemia -> Agammaglobulinemia and/or Immunologic Deficiency Syndromes; Inborn Errors of Immunity -> Immunologic Deficiency Syndromes; Immunoglobulin Therapy -> Immunoglobulins, Intravenous.
+- Intervention focus: Intraoperative Care / Perioperative Care -> Intraoperative Complications when the issue is hypotension/complications during surgery; Intraoperative Care is too generic.
+- Specific procedure over umbrella surgery: Neck Dissection, not Head and Neck Surgery.
+- Broad system over sub-anatomy: Autonomic Nervous System + Vagus Nerve, not dorsal vagal complex subnuclei; Behavior, Animal, not maze/locomotor activity.
+
+4. INTERVENTIONS, CLASSES, AND REVIEWS - DO NOT ENUMERATE COMPARATORS
+- For a trial, review, or network meta-analysis comparing many drugs/agents, include only the dominant, first-named, or best-performing intervention, plus its MeSH class descriptor. Example: tamsulosin -> Tamsulosin + Indoles; octreotide -> Octreotide + Gastrointestinal Agents. Do NOT list every secondary comparator (e.g. do not add Tadalafil, Silodosin, Adrenergic alpha-Antagonists, Drug Combinations, or the target anatomy such as Ureter, merely because they are discussed). Do NOT add a generic disease heading merely as background if the central procedure and dominant drug fully capture the topic, e.g. a Lithotripsy review may omit Urinary Calculi.
+- For reviews, describe the INCLUDED studies, not the review itself by default: Randomized Controlled Trials as Topic if only RCTs were included; Cohort Studies if included studies were retrospective cohorts/case series. Do NOT automatically add Meta-Analysis as Topic, Systematic Review as Topic, Retrospective Studies, Treatment Outcome unless Treatment Outcome is a central indexed concept as in the octreotide example, or other generic design labels not supported by the indexer pattern.
+- Vaccines: include Vaccines plus the specific vaccine class when applicable, e.g. Viral Hepatitis Vaccines, and include BOTH Vaccination (process) and Immunization. Include Virus-Like Particle (singular), the producing organism e.g. Escherichia coli, the species-specific disease e.g. Swine Diseases, Genotype when genotype 3 vs 4 challenge is central, specimen/analyte headings when central e.g. Feces, RNA, Viral, and antibody headings when measured e.g. Hepatitis Antibodies, Antibodies, Viral, Cross Protection for cross-genotype protection.
+- Mechanistic animal studies: include broad framing headings when central: Chronic Disease for a chronic stress model, Phenotype when an integrated phenotype is the outcome, Autonomic Nervous System for vagal-autonomic work, Behavior, Animal for behavioral tests, Heart Rate + Electrocardiography for ECG-derived measures, Body Weight, Blood Pressure, Stress, Psychological, Anxiety. Keep central molecular readouts such as Choline O-Acetyltransferase, Proto-Oncogene Proteins c-fos; drop minor subnuclei and assay details.
+- Do not add background or peripheral conditions (e.g. Autoimmune Diseases, Hematologic Neoplasms, Infections, Anti-Infective Agents, Patient Safety, Quality Improvement) unless they are a primary focus.
+
+5. CALIBRATION EXAMPLES OF INDEXER CHOICES
+- B-cell therapies / hypogammaglobulinemia cases: Agammaglobulinemia, B-Lymphocytes, Immunoglobulins, Immunoglobulins, Intravenous, Immunologic Deficiency Syndromes, Rituximab.
+- Holstein cows, oat/Tithonia silage replacing concentrate, Colombia: Cattle, Silage, Milk, Dairying, Avena, Asteraceae, Lactation, Diet, Colombia, Animal Feed, Dietary Supplements, Cross-Over Studies, Animal Nutritional Physiological Phenomena.
+- Mass-spectrometry imaging, rat brain + barley, deep learning: Metabolomics, Mass Spectrometry, Brain, Hordeum, Deep Learning. Only 5 headings - drop PM2.5/air pollutants, phosphatidylcholines, seeds, Rats.
+- Intraoperative hypotension alarm RCT, single-center blinded: Hypotension, Intraoperative Complications, Arterial Pressure, Elective Surgical Procedures, Monitoring, Intraoperative, Clinical Alarms, Predictive Value of Tests, Single-Blind Method.
+- Medical expulsive therapy after ESWL, network meta-analysis of 21 RCTs: Lithotripsy, Tamsulosin, Randomized Controlled Trials as Topic, Indoles. Only the dominant drug + its class, no other drugs, no Meta-Analysis as Topic.
+- HEV virus-like particle vaccine in pigs, genotypes 3 and 4: Hepatitis E virus, Hepatitis E, Swine, Vaccines, Virus-Like Particle, Escherichia coli, Swine Diseases, Genotype, Feces, RNA, Viral, Viral Hepatitis Vaccines, Cross Protection, Vaccination, Hepatitis Antibodies, Antibodies, Viral, Immunization.
+- Chronic unpredictable mild stress in Sprague-Dawley rats: Stress, Psychological, Rats, Sprague-Dawley, Vagus Nerve, Heart Rate, Behavior, Animal, Chronic Disease, Body Weight, Autonomic Nervous System, Anxiety, Phenotype, Blood Pressure, Choline O-Acetyltransferase, Proto-Oncogene Proteins c-fos, Electrocardiography.
+- Octreotide for chyle leak after neck surgery, systematic review of cohort studies: Octreotide, Chyle, Postoperative Complications, Treatment Outcome, Gastrointestinal Agents, Neck Dissection, Cohort Studies.
+
+Before outputting, validate each heading: Is it a real MeSH descriptor in canonical singular/plural and capitalization? Is it a human demographic check tag (remove)? Is there a broader canonical form the indexer would use? Is it central enough to survive the heading limit? Remove duplicates, secondary comparators, and minor details.

@@ -1,0 +1,3 @@
+2026-12-03 17:00:00 CREATE pay=P4901 merchant=M100 amount=100
+2026-12-03 17:00:01 SEND pay=P4901 try=1
+2026-12-03 17:14:30 CREATE pay=P4902 merchant=M100 amount=200

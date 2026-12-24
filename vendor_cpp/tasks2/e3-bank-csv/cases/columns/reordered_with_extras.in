@@ -1,0 +1,4 @@
+Account,Status,Category,Reference,Amount,Date,Description,Balance
+12-34-56 1234,Posted,Groceries,"REF, 1",-45.10,2026-11-02,TESCO,"1,000.00"
+12-34-56 1234,Pending,Groceries,REF 2,-5.10,2026-11-02,TESCO,"1,000.00"
+12-34-56 1234,Posted,Fuel,,-30.00,2026-11-03,SHELL,970.00

@@ -1,0 +1,27 @@
+{
+  "id": "a1-stuck-payments",
+  "title": "Stuck payments: infer the rules from an ops lead's email and a sample log",
+  "kind": "inference",
+  "langs": [
+    "cpp"
+  ],
+  "limits": {
+    "cpp": {
+      "time_s": 2,
+      "mem_mb": 256
+    }
+  },
+  "compare": "tokens",
+  "groups": {
+    "sample": 1,
+    "retries": 1,
+    "heard-back": 1,
+    "sandbox": 1,
+    "timezone": 1,
+    "late-reply": 1,
+    "grace": 1,
+    "noise": 1,
+    "order-format": 1,
+    "combined": 2
+  }
+}

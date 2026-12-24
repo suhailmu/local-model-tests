@@ -1,0 +1,16 @@
+=== payment-service 4.2.1 started ===
+2026-12-03 08:00:00 HEARTBEAT ok
+2026-12-03 08:00:10 CREATE pay=P5001 merchant=M110 amount=1999
+2026-12-03 08:00:11 SEND pay=P5001 try=1
+java.net.SocketTimeoutException: Read timed out
+	at com.acme.pay.BankClient.send(BankClient.java:88)
+
+2026-12-03 08:01:00 CREATE pay=P5002 merchant=M111 amount=2999
+2026-12-03 08:01:01 SEND pay=P5002 try=1
+2026-12-03T13:02:00Z BANK pay=P5002 try=1 result=APPROVED
+2026-12-03T13:02:00Z BANK pay=P5002 try=1 result=APPROVED
+2026-12-03T13:03:00Z BANK pay=P4999 try=1 result=APPROVED
+2026-12-03 08:0
+2026-12-03 08:04:00 NOTIFY pay=P5002 email=sent
+=== payment-service 4.2.1 started ===
+2026-12-03 08:30:00 HEARTBEAT ok

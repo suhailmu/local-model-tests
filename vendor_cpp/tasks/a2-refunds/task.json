@@ -1,0 +1,18 @@
+{
+  "id": "a2-refunds",
+  "title": "Refunds: apply a finance lead's refund policy, including its implied consequences",
+  "kind": "inference",
+  "langs": ["cpp"],
+  "limits": {"cpp": {"time_s": 2, "mem_mb": 256}},
+  "compare": "tokens",
+  "groups": {
+    "sample": 1,
+    "month-length": 1,
+    "leap-year": 1,
+    "billing-day": 1,
+    "annual": 1,
+    "fourteen-days": 1,
+    "exact-arithmetic": 1,
+    "mixed": 1
+  }
+}

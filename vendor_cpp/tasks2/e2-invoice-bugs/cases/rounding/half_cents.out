@@ -1,0 +1,14 @@
+INVOICE C-30 Maple 2026-11
+  api 67 1.01
+  sms 1 0.00
+  TOTAL 1.01
+INVOICE C-31 Nimbus 2026-11
+  api 11 0.17
+  fax 1 0.05
+  sms 3 0.01
+  TOTAL 0.23
+INVOICE C-32 Onyx 2026-11
+  api 201 3.02
+  map 1 0.11
+  sms 7 0.02
+  TOTAL 3.15

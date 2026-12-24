@@ -1,0 +1,4997 @@
+[
+ {
+  "pmid": "43141968",
+  "title": "Wrist-Worn Mechanical Stimulation for Reducing Upper Limb Tremor in Essential Tremor: A Randomized, Crossover, Controlled Trial.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Essential Tremor",
+   "Cross-Over Studies",
+   "Double-Blind Method",
+   "Wrist",
+   "Upper Extremity",
+   "Treatment Outcome",
+   "Prospective Studies",
+   "Wearable Electronic Devices",
+   "Activities of Daily Living",
+   "Electric Stimulation Therapy"
+  ],
+  "mesh_major": [
+   "Essential Tremor",
+   "Wrist",
+   "Upper Extremity",
+   "Wearable Electronic Devices",
+   "Electric Stimulation Therapy"
+  ],
+  "registry_ids": [
+   "NCT06343285"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "indexing": "Curated",
+  "split": "train"
+ },
+ {
+  "pmid": "41942010",
+  "title": "The effects of a peer-led, online self-management program for adult atopic dermatitis: A multi-center randomized controlled trial.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Dermatitis, Atopic",
+   "Peer Group",
+   "Self-Management",
+   "Patient Education as Topic",
+   "Severity of Illness Index",
+   "Treatment Outcome",
+   "Medication Adherence",
+   "Single-Blind Method"
+  ],
+  "mesh_major": [
+   "Dermatitis, Atopic",
+   "Peer Group",
+   "Self-Management",
+   "Patient Education as Topic"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Multicenter Study"
+  ],
+  "indexing": "Curated",
+  "split": "train"
+ },
+ {
+  "pmid": "43106319",
+  "title": "Coblation-assisted dilatation versus modified Maddern procedure in subglottic stenosis.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Laryngostenosis",
+   "Dilatation",
+   "Tracheal Stenosis",
+   "Treatment Outcome",
+   "Stents",
+   "Tracheostomy Decannulation",
+   "Dyspnea"
+  ],
+  "mesh_major": [
+   "Laryngostenosis",
+   "Dilatation",
+   "Tracheal Stenosis"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Comparative Study"
+  ],
+  "indexing": "Automated",
+  "split": "train"
+ },
+ {
+  "pmid": "42617035",
+  "title": "Hypotension Prediction Index versus Mean Arterial Pressure Alarm for Preventing Intraoperative Hypotension in Elective Noncardiac Surgery: A Randomized Controlled Trial.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Hypotension",
+   "Intraoperative Complications",
+   "Arterial Pressure",
+   "Elective Surgical Procedures",
+   "Monitoring, Intraoperative",
+   "Clinical Alarms",
+   "Predictive Value of Tests",
+   "Single-Blind Method"
+  ],
+  "mesh_major": [
+   "Hypotension",
+   "Intraoperative Complications",
+   "Arterial Pressure",
+   "Elective Surgical Procedures",
+   "Monitoring, Intraoperative",
+   "Clinical Alarms"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Comparative Study"
+  ],
+  "indexing": "Curated",
+  "split": "train"
+ },
+ {
+  "pmid": "43112026",
+  "title": "Festering Moxibustion is Associated with Systemic Immune Modulation in Triple-Negative Breast Cancer: An Integrated Computational and Exploratory Randomized Clinical Study.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Triple Negative Breast Neoplasms",
+   "Prognosis",
+   "Moxibustion",
+   "Cytokines",
+   "Follow-Up Studies",
+   "Biomarkers, Tumor"
+  ],
+  "mesh_major": [
+   "Triple Negative Breast Neoplasms",
+   "Moxibustion",
+   "Biomarkers, Tumor"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "indexing": "Curated",
+  "split": "train"
+ },
+ {
+  "pmid": "42898002",
+  "title": "Long-term efficacy, clinical outcomes, and safety of vimseltinib in patients with tenosynovial giant cell tumor: results from the MOTION phase 3 trial.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Giant Cell Tumor of Tendon Sheath",
+   "Double-Blind Method",
+   "Treatment Outcome",
+   "Protein Kinase Inhibitors",
+   "Pyridines"
+  ],
+  "mesh_major": [
+   "Giant Cell Tumor of Tendon Sheath",
+   "Protein Kinase Inhibitors"
+  ],
+  "registry_ids": [
+   "NCT05059262"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Clinical Trial, Phase III",
+   "Randomized Controlled Trial"
+  ],
+  "indexing": "Curated",
+  "split": "val"
+ },
+ {
+  "pmid": "42896141",
+  "title": "Characterizing Behavioral Engagement in Smartphone Cognitive Behavioral Therapy for Obsessive Compulsive Disorder: Secondary Analysis of a Randomized Controlled Trial.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Cluster Analysis",
+   "Cognitive Behavioral Therapy",
+   "Obsessive-Compulsive Disorder",
+   "Smartphone",
+   "Secondary Data Analysis"
+  ],
+  "mesh_major": [
+   "Cognitive Behavioral Therapy",
+   "Obsessive-Compulsive Disorder",
+   "Smartphone"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "indexing": "Curated",
+  "split": "val"
+ },
+ {
+  "pmid": "43016362",
+  "title": "Bladder instillation cocktail for preventing catheter-related bladder discomfort after gynecologic surgery: A randomized controlled trial.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Administration, Intravesical",
+   "Dexamethasone",
+   "Dexmedetomidine",
+   "Gynecologic Surgical Procedures",
+   "Magnesium Sulfate",
+   "Postoperative Pain",
+   "Urinary Bladder",
+   "Urinary Catheterization",
+   "Urinary Catheters"
+  ],
+  "mesh_major": [
+   "Dexamethasone",
+   "Dexmedetomidine",
+   "Gynecologic Surgical Procedures",
+   "Magnesium Sulfate",
+   "Postoperative Pain",
+   "Urinary Bladder",
+   "Urinary Catheters"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "indexing": "Curated",
+  "split": "val"
+ },
+ {
+  "pmid": "43129973",
+  "title": "Evaluating the use of an app in pleural disease - a protocol article.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Pleural Diseases",
+   "Length of Stay",
+   "Denmark",
+   "Mobile Applications",
+   "Pleural Effusion",
+   "Algorithms",
+   "Emergency Service, Hospital",
+   "Guideline Adherence",
+   "Practice Guidelines as Topic",
+   "Pneumothorax"
+  ],
+  "mesh_major": [
+   "Pleural Diseases",
+   "Mobile Applications"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial"
+  ],
+  "indexing": "Curated",
+  "split": "val"
+ },
+ {
+  "pmid": "42946676",
+  "title": "Home-based nurse-led self-management support for heart failure: a randomized controlled trial.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Heart Failure",
+   "Home Care Services",
+   "Self Care",
+   "Self-Management",
+   "Quality of Life"
+  ],
+  "mesh_major": [
+   "Heart Failure",
+   "Home Care Services",
+   "Self Care",
+   "Self-Management"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "indexing": "Curated",
+  "split": "val"
+ },
+ {
+  "pmid": "42867864",
+  "title": "Patient Navigation Plus mHealth Incentives for Linkage to OUD Care for Adults Who Also Use Methamphetamines: A Pilot Randomized Clinical Trial.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Adherence Interventions",
+   "Amphetamine-Related Disorders",
+   "Buprenorphine",
+   "Feasibility Studies",
+   "Methamphetamine",
+   "Motivation",
+   "Opiate Substitution Treatment",
+   "Opioid-Related Disorders",
+   "Patient Navigation",
+   "Pilot Projects",
+   "Telemedicine"
+  ],
+  "mesh_major": [
+   "Adherence Interventions",
+   "Amphetamine-Related Disorders",
+   "Methamphetamine",
+   "Opiate Substitution Treatment",
+   "Opioid-Related Disorders",
+   "Patient Navigation"
+  ],
+  "registry_ids": [
+   "NCT06027814"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42131933",
+  "title": "Impact of hematopoietic cell transplantation and quizartinib in patients with newly diagnosed FLT3- internal tandem duplication-negative acute myeloid leukemia: results from the QUIWI study.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Benzothiazoles",
+   "Combined Modality Therapy",
+   "Double-Blind Method",
+   "fms-Like Tyrosine Kinase 3",
+   "Gene Duplication",
+   "Hematopoietic Stem Cell Transplantation",
+   "Leukemia, Myeloid, Acute",
+   "Phenylurea Compounds",
+   "Tandem Repeat Sequences",
+   "Transplantation, Homologous",
+   "Treatment Outcome"
+  ],
+  "mesh_major": [
+   "Benzothiazoles",
+   "fms-Like Tyrosine Kinase 3",
+   "Hematopoietic Stem Cell Transplantation",
+   "Leukemia, Myeloid, Acute",
+   "Phenylurea Compounds",
+   "Tandem Repeat Sequences"
+  ],
+  "registry_ids": [
+   "NCT04107727"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Clinical Trial, Phase II",
+   "Multicenter Study"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42053118",
+  "title": "Prolotherapy versus epidural steroid injections for lumbar pain with associated leg pain: A pragmatic randomized controlled trial.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Low Back Pain",
+   "Injections, Epidural",
+   "Pain Measurement",
+   "Treatment Outcome",
+   "Prolotherapy",
+   "Glucose",
+   "Steroids",
+   "Leg"
+  ],
+  "mesh_major": [
+   "Low Back Pain",
+   "Prolotherapy",
+   "Glucose",
+   "Steroids"
+  ],
+  "registry_ids": [
+   "NCT01934868"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Pragmatic Clinical Trial",
+   "Comparative Study"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "42521921",
+  "title": "Ethical challenges in acute geriatric care and advance care planning: a nested qualitative study.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Advance Care Planning",
+   "Qualitative Research",
+   "Focus Groups",
+   "Ethical Dilemmas",
+   "Geriatrics",
+   "Frail Elderly",
+   "Attitude of Health Personnel",
+   "Personal Autonomy"
+  ],
+  "mesh_major": [
+   "Advance Care Planning",
+   "Geriatrics"
+  ],
+  "registry_ids": [
+   "NCT05681585"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42918761",
+  "title": "Firstline treatment with ruxolitinib versus best available therapy in patients with polycythemia vera: results from the randomized RuxoBEAT trial.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Polycythemia Vera",
+   "Pyrimidines",
+   "Nitriles",
+   "Pyrazoles",
+   "Janus Kinase 2",
+   "Treatment Outcome"
+  ],
+  "mesh_major": [
+   "Polycythemia Vera",
+   "Pyrazoles"
+  ],
+  "registry_ids": [
+   "NCT02577926"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Multicenter Study"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42241028",
+  "title": "Lights On or Off? The Efficacy of Light Therapy as Add-On to Cognitive Behavioural Therapy for Insomnia-A Pilot Study.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Cognitive Behavioral Therapy",
+   "Combined Modality Therapy",
+   "Cortisol Awakening Response",
+   "Phototherapy",
+   "Pilot Projects",
+   "Severity of Illness Index",
+   "Sleep Initiation and Maintenance Disorders",
+   "Treatment Outcome"
+  ],
+  "mesh_major": [
+   "Cognitive Behavioral Therapy",
+   "Phototherapy",
+   "Sleep Initiation and Maintenance Disorders"
+  ],
+  "registry_ids": [
+   "DRKS00029640"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "43044095",
+  "title": "Partial-Breast Irradiation Versus Whole-Breast Irradiation for Low-Risk Invasive Breast Carcinoma: 5-Year Results of the Multicenter, Randomized, Phase III IRMA Trial.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Breast Neoplasms",
+   "Neoplasm Recurrence, Local",
+   "Neoplasm Invasiveness",
+   "Radiotherapy, Adjuvant"
+  ],
+  "mesh_major": [
+   "Breast Neoplasms"
+  ],
+  "registry_ids": [
+   "NCT01803958"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Multicenter Study",
+   "Clinical Trial, Phase III",
+   "Randomized Controlled Trial",
+   "Comparative Study"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "42993869",
+  "title": "Effectiveness of a Multicomponent Digital Therapeutic Program on Inhaled Medication Adherence in Chronic Obstructive Pulmonary Disease: Pilot Randomized Controlled Trial.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Adherence Interventions",
+   "Administration, Inhalation",
+   "Digital Health",
+   "Medication Adherence",
+   "Pilot Projects",
+   "Prospective Studies",
+   "Pulmonary Disease, Chronic Obstructive",
+   "Remote Patient Monitoring"
+  ],
+  "mesh_major": [
+   "Adherence Interventions",
+   "Medication Adherence",
+   "Pulmonary Disease, Chronic Obstructive"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42503044",
+  "title": "Effectiveness of an Interdisciplinary Integrated Care Model on Perioperative Outcomes in Patients Undergoing Lung Cancer Surgery: A Randomized Controlled Trial.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Lung Neoplasms",
+   "Length of Stay",
+   "Quality of Life",
+   "Delivery of Health Care, Integrated",
+   "Postoperative Complications",
+   "Patient Care Team",
+   "Treatment Outcome",
+   "Perioperative Care"
+  ],
+  "mesh_major": [
+   "Lung Neoplasms",
+   "Delivery of Health Care, Integrated",
+   "Postoperative Complications",
+   "Patient Care Team"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42633619",
+  "title": "Effects of Adding Incentive Spirometry to Hospital-Based Cardiovascular Rehabilitation on Pulmonary Complications, Hospital Length of Stay, and Clinical-Functional Recovery After Cardiac Surgery: A Randomized Controlled Trial.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Cardiac Rehabilitation",
+   "Cardiac Surgical Procedures",
+   "Hand Strength",
+   "Length of Stay",
+   "Lung Diseases",
+   "Postoperative Complications",
+   "Recovery of Function",
+   "Spirometry"
+  ],
+  "mesh_major": [
+   "Cardiac Rehabilitation",
+   "Cardiac Surgical Procedures",
+   "Length of Stay",
+   "Lung Diseases",
+   "Postoperative Complications",
+   "Spirometry"
+  ],
+  "registry_ids": [
+   "RBR-8tsjf97"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "43196450",
+  "title": "Clinical outcomes after two consecutive ESWL treatments in 1 week versus two treatments 3 weeks apart: a randomised trial.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Lithotripsy",
+   "Kidney Calculi",
+   "Prospective Studies",
+   "Time Factors",
+   "Treatment Outcome"
+  ],
+  "mesh_major": [
+   "Lithotripsy",
+   "Kidney Calculi"
+  ],
+  "registry_ids": [
+   "NCT07421843"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Comparative Study"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "42204408",
+  "title": "Effects of ACT on the Executive Function and Emotional Distress of Older Adults With Subjective Cognitive Decline.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Executive Function",
+   "Acceptance and Commitment Therapy",
+   "Cognitive Dysfunction",
+   "Psychological Distress",
+   "Cross-Sectional Studies",
+   "China",
+   "Stress, Psychological"
+  ],
+  "mesh_major": [
+   "Executive Function",
+   "Acceptance and Commitment Therapy",
+   "Cognitive Dysfunction",
+   "Psychological Distress",
+   "Stress, Psychological"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "42695229",
+  "title": "Acceptability of alcohol-based hand rub during neonatal care in rural Ugandan households: a qualitative study nested within the BabyGel trial.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Uganda",
+   "Rural Population",
+   "Hand Disinfection",
+   "Qualitative Research",
+   "Anti-Infective Agents, Local",
+   "Mothers",
+   "Interviews as Topic",
+   "Family Characteristics",
+   "Patient Acceptance of Health Care",
+   "Ethanol"
+  ],
+  "mesh_major": [
+   "Hand Disinfection",
+   "Anti-Infective Agents, Local",
+   "Patient Acceptance of Health Care",
+   "Ethanol"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42504715",
+  "title": "The effect of an interactive mobile phone-based brief intervention on driving under the influence of cannabis among emerging adults: A randomized controlled trial.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Driving Under the Influence",
+   "Text Messaging",
+   "Motivational Interviewing",
+   "Cell Phone"
+  ],
+  "mesh_major": [
+   "Driving Under the Influence",
+   "Text Messaging",
+   "Motivational Interviewing",
+   "Cell Phone"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Clinical Trial, Phase II"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42859101",
+  "title": "EGFR Targeting With Afatinib and Cetuximab Versus Cetuximab Alone in Chemorefractory Wild-type RAS Metastatic Colorectal Cancer: A Randomized Phase II Study With Circulating Tumor Cell Analysis.",
+  "study_type": "randomized_controlled_trial",
+  "species": "humans",
+  "mesh": [
+   "Afatinib",
+   "Antineoplastic Combined Chemotherapy Protocols",
+   "Cetuximab",
+   "Colorectal Neoplasms",
+   "Drug Resistance, Neoplasm",
+   "ErbB Receptors",
+   "Neoplastic Cells, Circulating",
+   "Prognosis",
+   "Progression-Free Survival"
+  ],
+  "mesh_major": [
+   "Afatinib",
+   "Antineoplastic Combined Chemotherapy Protocols",
+   "Cetuximab",
+   "Colorectal Neoplasms",
+   "Neoplastic Cells, Circulating"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Clinical Trial, Phase II",
+   "Randomized Controlled Trial",
+   "Multicenter Study",
+   "Comparative Study"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42832233",
+  "title": "Evaluation of Intervention Strategies to Improve Follow-Up Colonoscopy After Abnormal FIT/FOBT Result: A Systematic Review and Meta-Analysis.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Colonoscopy",
+   "Occult Blood",
+   "Early Detection of Cancer",
+   "Colorectal Neoplasms",
+   "Mass Screening"
+  ],
+  "mesh_major": [
+   "Colonoscopy",
+   "Occult Blood",
+   "Early Detection of Cancer",
+   "Colorectal Neoplasms"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Systematic Review",
+   "Journal Article",
+   "Meta-Analysis"
+  ],
+  "indexing": "Curated",
+  "split": "train"
+ },
+ {
+  "pmid": "40293271",
+  "title": "Effect of Home-Based Palliative Care on Quality of Life in Patients With Cancer: A Systematic Review and Meta-analysis of Randomized Controlled Trials.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Home Care Services",
+   "Neoplasms",
+   "Palliative Care",
+   "Quality of Life",
+   "Randomized Controlled Trials as Topic"
+  ],
+  "mesh_major": [
+   "Home Care Services",
+   "Neoplasms",
+   "Palliative Care",
+   "Quality of Life"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "indexing": "Curated",
+  "split": "train"
+ },
+ {
+  "pmid": "42955146",
+  "title": "Obesity and perioperative outcomes of robotic-assisted surgery for endometrial cancer: a systematic review and meta-analysis.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Endometrial Neoplasms",
+   "Robotic Surgical Procedures",
+   "Obesity",
+   "Treatment Outcome",
+   "Operative Time",
+   "Length of Stay",
+   "Blood Loss, Surgical",
+   "Postoperative Complications",
+   "Retrospective Studies"
+  ],
+  "mesh_major": [
+   "Endometrial Neoplasms",
+   "Robotic Surgical Procedures",
+   "Obesity"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "indexing": "Curated",
+  "split": "train"
+ },
+ {
+  "pmid": "42773491",
+  "title": "Medical Expulsive Therapy after Extracorporeal Shock Wave Lithotripsy: A Systematic Review and Network Meta-Analysis.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Lithotripsy",
+   "Tamsulosin",
+   "Randomized Controlled Trials as Topic",
+   "Indoles"
+  ],
+  "mesh_major": [
+   "Lithotripsy"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Network Meta-Analysis",
+   "Systematic Review"
+  ],
+  "indexing": "Automated",
+  "split": "train"
+ },
+ {
+  "pmid": "42618779",
+  "title": "A study for markers of low energy availability in athletes: a meta-analysis of cross-sectional studies.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Athletes",
+   "Biomarkers",
+   "Body Composition",
+   "Body Mass Index",
+   "Bone Density",
+   "Cross-Sectional Studies",
+   "Energy Intake",
+   "Energy Metabolism",
+   "Leptin",
+   "Nutritional Status"
+  ],
+  "mesh_major": [
+   "Athletes",
+   "Biomarkers",
+   "Energy Intake",
+   "Energy Metabolism"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Meta-Analysis"
+  ],
+  "indexing": "Curated",
+  "split": "train"
+ },
+ {
+  "pmid": "42565931",
+  "title": "Direct oral anticoagulant dose vs dual antiplatelet therapy after left atrial appendage closure in patients with nonvalvular atrial fibrillation: a systematic review and meta-analysis.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Atrial Fibrillation",
+   "Left Atrial Appendage Closure",
+   "Platelet Aggregation Inhibitors",
+   "Hemorrhage",
+   "Administration, Oral",
+   "Dual Anti-Platelet Therapy",
+   "Factor Xa Inhibitors",
+   "Stroke",
+   "Thromboembolism",
+   "Atrial Appendage"
+  ],
+  "mesh_major": [
+   "Atrial Fibrillation",
+   "Left Atrial Appendage Closure",
+   "Platelet Aggregation Inhibitors",
+   "Dual Anti-Platelet Therapy",
+   "Factor Xa Inhibitors"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis",
+   "Comparative Study",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "val"
+ },
+ {
+  "pmid": "42177938",
+  "title": "Subscapularis repair in reverse shoulder arthroplasty: a systematic review and meta-analysis with a sub-analysis by implant lateralization and repair techniques.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Arthroplasty, Replacement, Shoulder",
+   "Range of Motion, Articular",
+   "Shoulder Joint",
+   "Rotator Cuff"
+  ],
+  "mesh_major": [
+   "Arthroplasty, Replacement, Shoulder",
+   "Shoulder Joint"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "indexing": "Curated",
+  "split": "val"
+ },
+ {
+  "pmid": "42043669",
+  "title": "Non-pharmaceutical Chinese Medical Therapies for Nausea and Vomiting of Pregnancy: An Umbrella Review of Systematic Reviews and Meta-analyses of Randomized Controlled Trials.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Acupuncture Therapy",
+   "Medicine, Chinese Traditional",
+   "Meta-Analysis as Topic",
+   "Nausea",
+   "Randomized Controlled Trials as Topic",
+   "Systematic Reviews as Topic",
+   "Vomiting"
+  ],
+  "mesh_major": [
+   "Medicine, Chinese Traditional",
+   "Nausea",
+   "Vomiting"
+  ],
+  "registry_ids": [
+   "CRD42024590714"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Systematic Review"
+  ],
+  "indexing": "Curated",
+  "split": "val"
+ },
+ {
+  "pmid": "42413192",
+  "title": "Extender-dependent effects of reduced glutathione on post-thaw boar sperm quality: A systematic review and meta-analysis.",
+  "study_type": "meta_analysis",
+  "species": "animals",
+  "mesh": [
+   "Glutathione",
+   "Swine",
+   "Semen Preservation",
+   "Cryopreservation",
+   "Spermatozoa",
+   "Semen Analysis",
+   "Cryoprotective Agents",
+   "Sperm Motility",
+   "Freezing"
+  ],
+  "mesh_major": [
+   "Glutathione",
+   "Semen Preservation",
+   "Cryopreservation",
+   "Spermatozoa",
+   "Semen Analysis",
+   "Cryoprotective Agents"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "indexing": "Curated",
+  "split": "val"
+ },
+ {
+  "pmid": "41662383",
+  "title": "Impact of semaglutide on limb events: a meta-analysis of randomized controlled trials.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Amputation, Surgical",
+   "Diabetes Mellitus, Type 2",
+   "Glucagon-Like Peptide-1 Receptor Agonists",
+   "Hypoglycemic Agents",
+   "Obesity",
+   "Peripheral Arterial Disease",
+   "Randomized Controlled Trials as Topic",
+   "Risk Factors",
+   "Semaglutide",
+   "Treatment Outcome"
+  ],
+  "mesh_major": [
+   "Diabetes Mellitus, Type 2",
+   "Hypoglycemic Agents",
+   "Obesity",
+   "Peripheral Arterial Disease",
+   "Semaglutide"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Systematic Review"
+  ],
+  "indexing": "Curated",
+  "split": "val"
+ },
+ {
+  "pmid": "42958196",
+  "title": "Exercise-based rehabilitation interventions for kinesiophobia after total knee arthroplasty: a systematic review and meta-analysis of randomized controlled trials.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Kinesiophobia",
+   "Arthroplasty, Replacement, Knee",
+   "Randomized Controlled Trials as Topic",
+   "Exercise Therapy",
+   "Treatment Outcome"
+  ],
+  "mesh_major": [
+   "Kinesiophobia",
+   "Arthroplasty, Replacement, Knee",
+   "Exercise Therapy"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42958650",
+  "title": "Postoperative Vocal Fold Mobility Impairment After Thoracic Aortic Surgery: A Systematic Review and Meta-Analysis of Incidence, Anatomy, and Ascertainment.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Aorta, Thoracic",
+   "Incidence",
+   "Postoperative Complications",
+   "Vocal Cord Paralysis",
+   "Vascular Surgical Procedures",
+   "Risk Factors"
+  ],
+  "mesh_major": [
+   "Aorta, Thoracic",
+   "Postoperative Complications",
+   "Vocal Cord Paralysis",
+   "Vascular Surgical Procedures"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42554192",
+  "title": "Risk prediction models for inadequate bowel preparation in colonoscopy: a systematic review and meta-analysis.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Colonoscopy",
+   "Risk Assessment",
+   "Cathartics",
+   "Prediction Algorithms",
+   "Preoperative Care"
+  ],
+  "mesh_major": [
+   "Colonoscopy",
+   "Cathartics",
+   "Preoperative Care"
+  ],
+  "registry_ids": [
+   "CRD420250654134"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42641306",
+  "title": "Updated adjunctive minocycline for schizophrenia: A systematic review and meta-analysis of clinical and cognitive outcomes.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Minocycline",
+   "Schizophrenia",
+   "Antipsychotic Agents",
+   "Outcome Assessment, Health Care",
+   "Drug Therapy, Combination"
+  ],
+  "mesh_major": [
+   "Minocycline",
+   "Schizophrenia",
+   "Antipsychotic Agents",
+   "Outcome Assessment, Health Care"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42139101",
+  "title": "Efficacy and Safety of Pancreatoscopy-Guided Laser Lithotripsy Versus Electrohydraulic Lithotripsy in Managing Pancreatic Duct Stone: A System Review and Meta-Analysis.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Lithotripsy, Laser",
+   "Treatment Outcome",
+   "Pancreatic Ducts",
+   "Lithotripsy",
+   "Calculi",
+   "Pancreatic Diseases",
+   "Endoscopy, Digestive System"
+  ],
+  "mesh_major": [
+   "Lithotripsy, Laser",
+   "Pancreatic Ducts",
+   "Lithotripsy",
+   "Calculi",
+   "Pancreatic Diseases",
+   "Endoscopy, Digestive System"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Comparative Study",
+   "Review"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42104950",
+  "title": "Efficacy of pharmacological and nutritional interventions for glucose dysfunction in schizophrenia-A systematic review and network meta-analysis.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Schizophrenia",
+   "Blood Glucose",
+   "Insulin Resistance",
+   "Antipsychotic Agents",
+   "Randomized Controlled Trials as Topic"
+  ],
+  "mesh_major": [
+   "Schizophrenia",
+   "Blood Glucose",
+   "Antipsychotic Agents"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Systematic Review",
+   "Journal Article",
+   "Network Meta-Analysis"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43065523",
+  "title": "Effectiveness of intervention using artificial intelligence for students with disabilities: systematic review and meta-analysis.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Artificial Intelligence",
+   "Education, Special",
+   "Persons with Disabilities",
+   "Students"
+  ],
+  "mesh_major": [
+   "Artificial Intelligence",
+   "Education, Special",
+   "Persons with Disabilities",
+   "Students"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "43132531",
+  "title": "Stomatitis Risk Among CDK4/6 Inhibitors in Advanced Breast Cancer: A Network Meta-analysis.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Breast Neoplasms",
+   "Cyclin-Dependent Kinase 4",
+   "Cyclin-Dependent Kinase 6",
+   "Protein Kinase Inhibitors",
+   "Stomatitis",
+   "Piperazines",
+   "Pyridines",
+   "Aminopyridines",
+   "Randomized Controlled Trials as Topic",
+   "Purines",
+   "Antineoplastic Combined Chemotherapy Protocols"
+  ],
+  "mesh_major": [
+   "Breast Neoplasms",
+   "Cyclin-Dependent Kinase 4",
+   "Cyclin-Dependent Kinase 6",
+   "Protein Kinase Inhibitors",
+   "Stomatitis"
+  ],
+  "registry_ids": [
+   "CRD420261441749"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Network Meta-Analysis",
+   "Systematic Review"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "43097165",
+  "title": "3D-CT-guided patient-specific instrumentation versus conventional implants for traumatic malunited distal radius corrective osteotomies: A systematic review and meta-analysis.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Bone Plates",
+   "Fracture Fixation, Internal",
+   "Fractures, Malunited",
+   "Imaging, Three-Dimensional",
+   "Osteotomy",
+   "Radius Fractures",
+   "Surgery, Computer-Assisted",
+   "Tomography, X-Ray Computed",
+   "Wrist Fractures"
+  ],
+  "mesh_major": [
+   "Fracture Fixation, Internal",
+   "Fractures, Malunited",
+   "Imaging, Three-Dimensional",
+   "Radius Fractures",
+   "Surgery, Computer-Assisted",
+   "Tomography, X-Ray Computed",
+   "Wrist Fractures"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Systematic Review",
+   "Comparative Study"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42571742",
+  "title": "Diagnostic accuracy of p16/Ki-67 dual-stain cytology for detecting CIN2+ and CIN3+ in HPV-positive women: A systematic review and meta-analysis.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Uterine Cervical Dysplasia",
+   "Ki-67 Antigen",
+   "Papillomavirus Infections",
+   "Uterine Cervical Neoplasms",
+   "Cyclin-Dependent Kinase Inhibitor p16",
+   "Sensitivity and Specificity",
+   "Human Papillomavirus Viruses",
+   "Early Detection of Cancer"
+  ],
+  "mesh_major": [
+   "Uterine Cervical Dysplasia",
+   "Ki-67 Antigen",
+   "Papillomavirus Infections",
+   "Uterine Cervical Neoplasms",
+   "Cyclin-Dependent Kinase Inhibitor p16"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42836441",
+  "title": "Effectiveness of Virtual Reality Versus Exercise-Based Interventions in the Management of Chronic Spinal Pain: A Systematic Review and Meta-Analysis.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Chronic Pain",
+   "Exercise Therapy",
+   "Kinesiophobia",
+   "Pain Measurement",
+   "Quality of Life",
+   "Randomized Controlled Trials as Topic",
+   "Treatment Outcome",
+   "Virtual Reality"
+  ],
+  "mesh_major": [
+   "Chronic Pain",
+   "Exercise Therapy",
+   "Virtual Reality"
+  ],
+  "registry_ids": [
+   "CRD420251101584"
+  ],
+  "pub_types": [
+   "Comparative Study",
+   "Journal Article",
+   "Meta-Analysis",
+   "Systematic Review"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "43111266",
+  "title": "Procalcitonin as a biomarker to differentiate between acute septic and non-septic arthritis.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Biomarkers",
+   "Arthritis, Infectious",
+   "Procalcitonin",
+   "Diagnosis, Differential",
+   "Arthritis",
+   "Synovial Fluid",
+   "Acute Disease"
+  ],
+  "mesh_major": [
+   "Arthritis, Infectious",
+   "Procalcitonin",
+   "Arthritis"
+  ],
+  "registry_ids": [
+   "CRD420251112946"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis",
+   "Review"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "41777119",
+  "title": "Efficacy of NAs in combination with Peg-IFN for functional cure in patients with CHB: a meta-analysis of RCTs.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Antiviral Agents",
+   "Drug Therapy, Combination",
+   "Hepatitis B Surface Antigens",
+   "Hepatitis B virus",
+   "Hepatitis B, Chronic",
+   "Interferon-alpha",
+   "Nucleosides",
+   "Polyethylene Glycols",
+   "Randomized Controlled Trials as Topic",
+   "Recombinant Proteins",
+   "Treatment Outcome"
+  ],
+  "mesh_major": [
+   "Antiviral Agents",
+   "Hepatitis B, Chronic",
+   "Interferon-alpha",
+   "Nucleosides",
+   "Polyethylene Glycols"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Systematic Review",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "40586898",
+  "title": "Optimal revascularization strategy in patients with acute coronary syndrome and multivessel disease: insights from a network meta-analysis.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Acute Coronary Syndrome",
+   "Coronary Angiography",
+   "Myocardial Revascularization",
+   "Coronary Artery Disease",
+   "Treatment Outcome",
+   "Percutaneous Coronary Intervention"
+  ],
+  "mesh_major": [
+   "Acute Coronary Syndrome",
+   "Myocardial Revascularization",
+   "Coronary Artery Disease",
+   "Percutaneous Coronary Intervention"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Network Meta-Analysis"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43112006",
+  "title": "Prevalence of Severe Nicotine Dependence among Smokeless Tobacco Users in India: A Systematic Review and Meta-Analysis.",
+  "study_type": "meta_analysis",
+  "species": "humans",
+  "mesh": [
+   "Tobacco Use Disorder",
+   "India",
+   "Tobacco, Smokeless",
+   "Prevalence"
+  ],
+  "mesh_major": [
+   "Tobacco Use Disorder",
+   "Tobacco, Smokeless"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42993795",
+  "title": "Nurses' Attitudes and Experiences With Generative AI in Clinical Practice: Qualitative Systematic Review.",
+  "study_type": "systematic_review",
+  "species": "humans",
+  "mesh": [
+   "Attitude of Health Personnel",
+   "Generative Artificial Intelligence",
+   "Nurses",
+   "Qualitative Research"
+  ],
+  "mesh_major": [
+   "Attitude of Health Personnel",
+   "Nurses"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "indexing": "Curated",
+  "split": "train"
+ },
+ {
+  "pmid": "43139476",
+  "title": "The social-psychological determinants of climate action in older adults: a systematic mapping review of studies investigating motivation, beliefs, self-efficacy, values and identity in the context of climate change.",
+  "study_type": "systematic_review",
+  "species": "humans",
+  "mesh": [
+   "Climate Change",
+   "Self Efficacy",
+   "Motivation",
+   "Social Values"
+  ],
+  "mesh_major": [
+   "Climate Change",
+   "Self Efficacy",
+   "Motivation",
+   "Social Values"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "indexing": "Automated",
+  "split": "train"
+ },
+ {
+  "pmid": "43071726",
+  "title": "The Japanese Society for Radiation Oncology (JASTRO) guidelines on palliative radiotherapy for cancer-induced symptoms.",
+  "study_type": "systematic_review",
+  "species": "humans",
+  "mesh": [
+   "Japan",
+   "Neoplasms",
+   "Palliative Care",
+   "Radiation Oncology",
+   "Radiotherapy",
+   "Societies, Medical",
+   "East Asian People"
+  ],
+  "mesh_major": [
+   "Neoplasms",
+   "Palliative Care",
+   "Radiation Oncology",
+   "Radiotherapy"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Practice Guideline",
+   "Systematic Review"
+  ],
+  "indexing": "Curated",
+  "split": "train"
+ },
+ {
+  "pmid": "42478204",
+  "title": "Octreotide in the management of chyle leaks after head and neck surgery: a systematic review of cohort studies.",
+  "study_type": "systematic_review",
+  "species": "humans",
+  "mesh": [
+   "Octreotide",
+   "Chyle",
+   "Postoperative Complications",
+   "Treatment Outcome",
+   "Gastrointestinal Agents",
+   "Neck Dissection",
+   "Cohort Studies"
+  ],
+  "mesh_major": [
+   "Octreotide",
+   "Chyle",
+   "Postoperative Complications",
+   "Gastrointestinal Agents"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "indexing": "Curated",
+  "split": "train"
+ },
+ {
+  "pmid": "43015244",
+  "title": "Current Evidence of Digital and Hand Replantation Following Cold Ischemia or Cryopreservation: A Systematic Review.",
+  "study_type": "systematic_review",
+  "species": "humans",
+  "mesh": [
+   "Replantation",
+   "Cryopreservation",
+   "Amputation, Traumatic",
+   "Hand Injuries",
+   "Finger Injuries",
+   "Cold Ischemia",
+   "Fingers"
+  ],
+  "mesh_major": [
+   "Replantation",
+   "Cryopreservation",
+   "Amputation, Traumatic",
+   "Hand Injuries",
+   "Finger Injuries",
+   "Cold Ischemia"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "indexing": "Curated",
+  "split": "train"
+ },
+ {
+  "pmid": "42424712",
+  "title": "Transverse testicular ectopia with fused vas deferens: A systematic review.",
+  "study_type": "systematic_review",
+  "species": "humans",
+  "mesh": [
+   "Vas Deferens",
+   "Testis",
+   "Cryptorchidism",
+   "Orchiopexy"
+  ],
+  "mesh_major": [
+   "Vas Deferens",
+   "Testis",
+   "Cryptorchidism"
+  ],
+  "registry_ids": [
+   "CRD420251247785"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "indexing": "Curated",
+  "split": "val"
+ },
+ {
+  "pmid": "42946139",
+  "title": "Measurement properties of anhedonia-related patient-reported outcome measures in depression-related populations: A COSMIN systematic review.",
+  "study_type": "systematic_review",
+  "species": "humans",
+  "mesh": [
+   "Patient Reported Outcome Measures",
+   "Anhedonia",
+   "Depressive Disorder",
+   "Psychometrics",
+   "Psychiatric Status Rating Scales"
+  ],
+  "mesh_major": [
+   "Patient Reported Outcome Measures",
+   "Anhedonia",
+   "Depressive Disorder"
+  ],
+  "registry_ids": [
+   "CRD420251142590"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "indexing": "Curated",
+  "split": "val"
+ },
+ {
+  "pmid": "42996646",
+  "title": "MicroRNA dysregulation in pemphigus: a systematic review of expression profiles and molecular targets.",
+  "study_type": "systematic_review",
+  "species": "both",
+  "mesh": [
+   "MicroRNAs",
+   "Pemphigus",
+   "Gene Expression Regulation",
+   "Biomarkers",
+   "Gene Expression Profiling"
+  ],
+  "mesh_major": [
+   "MicroRNAs",
+   "Pemphigus",
+   "Gene Expression Regulation"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "indexing": "Automated",
+  "split": "val"
+ },
+ {
+  "pmid": "41744506",
+  "title": "Naturalistic language sample analysis practices used by speech-language pathologists for the language assessment of multilingual children: A systematic review with a narrative summary.",
+  "study_type": "systematic_review",
+  "species": "humans",
+  "mesh": [
+   "Multilingualism",
+   "Speech-Language Pathology",
+   "Child Language",
+   "Language Tests"
+  ],
+  "mesh_major": [
+   "Multilingualism",
+   "Speech-Language Pathology",
+   "Child Language",
+   "Language Tests"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "indexing": "Curated",
+  "split": "val"
+ },
+ {
+  "pmid": "43005218",
+  "title": "Placental programming of metabolic diseases: molecular pathways from maternal pregnancy complications to offspring metabolic risk.",
+  "study_type": "systematic_review",
+  "species": "both",
+  "mesh": [
+   "Placenta",
+   "Metabolic Diseases",
+   "Pregnancy Complications",
+   "Developmental Origins of Health and Disease",
+   "Fetal Development",
+   "Prenatal Exposure Delayed Effects"
+  ],
+  "mesh_major": [
+   "Placenta",
+   "Metabolic Diseases",
+   "Pregnancy Complications",
+   "Fetal Development",
+   "Prenatal Exposure Delayed Effects"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "indexing": "Automated",
+  "split": "val"
+ },
+ {
+  "pmid": "42850767",
+  "title": "Variability in Preprocessing and Analysis of the Error-Related Negativity in Adult Response-Conflict Studies: A Systematic Review.",
+  "study_type": "systematic_review",
+  "species": "humans",
+  "mesh": [
+   "Electroencephalography",
+   "Evoked Potentials",
+   "Conflict, Psychological",
+   "Brain"
+  ],
+  "mesh_major": [
+   "Electroencephalography",
+   "Evoked Potentials",
+   "Conflict, Psychological",
+   "Brain"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "42786419",
+  "title": "Suboptimal Clinical and Radiologic Outcomes After Medial Meniscus Posterior Root Tears Repair With Early Partial Weight-Bearing: A Systematic Review.",
+  "study_type": "systematic_review",
+  "species": "humans",
+  "mesh": [
+   "Tibial Meniscus Injuries",
+   "Partial Weight-Bearing",
+   "Treatment Outcome",
+   "Arthroscopy",
+   "Menisci, Tibial",
+   "Weight-Bearing",
+   "Patient Reported Outcome Measures"
+  ],
+  "mesh_major": [
+   "Tibial Meniscus Injuries",
+   "Arthroscopy"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42014313",
+  "title": "Effectiveness and safety of REVIVENT-TC system for the left ventricular reconstruction in ischaemic heart failure. A literature review.",
+  "study_type": "systematic_review",
+  "species": "humans",
+  "mesh": [
+   "Treatment Outcome",
+   "Ventricular Function, Left",
+   "Recovery of Function",
+   "Ventricular Remodeling",
+   "Heart Failure",
+   "Risk Factors",
+   "Myocardial Ischemia",
+   "Stroke Volume",
+   "Cardiac Catheterization",
+   "Time Factors"
+  ],
+  "mesh_major": [
+   "Ventricular Function, Left",
+   "Ventricular Remodeling",
+   "Heart Failure",
+   "Myocardial Ischemia",
+   "Cardiac Catheterization"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "43222533",
+  "title": "Clinical Natural Language Processing for Electronic Health Records in Mainland Scandinavian Languages: Systematic Review of Norwegian, Swedish, and Danish Studies.",
+  "study_type": "systematic_review",
+  "species": "humans",
+  "mesh": [
+   "Natural Language Processing",
+   "Electronic Health Records",
+   "Denmark",
+   "Language",
+   "Norway",
+   "Sweden"
+  ],
+  "mesh_major": [
+   "Natural Language Processing",
+   "Electronic Health Records",
+   "Language"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "42970433",
+  "title": "Effect of topical insulin in diabetic foot ulcer healing among patients with diabetes in Asia: a systematic review.",
+  "study_type": "systematic_review",
+  "species": "humans",
+  "mesh": [
+   "Diabetic Foot",
+   "Wound Healing",
+   "Insulin",
+   "Administration, Topical",
+   "Asia",
+   "Hypoglycemic Agents",
+   "Quality of Life"
+  ],
+  "mesh_major": [
+   "Diabetic Foot",
+   "Wound Healing",
+   "Insulin",
+   "Hypoglycemic Agents"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "42998098",
+  "title": "Vitamin D status and chemotherapy-induced peripheral neuropathy in patients with cancer: a systematic review with exploratory quantitative synthesis.",
+  "study_type": "systematic_review",
+  "species": "humans",
+  "mesh": [
+   "Peripheral Nervous System Diseases",
+   "Vitamin D",
+   "Neoplasms",
+   "Antineoplastic Agents",
+   "Severity of Illness Index",
+   "Vitamin D Deficiency"
+  ],
+  "mesh_major": [
+   "Peripheral Nervous System Diseases",
+   "Vitamin D",
+   "Neoplasms",
+   "Antineoplastic Agents",
+   "Vitamin D Deficiency"
+  ],
+  "registry_ids": [
+   "CRD420261438011"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42843146",
+  "title": "Culturally responsive health initiatives for Māori and Pacific communities in Australia: A systematic review.",
+  "study_type": "systematic_review",
+  "species": "humans",
+  "mesh": [
+   "Australia",
+   "Cultural Competency",
+   "Culturally Competent Care",
+   "Health Promotion",
+   "Health Services, Indigenous",
+   "Maori People",
+   "Pacific Island People"
+  ],
+  "mesh_major": [
+   "Cultural Competency",
+   "Culturally Competent Care",
+   "Health Promotion",
+   "Health Services, Indigenous"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42684603",
+  "title": "Prolonged and night-time bottle-feeding in relation to early childhood caries: a systematic review.",
+  "study_type": "systematic_review",
+  "species": "humans",
+  "mesh": [
+   "Bottle Feeding",
+   "Dental Caries",
+   "Time Factors",
+   "Risk Factors"
+  ],
+  "mesh_major": [
+   "Bottle Feeding",
+   "Dental Caries"
+  ],
+  "registry_ids": [
+   "CRD420251186608"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "42762658",
+  "title": "Student paramedics' experiences of reflection: A systematic integrative literature review.",
+  "study_type": "systematic_review",
+  "species": "humans",
+  "mesh": [
+   "Paramedics",
+   "Cognitive Reflection",
+   "United Kingdom",
+   "Students"
+  ],
+  "mesh_major": [
+   "Students"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42149559",
+  "title": "Exploring ChatGPT's clinical role in prosthodontics: a systematic review.",
+  "study_type": "systematic_review",
+  "species": "humans",
+  "mesh": [
+   "Generative Artificial Intelligence",
+   "Prosthodontics",
+   "Large Language Models",
+   "Patient Care Planning"
+  ],
+  "mesh_major": [
+   "Prosthodontics"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "42858157",
+  "title": "Healthcare workflow interventions to reduce delays in urological care: a systematic review.",
+  "study_type": "systematic_review",
+  "species": "humans",
+  "mesh": [
+   "Workflow",
+   "Waiting Lists",
+   "Urology",
+   "Treatment Delay",
+   "Efficiency, Organizational",
+   "Quality Improvement",
+   "Time-to-Treatment",
+   "Digital Health"
+  ],
+  "mesh_major": [
+   "Workflow",
+   "Urology",
+   "Time-to-Treatment"
+  ],
+  "registry_ids": [
+   "CRD420261377822"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "41926115",
+  "title": "Efficacy, Safety, and Functional Outcomes of Yoga Therapy in Diabetic Peripheral Neuropathy: A Systematic Review.",
+  "study_type": "systematic_review",
+  "species": "humans",
+  "mesh": [
+   "Yoga",
+   "Diabetic Neuropathies",
+   "Treatment Outcome",
+   "Quality of Life"
+  ],
+  "mesh_major": [
+   "Yoga",
+   "Diabetic Neuropathies"
+  ],
+  "registry_ids": [
+   "CRD420251241345"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "41283962",
+  "title": "Impact of Social Media Use on Physical, Mental, Social, and Emotional Health, Sleep Quality, Body Image, and Mood: Evidence from 21 Countries-A Systematic Literature Review with Narrative Synthesis.",
+  "study_type": "systematic_review",
+  "species": "humans",
+  "mesh": [
+   "Social Media",
+   "Affect",
+   "Mental Health",
+   "Body Image",
+   "Sleep Quality",
+   "Media Exposure",
+   "Health Status",
+   "Digital Media"
+  ],
+  "mesh_major": [
+   "Social Media",
+   "Affect",
+   "Mental Health",
+   "Body Image",
+   "Sleep Quality",
+   "Health Status"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "42052658",
+  "title": "Systematic review on machine learning applications in Paralympic sports: current practice and future research.",
+  "study_type": "systematic_review",
+  "species": "humans",
+  "mesh": [
+   "Athletic Injuries",
+   "Athletic Performance",
+   "Machine Learning",
+   "Para-Athletes",
+   "Predictive Learning Models",
+   "Self-Help Devices",
+   "Sports for Persons with Disabilities"
+  ],
+  "mesh_major": [
+   "Athletic Injuries",
+   "Athletic Performance",
+   "Machine Learning",
+   "Para-Athletes",
+   "Self-Help Devices",
+   "Sports for Persons with Disabilities"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42937077",
+  "title": "Psychedelics and psychosis: A systematic review of recent-era studies (1984-2025).",
+  "study_type": "systematic_review",
+  "species": "humans",
+  "mesh": [
+   "Hallucinogens",
+   "Psychoses, Substance-Induced",
+   "Risk Factors",
+   "Psychotic Disorders",
+   "Lysergic Acid Diethylamide",
+   "Psilocybin"
+  ],
+  "mesh_major": [
+   "Hallucinogens",
+   "Psychoses, Substance-Induced",
+   "Psychotic Disorders"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Systematic Review",
+   "Journal Article"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "43160265",
+  "title": "From Bench to Bedside: Implications and Interventions for Endotoxin Exposure in Lipopolysaccharide-Induced Apoptosis and Eryptosis.",
+  "study_type": "narrative_review",
+  "species": "both",
+  "mesh": [
+   "Lipopolysaccharides",
+   "Apoptosis",
+   "Eryptosis",
+   "Sepsis",
+   "Erythrocytes",
+   "Endotoxins"
+  ],
+  "mesh_major": [
+   "Lipopolysaccharides",
+   "Apoptosis",
+   "Eryptosis",
+   "Sepsis",
+   "Erythrocytes",
+   "Endotoxins"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "train"
+ },
+ {
+  "pmid": "42980835",
+  "title": "Breeding the unbreedable: bottlenecks and genetic pathways to climate-resilient saffron (Crocus sativus L.).",
+  "study_type": "narrative_review",
+  "species": "neither",
+  "mesh": [
+   "Crocus",
+   "Plant Breeding",
+   "Climate",
+   "Polymorphism, Genetic"
+  ],
+  "mesh_major": [
+   "Crocus",
+   "Plant Breeding"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "train"
+ },
+ {
+  "pmid": "43205245",
+  "title": "Chitin, chitosan and their derivatives as emulsifiers and stabilizers of emulsions: A review.",
+  "study_type": "narrative_review",
+  "species": "neither",
+  "mesh": [
+   "Chitosan",
+   "Chitin",
+   "Emulsions",
+   "Emulsifying Agents"
+  ],
+  "mesh_major": [
+   "Chitosan",
+   "Chitin",
+   "Emulsifying Agents"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "train"
+ },
+ {
+  "pmid": "43117659",
+  "title": "Corneal Epithelial Cell Plasticity and Limbal Regeneration: Evidence, Niche Dependence, and Translational Limits.",
+  "study_type": "narrative_review",
+  "species": "both",
+  "mesh": [
+   "Regeneration",
+   "Epithelium, Corneal",
+   "Stem Cell Niche",
+   "Limbal Stem Cells",
+   "Cell Plasticity",
+   "Limbal Stem Cell Deficiency",
+   "Limbus Corneae",
+   "Epithelial Cells",
+   "Stem Cells"
+  ],
+  "mesh_major": [
+   "Regeneration",
+   "Epithelium, Corneal",
+   "Stem Cell Niche",
+   "Cell Plasticity",
+   "Limbus Corneae",
+   "Epithelial Cells"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "train"
+ },
+ {
+  "pmid": "43107730",
+  "title": "IL-6 Trans-Signaling and the Soluble IL-6 Receptor in Acute Myocardial Infarction: From Inflammation to Remodeling.",
+  "study_type": "narrative_review",
+  "species": "both",
+  "mesh": [
+   "Myocardial Infarction",
+   "Receptors, Interleukin-6",
+   "Interleukin-6",
+   "Signal Transduction",
+   "Ventricular Remodeling",
+   "Inflammation"
+  ],
+  "mesh_major": [
+   "Myocardial Infarction",
+   "Receptors, Interleukin-6",
+   "Interleukin-6",
+   "Signal Transduction",
+   "Ventricular Remodeling",
+   "Inflammation"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "train"
+ },
+ {
+  "pmid": "42956754",
+  "title": "Artificial Intelligence for Predictive Microbiome Engineering: Integrating Community Design and Environmental Validation.",
+  "study_type": "narrative_review",
+  "species": "neither",
+  "mesh": [
+   "Artificial Intelligence",
+   "Microbiota",
+   "Ecosystem",
+   "Microbial Consortia",
+   "Multiomics"
+  ],
+  "mesh_major": [
+   "Artificial Intelligence",
+   "Microbiota"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "val"
+ },
+ {
+  "pmid": "43121327",
+  "title": "Thermal ablation for primary sporadic medullary thyroid carcinoma: a framework for prospective evaluation.",
+  "study_type": "narrative_review",
+  "species": "humans",
+  "mesh": [
+   "Thyroid Neoplasms",
+   "Carcinoma, Neuroendocrine",
+   "Radiofrequency Ablation",
+   "Prospective Studies"
+  ],
+  "mesh_major": [
+   "Thyroid Neoplasms",
+   "Carcinoma, Neuroendocrine",
+   "Radiofrequency Ablation"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "val"
+ },
+ {
+  "pmid": "43065753",
+  "title": "Recent advances in gut dysbiosis and laryngopharyngeal reflux disease.",
+  "study_type": "narrative_review",
+  "species": "humans",
+  "mesh": [
+   "Dysbiosis",
+   "Laryngopharyngeal Reflux",
+   "Proton Pump Inhibitors",
+   "Gastrointestinal Microbiome"
+  ],
+  "mesh_major": [
+   "Dysbiosis",
+   "Laryngopharyngeal Reflux",
+   "Gastrointestinal Microbiome"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "val"
+ },
+ {
+  "pmid": "43047537",
+  "title": "Bone metastases at the nutrition-bone-immune interface: implications for immune checkpoint blockade.",
+  "study_type": "narrative_review",
+  "species": "both",
+  "mesh": [
+   "Immune Checkpoint Inhibitors",
+   "Bone Neoplasms",
+   "Nutritional Status",
+   "Bone and Bones",
+   "Tumor Microenvironment",
+   "Bone Remodeling"
+  ],
+  "mesh_major": [
+   "Immune Checkpoint Inhibitors",
+   "Bone Neoplasms",
+   "Nutritional Status",
+   "Bone and Bones"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "val"
+ },
+ {
+  "pmid": "42976533",
+  "title": "Four decades of actinide (U, Th, Pu, Am) analysis in environmental samples (1986-2026): evolution of measurement, detection and quantification, with a multivariate bibliometric assessment.",
+  "study_type": "narrative_review",
+  "species": "neither",
+  "mesh": [
+   "Radiation Monitoring",
+   "Plutonium",
+   "Uranium",
+   "Americium",
+   "Thorium",
+   "Radioactive Pollutants",
+   "Mass Spectrometry"
+  ],
+  "mesh_major": [
+   "Radiation Monitoring",
+   "Radioactive Pollutants"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "val"
+ },
+ {
+  "pmid": "42967382",
+  "title": "Implementing sustainable mentorship in midwifery: A scoping review of barriers and enablers.",
+  "study_type": "narrative_review",
+  "species": "humans",
+  "mesh": [
+   "Midwifery",
+   "Mentors",
+   "Leadership",
+   "Nurse Midwives",
+   "Mentoring"
+  ],
+  "mesh_major": [
+   "Midwifery",
+   "Mentors",
+   "Nurse Midwives",
+   "Mentoring"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Scoping Review"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "43020177",
+  "title": "MAPK signaling in plant metabolic control: integrating phytohormones with primary and secondary metabolism.",
+  "study_type": "narrative_review",
+  "species": "neither",
+  "mesh": [
+   "Plant Growth Regulators",
+   "Plants",
+   "MAP Kinase Signaling System",
+   "Secondary Metabolism",
+   "Mitogen-Activated Protein Kinases",
+   "Gene Expression Regulation, Plant"
+  ],
+  "mesh_major": [
+   "Plant Growth Regulators",
+   "Plants",
+   "MAP Kinase Signaling System",
+   "Secondary Metabolism",
+   "Mitogen-Activated Protein Kinases"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43001512",
+  "title": "Northern Light Reviews - Photosynthesis-Driven Redox Regulation Modulating ROS Levels and Physiological Responses.",
+  "study_type": "narrative_review",
+  "species": "neither",
+  "mesh": [
+   "Photosynthesis",
+   "Reactive Oxygen Species",
+   "Oxidation-Reduction",
+   "Signal Transduction",
+   "Light",
+   "Electron Transport",
+   "Plants"
+  ],
+  "mesh_major": [
+   "Photosynthesis",
+   "Reactive Oxygen Species"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43123874",
+  "title": "Physician-physician handover from acute care to rehabilitation setting: A scoping review.",
+  "study_type": "narrative_review",
+  "species": "humans",
+  "mesh": [
+   "Patient Handoff",
+   "Physicians",
+   "Communication",
+   "Patient Safety",
+   "Continuity of Patient Care",
+   "Rehabilitation"
+  ],
+  "mesh_major": [
+   "Patient Handoff",
+   "Physicians",
+   "Rehabilitation"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Scoping Review"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43007472",
+  "title": "Ceramide-mediated immunometabolic modulation in hepatocellular carcinoma (HCC): emerging functions of sphingomyelin phosphodiesterase 3 (SMPD3).",
+  "study_type": "narrative_review",
+  "species": "both",
+  "mesh": [
+   "Sphingomyelin Phosphodiesterase",
+   "Liver Neoplasms",
+   "Carcinoma, Hepatocellular",
+   "Ceramides",
+   "Tumor Microenvironment",
+   "Sphingomyelins"
+  ],
+  "mesh_major": [
+   "Sphingomyelin Phosphodiesterase",
+   "Liver Neoplasms",
+   "Carcinoma, Hepatocellular",
+   "Ceramides"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43073255",
+  "title": "Bioelectric signalling: mechanisms, biological functions, diseases, diagnosis and therapy.",
+  "study_type": "narrative_review",
+  "species": "both",
+  "mesh": [
+   "Signal Transduction",
+   "Ion Channels",
+   "Neoplasms",
+   "Membrane Potentials"
+  ],
+  "mesh_major": [
+   "Signal Transduction",
+   "Ion Channels",
+   "Neoplasms",
+   "Membrane Potentials"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "42984375",
+  "title": "From Generative Molecular Design to Agentic Artificial Intelligence in Drug Discovery.",
+  "study_type": "narrative_review",
+  "species": "humans",
+  "mesh": [
+   "Drug Discovery",
+   "Artificial Intelligence",
+   "Drug Design",
+   "Generative Artificial Intelligence"
+  ],
+  "mesh_major": [
+   "Drug Discovery",
+   "Artificial Intelligence",
+   "Drug Design"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "42980595",
+  "title": "Direct cardiac or systemic? Reexamining the cardiovascular mechanisms of SGLT2 inhibitors and GLP-1 receptor agonists.",
+  "study_type": "narrative_review",
+  "species": "both",
+  "mesh": [
+   "Glucagon-Like Peptide-1 Receptor Agonists",
+   "Sodium-Glucose Transporter 2 Inhibitors",
+   "Diabetes Mellitus, Type 2",
+   "Cardiovascular Diseases",
+   "Cardiovascular System",
+   "Hypoglycemic Agents"
+  ],
+  "mesh_major": [
+   "Glucagon-Like Peptide-1 Receptor Agonists",
+   "Sodium-Glucose Transporter 2 Inhibitors",
+   "Diabetes Mellitus, Type 2",
+   "Cardiovascular Diseases",
+   "Cardiovascular System"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43104746",
+  "title": "Physical Artificial Intelligence in Surgery: Current Status and Future Perspectives for Hand Surgery.",
+  "study_type": "narrative_review",
+  "species": "humans",
+  "mesh": [
+   "Artificial Intelligence",
+   "Hand",
+   "Robotic Surgical Procedures",
+   "Robotics",
+   "Forecasting"
+  ],
+  "mesh_major": [
+   "Artificial Intelligence",
+   "Hand",
+   "Robotic Surgical Procedures"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43020398",
+  "title": "Hybrid and higher-order inflammasome assemblies in innate immunity: The case of superinflammasomes.",
+  "study_type": "narrative_review",
+  "species": "both",
+  "mesh": [
+   "Inflammasomes",
+   "Immunity, Innate",
+   "Inflammation",
+   "NLR Family, Pyrin Domain-Containing 3 Protein",
+   "Innate Immunity Recognition"
+  ],
+  "mesh_major": [
+   "Inflammasomes",
+   "Immunity, Innate",
+   "Inflammation"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43175008",
+  "title": "Anti-Inflammatory Effects of the Mediterranean Diet in Parkinson's Disease: A Narrative Review.",
+  "study_type": "narrative_review",
+  "species": "both",
+  "mesh": [
+   "Parkinson Disease",
+   "Diet, Mediterranean",
+   "Inflammation",
+   "Inflammation Mediators",
+   "Neuroinflammatory Diseases",
+   "Brain",
+   "Anti-Inflammatory Agents"
+  ],
+  "mesh_major": [
+   "Parkinson Disease",
+   "Diet, Mediterranean"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43116510",
+  "title": "Potential Microbiota-Immune-Neural Axis Mechanisms in Orthopedic Chronic Postsurgical Pain.",
+  "study_type": "narrative_review",
+  "species": "both",
+  "mesh": [
+   "Postoperative Pain",
+   "Chronic Pain",
+   "Neuroimmunomodulation",
+   "Gastrointestinal Microbiome",
+   "Dysbiosis",
+   "Neuroinflammatory Diseases",
+   "Microbiota"
+  ],
+  "mesh_major": [
+   "Postoperative Pain",
+   "Chronic Pain",
+   "Neuroimmunomodulation",
+   "Gastrointestinal Microbiome",
+   "Dysbiosis",
+   "Neuroinflammatory Diseases",
+   "Microbiota"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43048091",
+  "title": "Urban and residential environments and osteoarthritis: evidence for disease onset, symptoms, and care.",
+  "study_type": "narrative_review",
+  "species": "humans",
+  "mesh": [
+   "Osteoarthritis",
+   "Neighborhood Characteristics",
+   "Residence Characteristics",
+   "Urban Population",
+   "Built Environment"
+  ],
+  "mesh_major": [
+   "Osteoarthritis",
+   "Neighborhood Characteristics",
+   "Residence Characteristics",
+   "Urban Population"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43151556",
+  "title": "The neuro-immune-glymphatic axis in the glioma microenvironment: mechanisms and therapeutic opportunities.",
+  "study_type": "narrative_review",
+  "species": "both",
+  "mesh": [
+   "Glioma",
+   "Tumor Microenvironment",
+   "Glymphatic System",
+   "Brain Neoplasms",
+   "Neurons",
+   "Neuroimmunomodulation"
+  ],
+  "mesh_major": [
+   "Glioma",
+   "Tumor Microenvironment",
+   "Glymphatic System",
+   "Brain Neoplasms",
+   "Neuroimmunomodulation"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Review",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43114927",
+  "title": "Mechanistic Insights Into the Pharmacokinetics, Biological Activities, and Therapeutic Potentials of Chicoric Acid in Cancer Prevention and Treatment.",
+  "study_type": "narrative_review",
+  "species": "both",
+  "mesh": [
+   "Succinates",
+   "Caffeic Acids",
+   "Neoplasms",
+   "Antineoplastic Agents, Phytogenic",
+   "Apoptosis",
+   "Cell Proliferation",
+   "Autophagy"
+  ],
+  "mesh_major": [
+   "Succinates",
+   "Caffeic Acids",
+   "Neoplasms",
+   "Antineoplastic Agents, Phytogenic"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "42659829",
+  "title": "Micro-CT-based virtual reconstruction of a kerf-like defect in a partially severed human clavicle: a case report.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Clavicle",
+   "Forensic Imaging",
+   "Imaging, Three-Dimensional",
+   "X-Ray Microtomography"
+  ],
+  "mesh_major": [
+   "Clavicle",
+   "Forensic Imaging",
+   "Imaging, Three-Dimensional",
+   "X-Ray Microtomography"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Case Reports",
+   "Journal Article"
+  ],
+  "indexing": "Curated",
+  "split": "train"
+ },
+ {
+  "pmid": "42746804",
+  "title": "Necrotizing Fasciitis of the Cervicothoracic Region Secondary to Sternoclavicular Septic Arthritis: A Case Report.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Fasciitis, Necrotizing",
+   "Sternoclavicular Joint",
+   "Arthritis, Infectious",
+   "Debridement",
+   "Tomography, X-Ray Computed",
+   "Thoracic Wall",
+   "Subcutaneous Emphysema",
+   "Negative-Pressure Wound Therapy"
+  ],
+  "mesh_major": [
+   "Fasciitis, Necrotizing",
+   "Sternoclavicular Joint",
+   "Arthritis, Infectious"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Case Reports"
+  ],
+  "indexing": "Automated",
+  "split": "train"
+ },
+ {
+  "pmid": "42660013",
+  "title": "Association between left atrial myocardium and coronary sinus muscular sleeve: Insights from left-sided concealed accessory pathway.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Accessory Atrioventricular Bundle",
+   "Coronary Sinus",
+   "Catheter Ablation",
+   "Electrocardiography",
+   "Tachycardia, Supraventricular",
+   "Heart Atria"
+  ],
+  "mesh_major": [
+   "Accessory Atrioventricular Bundle",
+   "Coronary Sinus",
+   "Tachycardia, Supraventricular",
+   "Heart Atria"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Case Reports"
+  ],
+  "indexing": "Curated",
+  "split": "train"
+ },
+ {
+  "pmid": "41126546",
+  "title": "The Balloon-Pushing Technique to Rescue a Covered Hypogastric Artery During Endovascular Aortic Repair.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Treatment Outcome",
+   "Endovascular Aneurysm Repair",
+   "Blood Vessel Prosthesis",
+   "Blood Vessel Prosthesis Implantation",
+   "Aortic Aneurysm, Abdominal",
+   "Pelvis",
+   "Stents",
+   "Angioplasty, Balloon",
+   "Prosthesis Design",
+   "Aortography",
+   "Endovascular Procedures"
+  ],
+  "mesh_major": [
+   "Endovascular Aneurysm Repair",
+   "Blood Vessel Prosthesis Implantation",
+   "Aortic Aneurysm, Abdominal",
+   "Pelvis",
+   "Angioplasty, Balloon",
+   "Endovascular Procedures"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Case Reports"
+  ],
+  "indexing": "Curated",
+  "split": "train"
+ },
+ {
+  "pmid": "42336202",
+  "title": "Quality and Safety Intervention: Improving Care of Patients Undergoing B Cell-Targeted Therapies.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Agammaglobulinemia",
+   "B-Lymphocytes",
+   "Immunoglobulins, Intravenous",
+   "Immunologic Deficiency Syndromes",
+   "Rituximab"
+  ],
+  "mesh_major": [
+   "Agammaglobulinemia",
+   "B-Lymphocytes"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Case Reports",
+   "Journal Article"
+  ],
+  "indexing": "Curated",
+  "split": "train"
+ },
+ {
+  "pmid": "42804597",
+  "title": "Aggressive Retinal Vasculitis and Progressive Outer Retinal Atrophy Associated with Sjögren's Syndrome: A Case Report.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Sjogren's Syndrome",
+   "Retinal Vasculitis",
+   "Tomography, Optical Coherence",
+   "Fluorescein Angiography",
+   "Atrophy",
+   "Visual Acuity",
+   "Fundus Oculi",
+   "Immunosuppressive Agents",
+   "Retinal Photoreceptor Cell Outer Segment",
+   "Visual Fields"
+  ],
+  "mesh_major": [
+   "Sjogren's Syndrome",
+   "Retinal Vasculitis",
+   "Retinal Photoreceptor Cell Outer Segment"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Case Reports",
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "val"
+ },
+ {
+  "pmid": "42974862",
+  "title": "Short communication: Urinary schistosomiasis mimicking a bladder tumour in a Somali student diagnosed in Türkiye.",
+  "study_type": "case_report",
+  "species": "both",
+  "mesh": [
+   "Schistosomiasis haematobia",
+   "Urinary Bladder Neoplasms",
+   "Schistosoma haematobium",
+   "Somalia",
+   "Diagnosis, Differential",
+   "Praziquantel",
+   "Anthelmintics",
+   "Students",
+   "Urine",
+   "Cystoscopy",
+   "Transurethral Resection of Bladder"
+  ],
+  "mesh_major": [
+   "Schistosomiasis haematobia",
+   "Urinary Bladder Neoplasms",
+   "Schistosoma haematobium"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Case Reports"
+  ],
+  "indexing": "Curated",
+  "split": "val"
+ },
+ {
+  "pmid": "43160821",
+  "title": "Metastatic basal cell carcinoma confirmed by ultraviolet mutational signature 7 in dual pulmonary nodules.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Basal Cell Carcinoma",
+   "Lung Neoplasms",
+   "Skin Neoplasms",
+   "Mutation",
+   "Multiple Pulmonary Nodules",
+   "Pneumonectomy",
+   "Carcinoma, Squamous Cell"
+  ],
+  "mesh_major": [
+   "Basal Cell Carcinoma",
+   "Lung Neoplasms",
+   "Skin Neoplasms",
+   "Multiple Pulmonary Nodules"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Case Reports"
+  ],
+  "indexing": "Curated",
+  "split": "val"
+ },
+ {
+  "pmid": "43155948",
+  "title": "Chemical Coping in Recurrent Endometrial Cancer: Importance of Recognition and Multidisciplinary Opioid Management.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Endometrial Neoplasms",
+   "Analgesics, Opioid",
+   "Neoplasm Recurrence, Local",
+   "Adaptation, Psychological",
+   "Opioid-Related Disorders",
+   "Cancer Pain",
+   "Coping Skills"
+  ],
+  "mesh_major": [
+   "Endometrial Neoplasms",
+   "Analgesics, Opioid",
+   "Neoplasm Recurrence, Local",
+   "Adaptation, Psychological",
+   "Opioid-Related Disorders",
+   "Cancer Pain"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Case Reports",
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "val"
+ },
+ {
+  "pmid": "42760193",
+  "title": "Dynamic morphological changes in oropharyngeal secondary syphilis documented over 56 days.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Syphilis",
+   "Diagnosis, Differential",
+   "Oropharynx",
+   "Pharyngeal Diseases",
+   "Oropharyngeal Neoplasms",
+   "Endoscopy",
+   "Syphilis Serodiagnosis"
+  ],
+  "mesh_major": [
+   "Syphilis",
+   "Oropharynx",
+   "Pharyngeal Diseases"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Case Reports",
+   "Journal Article"
+  ],
+  "indexing": "Curated",
+  "split": "val"
+ },
+ {
+  "pmid": "43171566",
+  "title": "Case report: cure of multidrug-resistant Mycoplasma genitalium with tinidazole and minocycline.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Minocycline",
+   "Mycoplasma genitalium",
+   "Mycoplasma Infections",
+   "Anti-Bacterial Agents",
+   "Drug Resistance, Multiple, Bacterial",
+   "RNA, Ribosomal, 23S",
+   "Tinidazole",
+   "Netherlands",
+   "Urethritis",
+   "Treatment Outcome",
+   "Mutation",
+   "Drug Therapy, Combination",
+   "Fluoroquinolones"
+  ],
+  "mesh_major": [
+   "Minocycline",
+   "Mycoplasma genitalium",
+   "Mycoplasma Infections",
+   "Anti-Bacterial Agents",
+   "Drug Resistance, Multiple, Bacterial",
+   "Tinidazole",
+   "Urethritis"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Case Reports"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "43199061",
+  "title": "Traumatic abdominal aortic injury associated with lumbar hyperextension-distraction fracture.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Aorta, Abdominal",
+   "Spinal Fractures",
+   "Lumbar Vertebrae",
+   "Computed Tomography Angiography",
+   "Aneurysm, False",
+   "Accidental Falls",
+   "Abdominal Injuries",
+   "Hematoma"
+  ],
+  "mesh_major": [
+   "Aorta, Abdominal",
+   "Spinal Fractures",
+   "Lumbar Vertebrae",
+   "Aneurysm, False",
+   "Abdominal Injuries"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Case Reports"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "42612625",
+  "title": "Severe Disseminated Melioidosis with Pulmonary, Cutaneous, and Osteoarticular Involvement in the Peruvian Amazon.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Melioidosis",
+   "Peru",
+   "Burkholderia pseudomallei",
+   "Arthritis, Infectious"
+  ],
+  "mesh_major": [
+   "Melioidosis",
+   "Arthritis, Infectious"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Case Reports",
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "42228456",
+  "title": "Blue Dacryorrhea After Inadvertent Infiltration of the Lacrimal Gland During Scleral Tattooing.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Tattooing",
+   "Sclera",
+   "Dacryocystitis",
+   "Lacrimal Apparatus",
+   "Tomography, X-Ray Computed",
+   "Tears",
+   "Eye Pain"
+  ],
+  "mesh_major": [
+   "Tattooing",
+   "Sclera",
+   "Dacryocystitis",
+   "Lacrimal Apparatus"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Case Reports"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43142527",
+  "title": "Homozygosity for a loss of function variant in CNTFR causes a reduction in motor neuron functions and cold-induced sweating syndrome.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Homozygote",
+   "Hyperhidrosis",
+   "Ciliary Neurotrophic Factor Receptor alpha Subunit",
+   "Fingers",
+   "Trismus",
+   "Loss of Function Mutation",
+   "Hand Deformities, Congenital",
+   "Hypohidrosis",
+   "Limb Deformities, Congenital",
+   "Phenotype",
+   "Autonomic Nervous System Diseases",
+   "Death, Sudden",
+   "Facies"
+  ],
+  "mesh_major": [
+   "Hyperhidrosis",
+   "Ciliary Neurotrophic Factor Receptor alpha Subunit",
+   "Fingers",
+   "Trismus",
+   "Loss of Function Mutation",
+   "Hand Deformities, Congenital",
+   "Hypohidrosis",
+   "Limb Deformities, Congenital",
+   "Autonomic Nervous System Diseases"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Case Reports"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43040389",
+  "title": "The clinical, radiological, and genetic features of Pantothenate Kinase-Associated Neurodegeneration and Mitochondrial membrane Protein-Associated Neurodegeneration in Neurodegeneration with Brain Iron Accumulation: a case series.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Brain",
+   "Genetic Testing",
+   "Globus Pallidus",
+   "India",
+   "Magnetic Resonance Imaging",
+   "Mitochondrial Proteins",
+   "Neuroaxonal Dystrophies",
+   "Pantothenate Kinase-Associated Neurodegeneration",
+   "Phosphotransferases (Alcohol Group Acceptor)",
+   "Iron Metabolism Disorders"
+  ],
+  "mesh_major": [
+   "Neuroaxonal Dystrophies",
+   "Pantothenate Kinase-Associated Neurodegeneration",
+   "Iron Metabolism Disorders"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Case Reports"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42760355",
+  "title": "Chemical Decompensation for Frontalis-Driven Multiple Eyelid Folds After Revision Double-Eyelid Surgery.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Reoperation",
+   "Botulinum Toxins, Type A",
+   "Blepharoplasty",
+   "Eyelids",
+   "Treatment Outcome",
+   "Ultrasonography",
+   "Follow-Up Studies",
+   "Facial Muscles"
+  ],
+  "mesh_major": [
+   "Botulinum Toxins, Type A",
+   "Blepharoplasty",
+   "Eyelids"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Case Reports"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "42838701",
+  "title": "Presumed transdermal superwarfarin toxicity in a pest control worker.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Vitamin K 1",
+   "Rodenticides",
+   "Occupational Exposure",
+   "Anticoagulants",
+   "Blood Coagulation Disorders",
+   "International Normalized Ratio",
+   "Administration, Cutaneous",
+   "Dyspnea"
+  ],
+  "mesh_major": [
+   "Rodenticides",
+   "Occupational Exposure",
+   "Anticoagulants",
+   "Blood Coagulation Disorders"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Case Reports"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42009625",
+  "title": "Unusual presentation of cone dysfunction consequent upon a homozygous FAM161A variant.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Retinal Cone Photoreceptor Cells",
+   "Homozygote",
+   "Eye Proteins",
+   "Electroretinography",
+   "Tomography, Optical Coherence",
+   "Color Vision Defects",
+   "Visual Acuity"
+  ],
+  "mesh_major": [
+   "Retinal Cone Photoreceptor Cells",
+   "Eye Proteins",
+   "Color Vision Defects"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Case Reports",
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43024287",
+  "title": "Lattice radiotherapy followed by chemoimmunotherapy for sustained disease control in bulky centrally located left hilar lung squamous cell carcinoma: A case report.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Lung Neoplasms",
+   "Carcinoma, Squamous Cell",
+   "Carboplatin",
+   "Paclitaxel",
+   "Antibodies, Monoclonal, Humanized",
+   "Carcinoma, Non-Small-Cell Lung",
+   "Tomography, X-Ray Computed",
+   "Immunotherapy",
+   "Antineoplastic Combined Chemotherapy Protocols"
+  ],
+  "mesh_major": [
+   "Lung Neoplasms",
+   "Carcinoma, Squamous Cell",
+   "Carcinoma, Non-Small-Cell Lung",
+   "Immunotherapy"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Case Reports"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "42087749",
+  "title": "Epithelioid Fibrous Histiocytoma with LRRFIP1::ALK Fusion and Smooth Muscle Hyperplasia.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Anaplastic Lymphoma Kinase",
+   "Histiocytoma, Benign Fibrous",
+   "Skin Neoplasms",
+   "Hyperplasia",
+   "Muscle, Smooth",
+   "Oncogene Proteins, Fusion",
+   "Gene Rearrangement",
+   "Epithelioid Cells"
+  ],
+  "mesh_major": [
+   "Anaplastic Lymphoma Kinase",
+   "Histiocytoma, Benign Fibrous",
+   "Skin Neoplasms",
+   "Muscle, Smooth"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Case Reports"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "42420238",
+  "title": "Non-Coding c.*6C>T Variant in RBM8A Associated With Thrombocytopenia-Absent Radius (TAR) Syndrome in Three Indian Patients.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Thrombocytopenia",
+   "Upper Extremity Deformities, Congenital",
+   "RNA-Binding Proteins",
+   "Radius",
+   "India",
+   "Congenital Bone Marrow Failure Syndromes",
+   "Chromosomes, Human, Pair 1",
+   "Alleles",
+   "3' Untranslated Regions",
+   "Genetic Predisposition to Disease",
+   "Chromosome Deletion",
+   "Pedigree"
+  ],
+  "mesh_major": [
+   "Thrombocytopenia",
+   "Upper Extremity Deformities, Congenital",
+   "RNA-Binding Proteins",
+   "Radius",
+   "Congenital Bone Marrow Failure Syndromes",
+   "Genetic Predisposition to Disease"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Case Reports"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42003828",
+  "title": "When Small Cells Matter: Diagnosing Bladder Small Cell Carcinoma on Urine Cytology.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Urinary Bladder Neoplasms",
+   "Carcinoma, Small Cell",
+   "Cytodiagnosis",
+   "Urinary Bladder",
+   "Carcinoma, Neuroendocrine",
+   "Urine",
+   "Transurethral Resection of Bladder",
+   "Immunohistochemistry"
+  ],
+  "mesh_major": [
+   "Urinary Bladder Neoplasms",
+   "Carcinoma, Small Cell",
+   "Carcinoma, Neuroendocrine"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Case Reports"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43188047",
+  "title": "Diagnosis of sialuria in two young adult brothers and possible association with intrahepatic cholangiocarcinoma - a case report.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Cholangiocarcinoma",
+   "Bile Duct Neoplasms",
+   "Siblings",
+   "Mutation, Missense",
+   "Sialic Acid Storage Disease",
+   "Multienzyme Complexes"
+  ],
+  "mesh_major": [
+   "Cholangiocarcinoma",
+   "Bile Duct Neoplasms",
+   "Sialic Acid Storage Disease"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Case Reports"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "42012434",
+  "title": "Management of a maxillary lateral incisor with a type III palatogingival groove and 2 roots: A case report.",
+  "study_type": "case_report",
+  "species": "humans",
+  "mesh": [
+   "Incisor",
+   "Tooth Root",
+   "Guided Tissue Regeneration, Periodontal",
+   "Maxilla"
+  ],
+  "mesh_major": [
+   "Incisor",
+   "Tooth Root"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Case Reports",
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "42498686",
+  "title": "Nasal Obstruction Is Reduced 5-7 Years After Radiofrequency Turbinate Reduction: Results From a Retrospective Observational Cohort Study.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Nasal Obstruction",
+   "Turbinates",
+   "Quality of Life",
+   "Retrospective Studies",
+   "Hypertrophy",
+   "Treatment Outcome",
+   "Radiofrequency Ablation",
+   "Time Factors",
+   "Catheter Ablation",
+   "Follow-Up Studies",
+   "Sino-Nasal Outcome Test",
+   "Surveys and Questionnaires"
+  ],
+  "mesh_major": [
+   "Nasal Obstruction",
+   "Turbinates",
+   "Quality of Life",
+   "Radiofrequency Ablation",
+   "Catheter Ablation"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "indexing": "Curated",
+  "split": "train"
+ },
+ {
+  "pmid": "40370216",
+  "title": "Clinical and Laboratory Indexes for Predicting Early and Late Responders to Lebrikizumab in Atopic Dermatitis: A Prospective Cohort Observational Study.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Chemokine CCL17",
+   "Dermatitis, Atopic",
+   "Eosinophils",
+   "Immunoglobulin E",
+   "L-Lactate Dehydrogenase",
+   "Neutrophils",
+   "Prospective Studies",
+   "Severity of Illness Index",
+   "Treatment Outcome",
+   "Antibodies, Monoclonal, Humanized"
+  ],
+  "mesh_major": [
+   "Dermatitis, Atopic",
+   "Antibodies, Monoclonal, Humanized"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "indexing": "Curated",
+  "split": "train"
+ },
+ {
+  "pmid": "42379289",
+  "title": "Symptom Prevalence and Impact on Lung Cancer Risk in the SUMMIT Study.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Lung Neoplasms",
+   "Prospective Studies",
+   "Prevalence",
+   "Early Detection of Cancer",
+   "Tomography, X-Ray Computed",
+   "Cough",
+   "Hemoptysis",
+   "Dyspnea",
+   "Weight Loss",
+   "Risk Factors"
+  ],
+  "mesh_major": [
+   "Lung Neoplasms",
+   "Early Detection of Cancer"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "indexing": "Automated",
+  "split": "train"
+ },
+ {
+  "pmid": "42319611",
+  "title": "Impact of fast-track pathway implementation on time to diagnosis, stage at diagnosis, and overall survival in head and neck cancer.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Head and Neck Neoplasms",
+   "Retrospective Studies",
+   "Neoplasm Staging",
+   "Referral and Consultation",
+   "Treatment Delay",
+   "Survival Rate",
+   "Time-to-Treatment"
+  ],
+  "mesh_major": [
+   "Head and Neck Neoplasms",
+   "Referral and Consultation",
+   "Time-to-Treatment"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "indexing": "Curated",
+  "split": "train"
+ },
+ {
+  "pmid": "38421148",
+  "title": "Femoral neck system as a safe alternative to cannulated compression screw and dynamic hip screw in femoral neck fractures: an early comparative study.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Bone Screws",
+   "Femoral Neck Fractures",
+   "Femur Neck",
+   "Fracture Fixation, Internal",
+   "Postoperative Complications",
+   "Proximal Femoral Fractures",
+   "Retrospective Studies",
+   "Treatment Outcome"
+  ],
+  "mesh_major": [
+   "Bone Screws",
+   "Femoral Neck Fractures",
+   "Femur Neck",
+   "Fracture Fixation, Internal"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Comparative Study",
+   "Journal Article",
+   "Multicenter Study",
+   "Observational Study"
+  ],
+  "indexing": "Curated",
+  "split": "train"
+ },
+ {
+  "pmid": "42467961",
+  "title": "Seq-ing the Truth: Baseline snRNA-Seq Links Endothelial IFN/TNF-NFκB Signaling and Smooth Muscle Bioenergetic Suppression to Arteriovenous Fistula Maturation.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Tumor Necrosis Factor-alpha",
+   "Signal Transduction",
+   "NF-kappa B",
+   "Arteriovenous Shunt, Surgical",
+   "Prospective Studies",
+   "Interferons",
+   "Muscle, Smooth, Vascular",
+   "Sequence Analysis, RNA",
+   "Energy Metabolism",
+   "RNA-Seq",
+   "Endothelium, Vascular",
+   "Endothelial Cells"
+  ],
+  "mesh_major": [
+   "Arteriovenous Shunt, Surgical",
+   "Muscle, Smooth, Vascular"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "indexing": "Curated",
+  "split": "val"
+ },
+ {
+  "pmid": "42608172",
+  "title": "Real-world outcomes of venetoclax plus hypomethylating agents in unfit acute myeloid leukaemia: Results of the GIMEMA AML2320 trial.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Leukemia, Myeloid, Acute",
+   "Sulfonamides",
+   "Bridged Bicyclo Compounds, Heterocyclic",
+   "Antineoplastic Combined Chemotherapy Protocols",
+   "Prospective Studies",
+   "Azacitidine",
+   "Treatment Outcome",
+   "Decitabine",
+   "Remission Induction",
+   "Disease-Free Survival"
+  ],
+  "mesh_major": [
+   "Leukemia, Myeloid, Acute",
+   "Sulfonamides",
+   "Bridged Bicyclo Compounds, Heterocyclic",
+   "Antineoplastic Combined Chemotherapy Protocols"
+  ],
+  "registry_ids": [
+   "NCT02993523",
+   "NCT04589728"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Multicenter Study",
+   "Observational Study"
+  ],
+  "indexing": "Curated",
+  "split": "val"
+ },
+ {
+  "pmid": "42313637",
+  "title": "Binge alcohol and cannabis co-use associated with depression in Black men.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Binge Drinking",
+   "Black or African American",
+   "Comorbidity",
+   "Cross-Sectional Studies",
+   "Depression"
+  ],
+  "mesh_major": [
+   "Binge Drinking",
+   "Black or African American",
+   "Depression"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "indexing": "Curated",
+  "split": "val"
+ },
+ {
+  "pmid": "40994410",
+  "title": "Respiratory and functional outcomes among severe COVID-19 infection survivors: a prospective observational study.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "COVID-19",
+   "Prospective Studies",
+   "Spirometry",
+   "Walk Test",
+   "Dyspnea",
+   "Malaysia",
+   "Survivors",
+   "SARS-CoV-2",
+   "Post-Acute COVID-19 Syndrome",
+   "Severity of Illness Index",
+   "Fatigue",
+   "Cough"
+  ],
+  "mesh_major": [
+   "COVID-19"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "indexing": "Curated",
+  "split": "val"
+ },
+ {
+  "pmid": "42849194",
+  "title": "Outcomes and complications of parathyroidectomy in otorhinolaryngology practice: A single-institution, 10-year retrospective observational study.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Parathyroidectomy",
+   "Retrospective Studies",
+   "Postoperative Complications",
+   "Treatment Outcome",
+   "Recurrent Laryngeal Nerve Injuries",
+   "Hyperparathyroidism",
+   "Incidence",
+   "Recurrence",
+   "Time Factors",
+   "Hypocalcemia",
+   "Vocal Cord Paralysis"
+  ],
+  "mesh_major": [
+   "Parathyroidectomy",
+   "Postoperative Complications",
+   "Hyperparathyroidism"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "indexing": "Curated",
+  "split": "val"
+ },
+ {
+  "pmid": "42448103",
+  "title": "Procedure-dependent relationship between procedural volume and self-perceived mastery: A two-year analysis of a military-civilian emergency training program.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Cross-Sectional Studies",
+   "Clinical Competence",
+   "Military Medicine",
+   "Internship and Residency",
+   "Emergency Medicine",
+   "Military Personnel",
+   "Self Concept",
+   "Focused Assessment with Sonography for Trauma"
+  ],
+  "mesh_major": [
+   "Clinical Competence",
+   "Military Medicine",
+   "Emergency Medicine",
+   "Military Personnel"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42842029",
+  "title": "Irregular follow-up is associated with poorer dietary adherence and iron deficiency in children with celiac disease.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Celiac Disease",
+   "Patient Compliance",
+   "Diet, Gluten-Free",
+   "Prospective Studies",
+   "Anemia, Iron-Deficiency",
+   "Follow-Up Studies",
+   "Iron Deficiencies"
+  ],
+  "mesh_major": [
+   "Celiac Disease",
+   "Patient Compliance",
+   "Diet, Gluten-Free",
+   "Anemia, Iron-Deficiency",
+   "Iron Deficiencies"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "43172757",
+  "title": "Hospital discharge readiness and patient-reported barriers to postoperative care transitions: a mixed-methods study in Türkiye.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Communication",
+   "Patient Discharge",
+   "Patient Education as Topic",
+   "Postoperative Care"
+  ],
+  "mesh_major": [
+   "Patient Discharge",
+   "Postoperative Care"
+  ],
+  "registry_ids": [
+   "NCT05660707"
+  ],
+  "pub_types": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42788993",
+  "title": "Sepsis Diagnostic Excellence: Development and Validation of a Theoretical Framework for Conceptualizing Accurate, Timely Sepsis Diagnosis.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Sepsis",
+   "United States",
+   "Qualitative Research",
+   "Emergency Service, Hospital",
+   "Interviews as Topic"
+  ],
+  "mesh_major": [
+   "Sepsis"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Observational Study",
+   "Validation Study",
+   "Multicenter Study"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42919768",
+  "title": "Influence of facial hair (clean-shaven, stubble, or beard) on the accuracy of 3-dimensional patient representation across four facial scanners: A clinical study.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Imaging, Three-Dimensional",
+   "Face",
+   "Hair",
+   "Smartphone",
+   "Smiling",
+   "Anatomic Landmarks"
+  ],
+  "mesh_major": [
+   "Imaging, Three-Dimensional",
+   "Face",
+   "Hair"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "41400630",
+  "title": "Comparison of uterine peristalsis in artificial hormone treatment versus aromatase inhibitor-stimulated frozen embryo transfer cycles.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Embryo Transfer",
+   "Aromatase Inhibitors",
+   "Peristalsis",
+   "Pregnancy Rate",
+   "Cryopreservation",
+   "Ovulation Induction",
+   "Uterus",
+   "Cohort Studies",
+   "Fertilization in Vitro"
+  ],
+  "mesh_major": [
+   "Embryo Transfer",
+   "Aromatase Inhibitors",
+   "Peristalsis",
+   "Ovulation Induction",
+   "Uterus"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Observational Study",
+   "Comparative Study"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42809731",
+  "title": "Racial and Ethnic Disparities in Treatment Cost and Utilization in Pediatric and Young Adult Acute Lymphoblastic Leukemia.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Ethnicity",
+   "Health Care Costs",
+   "Healthcare Disparities",
+   "Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+   "SEER Program",
+   "Survival Rate",
+   "United States",
+   "Racial Groups"
+  ],
+  "mesh_major": [
+   "Ethnicity",
+   "Health Care Costs",
+   "Healthcare Disparities",
+   "Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+   "Racial Groups"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "41555214",
+  "title": "Ultrasound and SNP-based cell-free DNA zygosity testing in twin pregnancies.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Pregnancy, Twin",
+   "Ultrasonography, Prenatal",
+   "Prospective Studies",
+   "Twins, Dizygotic",
+   "Chorion",
+   "Twins, Monozygotic",
+   "Cell-Free Nucleic Acids",
+   "Polymorphism, Single Nucleotide",
+   "Gestational Age",
+   "Placenta"
+  ],
+  "mesh_major": [
+   "Pregnancy, Twin",
+   "Ultrasonography, Prenatal",
+   "Chorion",
+   "Cell-Free Nucleic Acids",
+   "Polymorphism, Single Nucleotide"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Observational Study",
+   "Multicenter Study"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "43030262",
+  "title": "Nutritional Risk, Weight Loss, and Inflammatory Profiles During Autologous Stem Cell Transplantation: Clinical Correlates in Patients with Lymphoma and Multiple Myeloma.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Multiple Myeloma",
+   "Weight Loss",
+   "Lymphoma",
+   "Retrospective Studies",
+   "Transplantation, Autologous",
+   "Nutritional Status",
+   "Inflammation",
+   "Hematopoietic Stem Cell Transplantation",
+   "Risk Factors",
+   "Malnutrition",
+   "Nutrition Assessment",
+   "Length of Stay"
+  ],
+  "mesh_major": [
+   "Multiple Myeloma",
+   "Weight Loss",
+   "Lymphoma",
+   "Nutritional Status",
+   "Inflammation",
+   "Hematopoietic Stem Cell Transplantation",
+   "Malnutrition"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42265008",
+  "title": "Baseline Hepamet fibrosis score is associated with type 2 diabetes remission after bariatric surgery.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Diabetes Mellitus, Type 2",
+   "Bariatric Surgery",
+   "Retrospective Studies",
+   "Remission Induction",
+   "Liver Cirrhosis",
+   "Obesity, Morbid",
+   "Non-alcoholic Fatty Liver Disease"
+  ],
+  "mesh_major": [
+   "Diabetes Mellitus, Type 2",
+   "Bariatric Surgery",
+   "Liver Cirrhosis",
+   "Obesity, Morbid",
+   "Non-alcoholic Fatty Liver Disease"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42900648",
+  "title": "Complementary insurance and free-choice modality expenditure in Chile's public insurer Fonasa: Moral hazard or selection bias?",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Chile",
+   "Insurance, Health",
+   "Selection Bias",
+   "Health Expenditures"
+  ],
+  "mesh_major": [
+   "Insurance, Health",
+   "Health Expenditures"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "43188734",
+  "title": "Longitudinal Changes of Disability and Clinical Outcomes in Inflammatory Bowel Disease: A Prospective Multicenter Study.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Disability Evaluation",
+   "Disease Progression",
+   "Follow-Up Studies",
+   "Hospitalization",
+   "Inflammatory Bowel Diseases",
+   "Longitudinal Studies",
+   "Prospective Studies",
+   "Recurrence",
+   "Severity of Illness Index"
+  ],
+  "mesh_major": [
+   "Disability Evaluation",
+   "Inflammatory Bowel Diseases"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Multicenter Study",
+   "Observational Study"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "41766288",
+  "title": "Image-guided, urethra-sparing transperineal radiofrequency ablation for benign prostatic hyperplasia: a prospective bicenter outpatient study.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Ejaculation",
+   "Feasibility Studies",
+   "Lower Urinary Tract Symptoms",
+   "Outpatients",
+   "Prospective Studies",
+   "Prostatic Hyperplasia",
+   "Quality of Life",
+   "Radiofrequency Ablation",
+   "Reproducibility of Results",
+   "Treatment Outcome",
+   "Urethra"
+  ],
+  "mesh_major": [
+   "Prostatic Hyperplasia",
+   "Radiofrequency Ablation",
+   "Urethra"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Multicenter Study",
+   "Observational Study"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "43070100",
+  "title": "Mixed Reality-Based Telemedicine for Patients With Rheumatoid Arthritis in a Remote Island Setting: Single-Center, Observational, Pilot Feasibility Study.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Feasibility Studies",
+   "Arthritis, Rheumatoid",
+   "Pilot Projects",
+   "Telemedicine",
+   "Japan",
+   "Patient Reported Outcome Measures"
+  ],
+  "mesh_major": [
+   "Arthritis, Rheumatoid",
+   "Telemedicine"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "42805482",
+  "title": "Liver sinusoidal endothelial cells phenotypes as early predictors of sepsis-associated liver dysfunction.",
+  "study_type": "observational_study",
+  "species": "humans",
+  "mesh": [
+   "Sepsis",
+   "Prospective Studies",
+   "Endothelial Cells",
+   "Liver Diseases",
+   "Phenotype",
+   "Biomarkers",
+   "Liver",
+   "HLA-DR Antigens",
+   "Bilirubin",
+   "Flow Cytometry"
+  ],
+  "mesh_major": [
+   "Sepsis",
+   "Endothelial Cells",
+   "Liver Diseases",
+   "Liver"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Observational Study",
+   "Multicenter Study"
+  ],
+  "indexing": "Curated",
+  "split": "test"
+ },
+ {
+  "pmid": "43043576",
+  "title": "Milk yield and composition in Holstein cows supplemented with mixed Altoandina oat and Tithonia diversifolia silage as a partial replacement for concentrate in Colombian dairy production system.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "Cattle",
+   "Silage",
+   "Milk",
+   "Dairying",
+   "Avena",
+   "Asteraceae",
+   "Lactation",
+   "Diet",
+   "Colombia",
+   "Animal Feed",
+   "Dietary Supplements",
+   "Cross-Over Studies",
+   "Animal Nutritional Physiological Phenomena"
+  ],
+  "mesh_major": [
+   "Silage",
+   "Milk",
+   "Avena",
+   "Asteraceae",
+   "Lactation"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "train"
+ },
+ {
+  "pmid": "42944042",
+  "title": "Immunization with an Escherichia coli-Produced Hepatitis E Virus Genotype 3 Virus-like Particle (HEV-3_p495) Confers Protection Against HEV-3 and HEV-4 Challenge in Pigs.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "Hepatitis E virus",
+   "Hepatitis E",
+   "Swine",
+   "Vaccines, Virus-Like Particle",
+   "Escherichia coli",
+   "Swine Diseases",
+   "Genotype",
+   "Feces",
+   "RNA, Viral",
+   "Viral Hepatitis Vaccines",
+   "Cross Protection",
+   "Vaccination",
+   "Hepatitis Antibodies",
+   "Antibodies, Viral",
+   "Immunization"
+  ],
+  "mesh_major": [
+   "Hepatitis E virus",
+   "Hepatitis E",
+   "Vaccines, Virus-Like Particle",
+   "Escherichia coli",
+   "Swine Diseases",
+   "Viral Hepatitis Vaccines"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "train"
+ },
+ {
+  "pmid": "43046357",
+  "title": "Beyond Co-Localization: DeepCoEx Learns Exclusion-Aware Spatial Representations in Mass Spectrometry Imaging via Dual-Contrastive Learning.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "Metabolomics",
+   "Mass Spectrometry",
+   "Brain",
+   "Hordeum",
+   "Deep Learning"
+  ],
+  "mesh_major": [
+   "Metabolomics",
+   "Mass Spectrometry",
+   "Deep Learning"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "train"
+ },
+ {
+  "pmid": "43173170",
+  "title": "Chronic unpredictable mild stress is associated with an integrated behavioral and vagal-autonomic phenotype in male rats.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "Stress, Psychological",
+   "Rats, Sprague-Dawley",
+   "Vagus Nerve",
+   "Heart Rate",
+   "Behavior, Animal",
+   "Chronic Disease",
+   "Body Weight",
+   "Autonomic Nervous System",
+   "Anxiety",
+   "Phenotype",
+   "Blood Pressure",
+   "Choline O-Acetyltransferase",
+   "Proto-Oncogene Proteins c-fos",
+   "Electrocardiography"
+  ],
+  "mesh_major": [
+   "Stress, Psychological",
+   "Vagus Nerve",
+   "Behavior, Animal",
+   "Autonomic Nervous System"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "train"
+ },
+ {
+  "pmid": "42961953",
+  "title": "Genome compartmentalization in a fungal insect pathogen reveals a second mating-type locus on an accessory chromosome.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "Metarhizium",
+   "Genes, Mating Type, Fungal",
+   "Genome, Fungal",
+   "Chromosomes, Fungal"
+  ],
+  "mesh_major": [
+   "Metarhizium",
+   "Genes, Mating Type, Fungal",
+   "Genome, Fungal",
+   "Chromosomes, Fungal"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "train"
+ },
+ {
+  "pmid": "43063704",
+  "title": "Improved sperm quality and cryo-induced epigenetic changes in sterlet via density-gradient sorting.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "Cryopreservation",
+   "Spermatozoa",
+   "Epigenesis, Genetic",
+   "Centrifugation, Density Gradient",
+   "DNA Methylation",
+   "Semen Preservation",
+   "Semen Analysis",
+   "Fishes",
+   "Sperm Motility"
+  ],
+  "mesh_major": [
+   "Cryopreservation",
+   "Spermatozoa",
+   "Epigenesis, Genetic",
+   "Semen Preservation",
+   "Semen Analysis",
+   "Fishes"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "val"
+ },
+ {
+  "pmid": "42986540",
+  "title": "7-Hydroxyflavone Attenuates Amyloid-β-Induced Alzheimer's Disease-Like Pathology Through Modulation of ROS/NLRP3 Inflammasome Signaling.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "NLR Family, Pyrin Domain-Containing 3 Protein",
+   "Alzheimer Disease",
+   "Amyloid beta-Peptides",
+   "Inflammasomes",
+   "Reactive Oxygen Species",
+   "Signal Transduction",
+   "Peptide Fragments",
+   "Neuroprotective Agents",
+   "Flavones",
+   "Flavonoids"
+  ],
+  "mesh_major": [
+   "NLR Family, Pyrin Domain-Containing 3 Protein",
+   "Alzheimer Disease",
+   "Amyloid beta-Peptides",
+   "Inflammasomes",
+   "Reactive Oxygen Species",
+   "Neuroprotective Agents",
+   "Flavones",
+   "Flavonoids"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "val"
+ },
+ {
+  "pmid": "42987251",
+  "title": "Overcoming environmental constraints: octopus uses 3-step or 4-step strategies to squeeze through small holes.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "Octopodiformes",
+   "Robotics",
+   "Biomechanical Phenomena",
+   "Behavior, Animal",
+   "Environment"
+  ],
+  "mesh_major": [
+   "Octopodiformes"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "val"
+ },
+ {
+  "pmid": "43046377",
+  "title": "Second-Derivative IR Spectroscopy Reveals Hidden Modes of Structural Organization within Conformational Disorder.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "Spectroscopy, Fourier Transform Infrared",
+   "Circular Dichroism",
+   "Molecular Dynamics Simulation",
+   "Intrinsically Disordered Proteins",
+   "Protein Structure, Secondary",
+   "Protein Conformation",
+   "Bombyx"
+  ],
+  "mesh_major": [
+   "Intrinsically Disordered Proteins"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "val"
+ },
+ {
+  "pmid": "42969925",
+  "title": "Rhg1-mediated selective autophagy degrades the nematode effector HgGID to increase soybean cyst nematode resistance.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "Glycine max",
+   "Autophagy",
+   "Plant Diseases",
+   "Disease Resistance",
+   "Tylenchoidea",
+   "Helminth Proteins",
+   "Host-Parasite Interactions",
+   "Soluble N-Ethylmaleimide-Sensitive Factor Attachment Proteins"
+  ],
+  "mesh_major": [
+   "Glycine max",
+   "Autophagy",
+   "Plant Diseases",
+   "Disease Resistance",
+   "Tylenchoidea",
+   "Helminth Proteins"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "val"
+ },
+ {
+  "pmid": "43121030",
+  "title": "An allele-specific expression atlas across ancestries and tissues provides new insights into adaptive evolution of cattle.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "Cattle",
+   "Alleles",
+   "Adaptation, Biological",
+   "Biological Evolution",
+   "Altitude",
+   "Evolution, Molecular",
+   "Haplotypes"
+  ],
+  "mesh_major": [
+   "Adaptation, Biological"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43051099",
+  "title": "Polycyclic aromatic hydrocarbons in Pacific herring from the Sea of Okhotsk: accumulation patterns, potential sources, and sex-related differences.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "Polycyclic Aromatic Hydrocarbons",
+   "Fishes",
+   "Water Pollutants, Chemical",
+   "Environmental Monitoring",
+   "Muscles",
+   "Liver",
+   "Gonads",
+   "Japan"
+  ],
+  "mesh_major": [
+   "Polycyclic Aromatic Hydrocarbons",
+   "Fishes",
+   "Water Pollutants, Chemical",
+   "Environmental Monitoring"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43055153",
+  "title": "Distinct patterns of multisensory integration underly the expression of flavor preferences and aversions in rats.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "Food Preferences",
+   "Odorants",
+   "Olfactory Perception",
+   "Taste Perception",
+   "Taste"
+  ],
+  "mesh_major": [
+   "Food Preferences",
+   "Olfactory Perception",
+   "Taste Perception",
+   "Taste"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43191625",
+  "title": "Vagal regulation of adrenergic tone impacts effective antiviral immunity in the central nervous system.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "Vagus Nerve",
+   "Murine hepatitis virus",
+   "Microglia",
+   "Central Nervous System",
+   "Vagotomy",
+   "Receptors, Adrenergic, beta-2",
+   "CD8-Positive T-Lymphocytes",
+   "Catecholamines",
+   "Mice, Inbred C57BL",
+   "Brain"
+  ],
+  "mesh_major": [
+   "Vagus Nerve",
+   "Murine hepatitis virus",
+   "Central Nervous System"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43024184",
+  "title": "The intracellular region of truncated neurotrophin receptor TrkB-T1 is sufficient to promote brain glial reactivity, neuroinflammation and neurotoxicity.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "Receptor, trkB",
+   "Neuroglia",
+   "Brain",
+   "Neuroinflammatory Diseases",
+   "Neurons",
+   "Astrocytes",
+   "Cell-Penetrating Peptides"
+  ],
+  "mesh_major": [
+   "Receptor, trkB",
+   "Neuroglia",
+   "Brain",
+   "Neuroinflammatory Diseases"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "42942494",
+  "title": "A Stepwise Preclinical Microvascular Training Model Based on the Superficial Inferior Epigastric Vessel Flap in the Rat: A Pilot Study.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "Pilot Projects",
+   "Rats, Wistar",
+   "Anastomosis, Surgical",
+   "Epigastric Arteries",
+   "Microsurgery",
+   "Surgical Flaps",
+   "Recipient Vessels",
+   "Models, Animal"
+  ],
+  "mesh_major": [
+   "Epigastric Arteries",
+   "Microsurgery",
+   "Surgical Flaps"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "42920189",
+  "title": "Can mesenchymal stem cell and retinoic acid therapies more effectively reduce lung damage due to bronchopulmonary dysplasia?",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "Tretinoin",
+   "Bronchopulmonary Dysplasia",
+   "Mesenchymal Stem Cell Transplantation",
+   "Rats, Wistar",
+   "Disease Models, Animal",
+   "Animals, Newborn",
+   "Immunohistochemistry"
+  ],
+  "mesh_major": [
+   "Tretinoin",
+   "Bronchopulmonary Dysplasia",
+   "Mesenchymal Stem Cell Transplantation"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "42969040",
+  "title": "Short-Term Unacylated Ghrelin Administration Improves Pyruvate Tolerance Without Chronically Altering Skeletal Muscle, Liver, or Adipose Tissue Insulin Response in Healthy Rats.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "Muscle, Skeletal",
+   "Ghrelin",
+   "Rats, Sprague-Dawley",
+   "Insulin",
+   "Liver",
+   "Adipose Tissue",
+   "Pyruvic Acid",
+   "Glucose",
+   "Proto-Oncogene Proteins c-akt"
+  ],
+  "mesh_major": [
+   "Muscle, Skeletal",
+   "Ghrelin",
+   "Insulin",
+   "Liver",
+   "Adipose Tissue",
+   "Pyruvic Acid"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43159734",
+  "title": "Surface Modification of Titanium Implants with Epigallocatechin Gallate-Chitosan Microspheres Enhances Bone Regeneration and Interfacial Osseointegration via Immunomodulation.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "Titanium",
+   "Bone Regeneration",
+   "Microspheres",
+   "Chitosan",
+   "Surface Properties",
+   "Osseointegration",
+   "Catechin",
+   "Biocompatible Materials",
+   "Materials Testing",
+   "Particle Size",
+   "Immunomodulation",
+   "Osteogenesis",
+   "Mesenchymal Stem Cells",
+   "Prostheses and Implants"
+  ],
+  "mesh_major": [
+   "Titanium",
+   "Bone Regeneration",
+   "Microspheres",
+   "Chitosan",
+   "Osseointegration",
+   "Catechin",
+   "Biocompatible Materials"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43030227",
+  "title": "α-Ketoglutarate Alleviates the Pathogenesis of Systemic Lupus Erythematosus via Reducing Oxidative Stress and Attenuating Excessive Immune Response.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "Lupus Erythematosus, Systemic",
+   "Ketoglutaric Acids",
+   "Oxidative Stress",
+   "Mice, Inbred BALB C",
+   "Disease Models, Animal",
+   "Kidney",
+   "Antibodies, Antinuclear",
+   "Cytokines",
+   "Terpenes",
+   "Adenosine Triphosphate",
+   "Antioxidants"
+  ],
+  "mesh_major": [
+   "Lupus Erythematosus, Systemic",
+   "Ketoglutaric Acids",
+   "Oxidative Stress"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43109085",
+  "title": "DNA motif composition shapes NANOG-SOX2-OCT4 condensates through emergent transcription factor interactions.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "SOXB1 Transcription Factors",
+   "Octamer Transcription Factor-3",
+   "Nanog Homeobox Protein",
+   "DNA",
+   "Nucleotide Motifs",
+   "Molecular Dynamics Simulation",
+   "Protein Binding",
+   "Transcription, Genetic"
+  ],
+  "mesh_major": [
+   "SOXB1 Transcription Factors",
+   "Octamer Transcription Factor-3",
+   "Nanog Homeobox Protein",
+   "DNA",
+   "Nucleotide Motifs"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43123914",
+  "title": "Modeling echolocation as an active pursuit of information via infotaxis.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "Echolocation",
+   "Algorithms",
+   "Models, Biological",
+   "Computational Biology",
+   "Computer Simulation"
+  ],
+  "mesh_major": [
+   "Echolocation",
+   "Models, Biological"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43118144",
+  "title": "Metatranscriptomic analysis of struvite uroliths in dogs and cats: beyond urease to diverse ammonia-producing pathways.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "Dogs",
+   "Struvite",
+   "Cats",
+   "Cat Diseases",
+   "Dog Diseases",
+   "Ammonia",
+   "Urease",
+   "Urolithiasis",
+   "Microbiota",
+   "Bacteria"
+  ],
+  "mesh_major": [
+   "Struvite",
+   "Cat Diseases",
+   "Dog Diseases",
+   "Urolithiasis"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43208589",
+  "title": "Integrated morphological and molecular identification of Echinometra vanbrunti (Echinodermata: Echinoidea) from the Ecuadorian coast as a potential model species for experimental biology.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "Ecuador",
+   "Phylogeny",
+   "Electron Transport Complex IV",
+   "Sea Urchins",
+   "Bayes Theorem"
+  ],
+  "mesh_major": [
+   "Sea Urchins"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ },
+ {
+  "pmid": "43082753",
+  "title": "Inducible RPE-Specific Prominin-1 Disruption in Mouse Reveals RPE-Driven Mechanisms of Retinal Degeneration.",
+  "study_type": "animal_or_lab_study",
+  "species": "animals",
+  "mesh": [
+   "Retinal Pigment Epithelium",
+   "AC133 Antigen",
+   "Retinal Degeneration",
+   "Disease Models, Animal",
+   "Epithelial-Mesenchymal Transition",
+   "Autophagy",
+   "Mice, Knockout"
+  ],
+  "mesh_major": [
+   "Retinal Pigment Epithelium",
+   "AC133 Antigen",
+   "Retinal Degeneration"
+  ],
+  "registry_ids": [],
+  "pub_types": [
+   "Journal Article"
+  ],
+  "indexing": "Automated",
+  "split": "test"
+ }
+]

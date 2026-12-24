@@ -1,0 +1,63 @@
+# Local model tests: Muse Glimmer 1.5 and Qwen 4 on a Mac
+
+These are the tests behind my article *Use Glimmer for local coding and Qwen 4 for speed* on [suhailmughal.com](https://www.suhailmughal.com). They compare two free AI models that run on one Mac: Muse Glimmer 1.5 (30B) from Meta and Qwen 4 (35B-A3B) from Alibaba. The repository has the requests, the held-out tests, the answer keys, the answers of the models and the predictions.
+
+I used AI to design and run the tests. Claude Opus 5.6, in Claude Code, wrote the programs, the claims and most of the tests. OpenAI Codex labeled the hard claims and the 10 clinical abstracts without the answer keys.
+
+## Results
+
+| Test | Thinking | Glimmer | Qwen 4 | Files |
+|---|---|---|---|---|
+| Code, 12 tasks, 3 attempts each | high | 35 of 36 | 21 of 36 | `codebench.py`, `pytasks/`, `vendor_cpp/tasks/` |
+| Code, 12 tasks, 3 attempts each | xhigh | 32 of 36 | 24 of 36 | the same |
+| Five more C++ tasks, 3 attempts each | high | 14 of 15 | not tested | `everyday.py`, `vendor_cpp/tasks2/` |
+| PubMed index, 105 abstracts (0 to 1) | low | 0.728 | 0.724 | `metadata.py` |
+| PubMed index, 105 abstracts (0 to 1) | high | 0.747 | 0.727 | `metadata.py` |
+| Drugs, conditions and patients, 10 abstracts, 3 attempts each | low | 177 of 180 | 175 of 180 | `roles.py` |
+| PubMed index through DSPy (0 to 1) | low | 0.734 | 0.710 | `dspy_bench.py` |
+| Plain-language summaries, 100 articles (0 to 1) | low | 0.688 | 0.639 | `dspy_bench.py` |
+| arXiv: subject category, 60 papers | low | 47 of 60 | 43 of 60 | `ai_papers.py` |
+| arXiv: hard claims | low and high | 35 of 35 | 35 of 35 | `ai_papers.py` |
+| Logic and statistics | high | 42 of 42 | 40 of 42 | `qa.py` |
+| Exam questions (MMLU-Pro), 120 | low | 85.8% | 87.5% | `qa.py` |
+| LangGraph agent, 11 scenarios, 2 attempts each | low | 22 of 22 | 15 of 22 | `langgraph_test/agent_bench.py` |
+
+The article explains each result and its limits. `PREDICTIONS.md` has the predictions, the rule for a winner, the changes during the tests, and the outcomes. The predictions were written before each test, but this repository was made later, so its history does not prove the dates.
+
+## See the scores again
+
+You do not need a model for this step. The answers are in `results/`.
+
+```
+uv sync
+uv run python score.py
+uv run python roles.py score
+```
+
+## Run the tests again
+
+You need a Mac with enough memory for the models (33 GB and 43 GB in my test), [Ollama](https://ollama.com) and [uv](https://docs.astral.sh/uv/). I used Ollama 0.40.25 with a context of 49,152 tokens.
+
+```
+ollama pull muse-glimmer-1.5:30b-nvfp4
+ollama pull qwen4:35b-a3b
+uv run python fetch_texts.py
+mv results results-published
+uv run python metadata.py glimmer low
+uv run python roles.py glimmer 3
+```
+
+- **C++ tasks:** the large test files are in a separate download. Get `large-cases.tar.gz` from the Releases page, and extract it in the main folder.
+- **The code tests run programs that a model wrote.** The graders use the macOS sandbox, but examine them before you run them.
+- **LangGraph:** first install `langgraph`, `langchain-ollama` and `langchain-openai` (`uv pip install ...`). Then use `ROUTE=openai`. With `ChatOllama`, Glimmer fails when it uses a tool, because the ID of the tool call is lost.
+
+## What is not here
+
+- **The abstracts.** They belong to their authors and publishers. `fetch_texts.py` gets them from PubMed and arXiv.
+- **The questions of MMLU-Pro and SimpleQA Verified.** The files have only the IDs and the correct answers.
+- **The articles and the scoring program of the summary test,** which are from an earlier project. `results/summary_scores.json` has the score of each summary.
+- **The thinking text of the models,** because it quotes the abstracts. For the claims and the exam questions, only the final answer is here.
+
+## License
+
+The code and the tests have the MIT License. The MeSH list is from the US National Library of Medicine.

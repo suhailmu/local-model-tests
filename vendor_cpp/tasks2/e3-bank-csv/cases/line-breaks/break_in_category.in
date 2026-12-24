@@ -1,0 +1,6 @@
+Date,Description,Amount,Category,Status,Balance
+2026-11-02,Shop,-3.00,Groceries,Posted,1
+2026-11-03,"Pay
+slip",100.00,Income,Posted,"1,000.00"
+2026-11-04,"Shop
+,""x""",-4.00,Groceries,Pending,1

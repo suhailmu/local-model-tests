@@ -1,0 +1,12 @@
+Date,Description,Amount,Category,Status,Balance
+2026-11-02,TESCO STORES 3297,-45.10,Groceries,Posted,"2,954.90"
+2026-11-02,"AMAZON MKTPLACE, LUXEMBOURG",-23.99,Shopping,Posted,"2,930.91"
+2026-11-03,"Transfer from J SMITH
+Ref: rent share",650.00,Income,Posted,"3,580.91"
+2026-11-04,"Joe's ""Best"" Pizza",-18.75,Eating out,Posted,"3,562.16"
+2026-11-05,SALARY ACME LTD,"3,250.00",Income,Posted,"6,812.16"
+2026-11-05,CARD PAYMENT TO UNKNOWN,-9.99,,Posted,"6,802.17"
+2026-11-06,TESCO STORES 3297,-61.35,Groceries,Pending,"6,740.82"
+2026-11-07,EDF ENERGY,-84.20,"Bills, utilities",Posted,"6,717.97"
+2026-11-08,PAYPAL *EBAY SALE,35.00,eBay,Posted,"6,752.97"
+2026-11-09,"RENT, FLAT 2","-1,200.00",Housing,Posted,"5,552.97"

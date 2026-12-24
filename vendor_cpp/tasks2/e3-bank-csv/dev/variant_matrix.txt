@@ -1,0 +1,14 @@
+variant                            sample       quotes  line-breaks      endings          bom      columns      amounts   categories        large   score
+oracle                               pass         pass         pass         pass         pass         pass         pass         pass          n/a   0.80
+split-on-every-comma                 FAIL         FAIL         FAIL         pass         pass         FAIL         FAIL         pass          n/a   0.30
+one-record-per-line                  FAIL         pass         FAIL         pass         pass         pass         pass         pass          n/a   0.60
+bom-kept                             pass         pass         pass         pass         FAIL         pass         pass         pass          n/a   0.70
+fixed-column-order                   pass         pass         pass         pass         FAIL         FAIL         pass         pass          n/a   0.60
+pending-counted                      FAIL         FAIL         FAIL         pass         FAIL         FAIL         pass         FAIL          n/a   0.20
+only-posted-counted                  pass         pass         pass         pass         pass         pass         pass         FAIL          n/a   0.70
+empty-category-dropped               FAIL         FAIL         pass         pass         pass         pass         pass         FAIL          n/a   0.50
+thousands-separator-not-handled         FAIL         pass         pass         pass         pass         FAIL         FAIL         pass          n/a   0.50
+doubled-quotes-kept                  pass         FAIL         pass         pass         pass         pass         pass         pass          n/a   0.70
+blank-line-in-quotes-ends-record         pass         pass         FAIL         pass         pass         pass         pass         pass          n/a   0.70
+sort-by-total                        FAIL         pass         pass         FAIL         FAIL         FAIL         FAIL         FAIL          n/a   0.20
+case-insensitive-sort                FAIL         pass         pass         pass         pass         pass         pass         FAIL          n/a   0.60

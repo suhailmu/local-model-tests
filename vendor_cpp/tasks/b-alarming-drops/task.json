@@ -1,0 +1,25 @@
+{
+  "id": "b-alarming-drops",
+  "title": "Alarming drops: count pairs with a[i]-a[j] > j-i, n up to 1,000,000",
+  "kind": "algorithm",
+  "langs": [
+    "cpp"
+  ],
+  "limits": {
+    "cpp": {
+      "time_s": 3.0,
+      "mem_mb": 256
+    }
+  },
+  "compare": "tokens",
+  "groups": {
+    "sample": 1,
+    "small": 2,
+    "medium": 2,
+    "large": 2
+  },
+  "generated": [
+    "medium",
+    "large"
+  ]
+}

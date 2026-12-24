@@ -1,0 +1,6 @@
+Date,Description,Amount,Category,Status,Balance
+2026-11-02,A,-1.00,Groceries,Settled,1
+2026-11-02,B,-2.00,Groceries,,1
+2026-11-03,C,-3.00,Travel,Cleared,1
+2026-11-03,D,-4.00,Travel,Pending,1
+2026-11-04,E,-5.00,Travel,Posted,1

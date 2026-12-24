@@ -1,0 +1,138 @@
+{
+ "42778148": {
+  "tested_treatment": "Lorundrostat",
+  "comparator": "Placebo",
+  "background_treatments": [
+   "Sodium-glucose cotransporter-2 inhibitor",
+   "Renin-angiotensin-aldosterone system blocker"
+  ],
+  "treated_problem": "Uncontrolled hypertension and albuminuria in chronic kidney disease",
+  "conditions_all_patients": [
+   "Uncontrolled hypertension",
+   "Chronic kidney disease",
+   "Albuminuria"
+  ],
+  "conditions_some_patients": [
+   "Type 2 diabetes"
+  ]
+ },
+ "42555195": {
+  "tested_treatment": "Esaxerenone add-on therapy",
+  "comparator": "Angiotensin II receptor blocker dose escalation",
+  "background_treatments": [
+   "Angiotensin II receptor blocker therapy (dose differed between groups)"
+  ],
+  "treated_problem": "Albuminuria, hypertension, and oxidative stress in type 2 diabetes",
+  "conditions_all_patients": [
+   "Hypertension",
+   "Type 2 diabetes mellitus",
+   "Albuminuria"
+  ],
+  "conditions_some_patients": []
+ },
+ "43109210": {
+  "tested_treatment": "Adjunctive oral semaglutide",
+  "comparator": "Placebo",
+  "background_treatments": [],
+  "treated_problem": "Impaired health-related quality of life in major depressive disorder",
+  "conditions_all_patients": [
+   "Major depressive disorder"
+  ],
+  "conditions_some_patients": []
+ },
+ "42251764": {
+  "tested_treatment": "Evolocumab",
+  "comparator": "Matching placebo",
+  "background_treatments": [],
+  "treated_problem": "Risk of first cardiovascular events in patients with high-risk diabetes",
+  "conditions_all_patients": [
+   "High-risk diabetes (population included in this analysis)",
+   "LDL cholesterol at least 90 mg/dL"
+  ],
+  "conditions_some_patients": [
+   "Qualifying atherosclerosis"
+  ]
+ },
+ "42680109": {
+  "tested_treatment": "Nemolizumab",
+  "comparator": "Placebo",
+  "background_treatments": [
+   "Hemodialysis"
+  ],
+  "treated_problem": "Chronic kidney disease-associated pruritus",
+  "conditions_all_patients": [
+   "Chronic kidney disease",
+   "Chronic kidney disease-associated pruritus"
+  ],
+  "conditions_some_patients": []
+ },
+ "42467386": {
+  "tested_treatment": "Empagliflozin",
+  "comparator": "Placebo",
+  "background_treatments": [
+   "Percutaneous coronary intervention"
+  ],
+  "treated_problem": "ST-elevation myocardial infarction: recovery of left ventricular function and prevention of major adverse cardiac events",
+  "conditions_all_patients": [
+   "ST-elevation myocardial infarction"
+  ],
+  "conditions_some_patients": [
+   "Diabetes (type unspecified)"
+  ]
+ },
+ "42980248": {
+  "tested_treatment": "Metformin",
+  "comparator": "Matching placebo",
+  "background_treatments": [
+   "Standard COPD treatment (unspecified)"
+  ],
+  "treated_problem": "Progression of chronic obstructive pulmonary disease",
+  "conditions_all_patients": [
+   "Clinically stable chronic obstructive pulmonary disease",
+   "Centrilobular emphysema on computed tomography",
+   "Accelerated FEV1 decline"
+  ],
+  "conditions_some_patients": []
+ },
+ "41027507": {
+  "tested_treatment": "Intravenous ferric carboxymaltose",
+  "comparator": "Placebo",
+  "background_treatments": [],
+  "treated_problem": "Heart failure with iron deficiency",
+  "conditions_all_patients": [
+   "Heart failure with left ventricular ejection fraction at most 45%",
+   "Iron deficiency"
+  ],
+  "conditions_some_patients": [
+   "Ischemic etiology of heart failure",
+   "Nonischemic etiology of heart failure"
+  ]
+ },
+ "43199700": {
+  "tested_treatment": "Crocin supplementation",
+  "comparator": "Placebo",
+  "background_treatments": [
+   "Metformin"
+  ],
+  "treated_problem": "Atherogenic risk, inflammation, LDL oxidation, and endothelial dysfunction in type 2 diabetes",
+  "conditions_all_patients": [
+   "Type 2 diabetes mellitus"
+  ],
+  "conditions_some_patients": []
+ },
+ "42836357": {
+  "tested_treatment": "Dupilumab",
+  "comparator": "Placebo during the initial 24-week comparison",
+  "background_treatments": [],
+  "treated_problem": "Eosinophilic oesophagitis",
+  "conditions_all_patients": [
+   "Eosinophilic oesophagitis"
+  ],
+  "conditions_some_patients": [
+   "History of asthma",
+   "History of allergic rhinitis",
+   "History of atopic dermatitis",
+   "History of food allergy"
+  ]
+ }
+}

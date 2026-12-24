@@ -1,0 +1,17 @@
+HELD O-5 H-3 2
+HELD O-6 H-3 3
+HELD O-5 H-5 9
+H-3 9 held 5
+  A 9
+H-4 9
+  A 9
+H-5 9 held 9
+  B 9
+END
+H-3 9 held 5
+  C 9
+H-4 9
+  A 9
+H-5 9 held 9
+  B 9
+END

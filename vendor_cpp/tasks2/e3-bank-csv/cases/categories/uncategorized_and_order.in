@@ -1,0 +1,9 @@
+Date,Description,Amount,Category,Status,Balance
+2026-11-02,A,-1.00,groceries,Posted,1
+2026-11-02,B,-2.00,Groceries,Posted,1
+2026-11-03,C,-3.00,,Posted,1
+2026-11-03,D,-4.00,Épicerie,Posted,1
+2026-11-04,E,-5.00,Zoo,Posted,1
+2026-11-04,F,-6.00,,Posted,1
+2026-11-05,G,-7.00,apples,Posted,1
+2026-11-05,H,-8.00,Bills,Posted,1

@@ -1,0 +1,502 @@
+[
+ {
+  "id": "sqa213",
+  "a": "KTVU",
+  "topic": "TV shows"
+ },
+ {
+  "id": "sqa3037",
+  "a": "9 January 2012",
+  "topic": "Sports"
+ },
+ {
+  "id": "sqa299",
+  "a": "Pacific Ocean",
+  "topic": "Geography"
+ },
+ {
+  "id": "sqa3066",
+  "a": "40,000 dollars (acceptable range: anything between 38,000 and 42,000 dollars)",
+  "topic": "Other"
+ },
+ {
+  "id": "sqa1990",
+  "a": "107",
+  "topic": "Politics"
+ },
+ {
+  "id": "sqa2551",
+  "a": "175 (acceptable range: anything between 173 and 177)",
+  "topic": "Geography"
+ },
+ {
+  "id": "sqa285",
+  "a": "The right arm",
+  "topic": "Music"
+ },
+ {
+  "id": "sqa1061",
+  "a": "Charles Alfred Maguire.",
+  "topic": "Politics"
+ },
+ {
+  "id": "sqa4188",
+  "a": "François de Malherbe.",
+  "topic": "History"
+ },
+ {
+  "id": "sqa1070",
+  "a": "En Marche!",
+  "topic": "Politics"
+ },
+ {
+  "id": "sqa589",
+  "a": "Islamia College of Science and Commerce",
+  "topic": "Other"
+ },
+ {
+  "id": "sqa3328",
+  "a": "Hyacinths",
+  "topic": "Art"
+ },
+ {
+  "id": "sqa237",
+  "a": "3437 Kapitsa",
+  "topic": "Science and technology"
+ },
+ {
+  "id": "sqa4157",
+  "a": "Bloomington, Indiana",
+  "topic": "Geography"
+ },
+ {
+  "id": "sqa890",
+  "a": "Asahis",
+  "topic": "Sports"
+ },
+ {
+  "id": "sqa1190",
+  "a": "1967",
+  "topic": "Art"
+ },
+ {
+  "id": "sqa2892",
+  "a": "1858",
+  "topic": "Music"
+ },
+ {
+  "id": "sqa2960",
+  "a": "Monthey",
+  "topic": "Sports"
+ },
+ {
+  "id": "sqa2277",
+  "a": "Two",
+  "topic": "Geography"
+ },
+ {
+  "id": "sqa2382",
+  "a": "Caridea",
+  "topic": "Science and technology"
+ },
+ {
+  "id": "sqa3442",
+  "a": "1865",
+  "topic": "Science and technology"
+ },
+ {
+  "id": "sqa1016",
+  "a": "1976",
+  "topic": "Science and technology"
+ },
+ {
+  "id": "sqa2783",
+  "a": "41",
+  "topic": "Geography"
+ },
+ {
+  "id": "sqa466",
+  "a": "Lydia Canaan",
+  "topic": "Music"
+ },
+ {
+  "id": "sqa692",
+  "a": "January 1956",
+  "topic": "Other"
+ },
+ {
+  "id": "sqa3593",
+  "a": "1838",
+  "topic": "History"
+ },
+ {
+  "id": "sqa2313",
+  "a": "1213 (acceptable range: anything between 1199 and 1226)",
+  "topic": "Music"
+ },
+ {
+  "id": "sqa1955",
+  "a": "Kabon",
+  "topic": "Politics"
+ },
+ {
+  "id": "sqa69",
+  "a": "15th place",
+  "topic": "Sports"
+ },
+ {
+  "id": "sqa2817",
+  "a": "Pikaia Lodge",
+  "topic": "Other"
+ },
+ {
+  "id": "sqa3945",
+  "a": "August 9, 2019",
+  "topic": "Other"
+ },
+ {
+  "id": "sqa1782",
+  "a": "41",
+  "topic": "History"
+ },
+ {
+  "id": "sqa2307",
+  "a": "1 year, 161 days (acceptable range: 1 year, anything between 160 and 162 days)",
+  "topic": "Politics"
+ },
+ {
+  "id": "sqa1221",
+  "a": "41:18 (acceptable range: anything between 41:17 and 41:19)",
+  "topic": "Sports"
+ },
+ {
+  "id": "sqa867",
+  "a": "three",
+  "topic": "Art"
+ },
+ {
+  "id": "sqa3005",
+  "a": "Matthew McClurkin",
+  "topic": "Music"
+ },
+ {
+  "id": "sqa3704",
+  "a": "John Perry",
+  "topic": "Science and technology"
+ },
+ {
+  "id": "sqa308",
+  "a": "Oliver Purnell",
+  "topic": "Sports"
+ },
+ {
+  "id": "sqa815",
+  "a": "H. T. Habershon's evangelical Christian boarding school",
+  "topic": "Other"
+ },
+ {
+  "id": "sqa1929",
+  "a": "91 Aegina",
+  "topic": "Science and technology"
+ },
+ {
+  "id": "sqa862",
+  "a": "Sts. Simon and Jude",
+  "topic": "Geography"
+ },
+ {
+  "id": "sqa3007",
+  "a": "1480 English guineas (acceptable range: anything between 1465 and 1495 English guineas)",
+  "topic": "Art"
+ },
+ {
+  "id": "sqa2625",
+  "a": "Loyola University, New Orleans",
+  "topic": "Politics"
+ },
+ {
+  "id": "sqa1838",
+  "a": "Takumi Minamino",
+  "topic": "Sports"
+ },
+ {
+  "id": "sqa2391",
+  "a": "May 28, 1964",
+  "topic": "Politics"
+ },
+ {
+  "id": "sqa4251",
+  "a": "100 MHz (acceptable range: anything between 99 and 101 MHz)",
+  "topic": "Science and technology"
+ },
+ {
+  "id": "sqa687",
+  "a": "8,282 (acceptable range: anything between 8199 and 8365)",
+  "topic": "Politics"
+ },
+ {
+  "id": "sqa2407",
+  "a": "BenJamin P. Johnson",
+  "topic": "Art"
+ },
+ {
+  "id": "sqa3120",
+  "a": "Juan Pablo Guzmán Perdomo",
+  "topic": "Sports"
+ },
+ {
+  "id": "sqa1049",
+  "a": "January 25, 1991",
+  "topic": "Music"
+ },
+ {
+  "id": "sqa2604",
+  "a": "Diamond Jim",
+  "topic": "Sports"
+ },
+ {
+  "id": "sqa3644",
+  "a": "Cheltenham Grammar School",
+  "topic": "Music"
+ },
+ {
+  "id": "sqa3265",
+  "a": "April 1, 1994",
+  "topic": "Science and technology"
+ },
+ {
+  "id": "sqa1060",
+  "a": "160 (acceptable range: anything between 158 and 162)",
+  "topic": "Sports"
+ },
+ {
+  "id": "sqa5",
+  "a": "120,000 euros",
+  "topic": "Politics"
+ },
+ {
+  "id": "sqa2570",
+  "a": "Al-Zabadani",
+  "topic": "Geography"
+ },
+ {
+  "id": "sqa150",
+  "a": "3",
+  "topic": "Sports"
+ },
+ {
+  "id": "sqa1385",
+  "a": "30 July 1958",
+  "topic": "History"
+ },
+ {
+  "id": "sqa2966",
+  "a": "Katharine B. Blodgett",
+  "topic": "Science and technology"
+ },
+ {
+  "id": "sqa3228",
+  "a": "Brenda Fassie",
+  "topic": "Music"
+ },
+ {
+  "id": "sqa761",
+  "a": "4 years.",
+  "topic": "History"
+ },
+ {
+  "id": "sqa4291",
+  "a": "Stella Rimington",
+  "topic": "Politics"
+ },
+ {
+  "id": "sqa2885",
+  "a": "Himachal Pradesh",
+  "topic": "Geography"
+ },
+ {
+  "id": "sqa1032",
+  "a": "Bar-Ilan University",
+  "topic": "Other"
+ },
+ {
+  "id": "sqa3547",
+  "a": " Rovinj, Croatia (formerly Rovigno, Italy)",
+  "topic": "Geography"
+ },
+ {
+  "id": "sqa4063",
+  "a": "Pathankot",
+  "topic": "Politics"
+ },
+ {
+  "id": "sqa1391",
+  "a": "2012",
+  "topic": "Sports"
+ },
+ {
+  "id": "sqa3536",
+  "a": "Sam Haft",
+  "topic": "Music"
+ },
+ {
+  "id": "sqa3247",
+  "a": "Karachi, Pakistan",
+  "topic": "Politics"
+ },
+ {
+  "id": "sqa2832",
+  "a": "1981",
+  "topic": "Science and technology"
+ },
+ {
+  "id": "sqa693",
+  "a": "Calgary",
+  "topic": "Art"
+ },
+ {
+  "id": "sqa2693",
+  "a": "November 9, 1990",
+  "topic": "Politics"
+ },
+ {
+  "id": "sqa4097",
+  "a": "1997",
+  "topic": "Music"
+ },
+ {
+  "id": "sqa3553",
+  "a": "Nabaruma",
+  "topic": "Politics"
+ },
+ {
+  "id": "sqa1324",
+  "a": "New York University",
+  "topic": "Other"
+ },
+ {
+  "id": "sqa669",
+  "a": "moistcr1tikal",
+  "topic": "Other"
+ },
+ {
+  "id": "sqa455",
+  "a": "Edme-Sébastien Jeaurat",
+  "topic": "Science and technology"
+ },
+ {
+  "id": "sqa342",
+  "a": "30 years.",
+  "topic": "Art"
+ },
+ {
+  "id": "sqa3967",
+  "a": "5 November 2002",
+  "topic": "Video games"
+ },
+ {
+  "id": "sqa2250",
+  "a": "Zari.",
+  "topic": "Art"
+ },
+ {
+  "id": "sqa3958",
+  "a": "205 (acceptable range: anything between 202 and 208)",
+  "topic": "Science and technology"
+ },
+ {
+  "id": "sqa1965",
+  "a": "Checkmate Strategies",
+  "topic": "Politics"
+ },
+ {
+  "id": "sqa3685",
+  "a": "2013",
+  "topic": "Politics"
+ },
+ {
+  "id": "sqa3317",
+  "a": "Malaysia",
+  "topic": "Politics"
+ },
+ {
+  "id": "sqa1176",
+  "a": "1989",
+  "topic": "Politics"
+ },
+ {
+  "id": "sqa3564",
+  "a": "James Buchanan",
+  "topic": "Politics"
+ },
+ {
+  "id": "sqa1731",
+  "a": "Rajouri",
+  "topic": "Geography"
+ },
+ {
+  "id": "sqa1230",
+  "a": "Curchod",
+  "topic": "Science and technology"
+ },
+ {
+  "id": "sqa2849",
+  "a": "Prince Albert.",
+  "topic": "Geography"
+ },
+ {
+  "id": "sqa3597",
+  "a": "A Play of Selves",
+  "topic": "Art"
+ },
+ {
+  "id": "sqa1254",
+  "a": "Mitsuaki Tanigawa",
+  "topic": "History"
+ },
+ {
+  "id": "sqa4165",
+  "a": "Mari Lloyd-Williams",
+  "topic": "Other"
+ },
+ {
+  "id": "sqa3202",
+  "a": "Marusudar River",
+  "topic": "Geography"
+ },
+ {
+  "id": "sqa4198",
+  "a": "Stone",
+  "topic": "Art"
+ },
+ {
+  "id": "sqa2813",
+  "a": "Donald Cripps",
+  "topic": "Other"
+ },
+ {
+  "id": "sqa3285",
+  "a": "1991",
+  "topic": "Politics"
+ },
+ {
+  "id": "sqa4100",
+  "a": "6th",
+  "topic": "Geography"
+ },
+ {
+  "id": "sqa3814",
+  "a": "The Bing Crosby – Chesterfield Show",
+  "topic": "TV shows"
+ },
+ {
+  "id": "sqa3153",
+  "a": "60 livres (acceptable range: anything between 58 and 62 livres)",
+  "topic": "Art"
+ },
+ {
+  "id": "sqa1755",
+  "a": "5000 (acceptable range: anything between 4950 and 5050 meters above sea level)",
+  "topic": "Geography"
+ }
+]

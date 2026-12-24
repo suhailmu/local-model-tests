@@ -1,0 +1,11 @@
+variant                            sample       quirks  merge-order   fill-rules    malformed       random        large   score
+oracle                               pass         pass         pass         pass         pass         pass          n/a   0.78
+transitive-union                     pass         pass         FAIL         pass         pass         FAIL          n/a   0.44
+first-index-kept-not-min             pass         pass         FAIL         pass         pass         FAIL          n/a   0.44
+filled-fields-not-indexed            FAIL         pass         FAIL         pass         pass         FAIL          n/a   0.33
+email-match-before-phone             pass         pass         FAIL         pass         pass         FAIL          n/a   0.44
+fill-when-normalised-empty           pass         pass         pass         FAIL         pass         FAIL          n/a   0.44
+normalised-fields-printed            FAIL         FAIL         pass         FAIL         pass         FAIL          n/a   0.22
+name-replaced-on-tie                 pass         pass         FAIL         pass         pass         FAIL          n/a   0.44
+last-match-wins                      pass         pass         FAIL         pass         pass         FAIL          n/a   0.44
+plus-tags-stripped-everywhere         pass         FAIL         pass         pass         pass         FAIL          n/a   0.44

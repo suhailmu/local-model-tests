@@ -1,0 +1,29 @@
+{
+  "id": "e3-bank-csv",
+  "title": "Bank export CSV: totals per category from an Excel-style export (quotes, line breaks in fields, CRLF, BOM, column order)",
+  "kind": "inference",
+  "langs": [
+    "cpp"
+  ],
+  "limits": {
+    "cpp": {
+      "time_s": 5,
+      "mem_mb": 512
+    }
+  },
+  "compare": "exact",
+  "groups": {
+    "sample": 1,
+    "quotes": 1,
+    "line-breaks": 1,
+    "endings": 1,
+    "bom": 1,
+    "columns": 1,
+    "amounts": 1,
+    "categories": 1,
+    "large": 2
+  },
+  "generated": [
+    "large"
+  ]
+}
