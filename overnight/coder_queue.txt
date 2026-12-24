@@ -1,0 +1,5 @@
+100 py codebench.py qwencoder 3 both none
+60 py overnight/agentfix.py qwencoder 2 none
+120 py overnight/agentfix.py qwencoder 2 none hard32
+60 py overnight/agentfix.py qwencoder 2 none hard32again
+45 lg langgraph_test/agent_bench.py qwencoder none 10

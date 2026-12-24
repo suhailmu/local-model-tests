@@ -1,0 +1,3 @@
+60 py codebench.py qwen4 3 both off
+60 py overnight/agentfix.py qwen4 2 off
+90 py overnight/agentfix.py qwen4 2 off hard32

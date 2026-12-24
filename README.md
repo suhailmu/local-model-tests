@@ -34,6 +34,17 @@ I used AI to design and run the tests. Claude Opus 5.6, in Claude Code, wrote th
 
 The tests in `overnight/` ran in the night of 23 to 24 December 2026. In the harder projects of the coding agent, five attempts ended early because the model wrote a tool call with broken syntax (Qwen 4: 4, Glimmer: 1). They were repeated with two more tries after such an error: Qwen 4 passed 1 of 4 and Glimmer 1 of 1. The table has the first result.
 
+### Qwen3-Coder-Next, and Qwen 4 without thinking
+
+Tested on 24 December 2026. Qwen3-Coder-Next (`qwen3-coder-next:q4_K_M`, 52 GB) was made for coding agents and has no thinking mode, so Qwen 4 did the same tests with its thinking switched off.
+
+| Test | Glimmer, high | Qwen 4, high | Qwen 4, off | Qwen3-Coder-Next | The same, without Ollama |
+|---|---|---|---|---|---|
+| Code, 12 tasks, 3 attempts each | 35 of 36 | 21 of 36 | 17 of 36 | 10 of 36 | not run |
+| Coding agent, 10 projects, 2 attempts each | 17 of 20 | 9 of 20 | 7 of 20 | 3 of 20 | 2 of 20 |
+
+In LangGraph, with Glimmer and Qwen 4 at low thinking, Qwen3-Coder-Next passed the strict check in 59 of 110 attempts (62 without Ollama) and gave the correct result with any final line in 93 (Qwen 4: 100, Glimmer: 107). `overnight/score_coder.py` calculates these numbers, and `overnight/coder_native.sh` is the test without Ollama.
+
 The article explains each result and its limits. `PREDICTIONS.md` has the predictions, the rule for a winner, the changes during the tests, and the outcomes. The predictions were written before each test, but this repository was made later, so its history does not prove the dates.
 
 ## See the scores again
@@ -45,6 +56,7 @@ uv sync
 uv run python score.py
 uv run python roles.py score
 uv run python overnight/suites.py score
+uv run python overnight/score_coder.py
 ```
 
 ## Run the tests again

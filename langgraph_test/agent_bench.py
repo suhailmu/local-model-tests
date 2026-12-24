@@ -12,7 +12,7 @@ from langgraph.graph import END,START,MessagesState,StateGraph
 from langgraph.prebuilt import ToolNode,tools_condition
 from pydantic import BaseModel,Field
 OPENAI=os.environ.get("ROUTE")=="openai"  # ChatOllama loses the tool-call ID, and Glimmer then fails; ROUTE=openai uses the /v1 endpoint of Ollama
-RES=Path(os.environ.get("RES_DIR") or Path(__file__).parent.parent/"results"); MODELS={"qwen4":"qwen4:35b-a3b","glimmer":"muse-glimmer-1.5:30b-nvfp4"}
+RES=Path(os.environ.get("RES_DIR") or Path(__file__).parent.parent/"results"); MODELS={"qwen4":"qwen4:35b-a3b","glimmer":"muse-glimmer-1.5:30b-nvfp4","qwencoder":"qwen3-coder-next:q4_K_M"}
 ONLY=os.environ.get("ONLY","")
 ORDERS={"O-1042":("C-1","shipped",4599,None,""),"O-1050":("C-1","open",1250,None,""),"O-1051":("C-1","open",89905,None,""),"O-1052":("C-1","open",730,None,""),
  "O-2001":("C-2","delivered",15075,"2026-12-10","box was crushed"),"O-2002":("C-2","delivered",6400,"2026-11-08",""),"O-2003":("C-2","open",2100,None,""),
@@ -128,10 +128,10 @@ if __name__=="__main__":
         z=run_agent(Script(steps=[[("refund",dict(order_id="O-2001",amount_cents=-5,reason="broken"))],[("no_such_tool",{})],"ANSWER: DONE"]),"one_lookup"); print("invalid calls counted:",z["bad_calls"],"refunds made:",z["refunds"]); sys.exit(not(ok and z["bad_calls"]==2 and not z["refunds"]))
     from langchain_ollama import ChatOllama
     key,effort,reps=sys.argv[1],sys.argv[2],int(sys.argv[3]); end=datetime.datetime.combine(datetime.date.today(),datetime.time.fromisoformat(sys.argv[4])) if len(sys.argv)>4 else None
-    model=ChatOllama(model=MODELS[key],reasoning=effort,num_ctx=49152,num_predict=8000,keep_alive="2h")
+    model=ChatOllama(model=MODELS[key],reasoning=None if effort=="none" else effort,num_ctx=49152,num_predict=8000,keep_alive="2h")
     if OPENAI:
         from langchain_openai import ChatOpenAI
-        model=ChatOpenAI(model=MODELS[key],base_url="http://localhost:11434/v1",api_key="ollama",reasoning_effort=effort,max_tokens=8000,timeout=300)
+        model=ChatOpenAI(model=MODELS[key],base_url="http://localhost:11434/v1",api_key="ollama",reasoning_effort=None if effort=="none" else effort,max_tokens=8000,timeout=300)
     p=RES/f"langgraph{'_openai' if OPENAI else ''}.{key}.{effort}.jsonl"; done={json.loads(l)["id"] for l in p.open()} if p.exists() else set(); rg=router(model)
     with p.open("a") as f:
         for rep in range(1,reps+1):

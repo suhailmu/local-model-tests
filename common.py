@@ -1,10 +1,12 @@
 import json, os, time, urllib.request, urllib.error
 from pathlib import Path
 ROOT=Path(__file__).parent; RES=Path(os.environ.get("RES_DIR") or ROOT/"results"); RES.mkdir(exist_ok=True)
-MODELS={"qwen4":"qwen4:35b-a3b","glimmer":"muse-glimmer-1.5:30b-nvfp4"}
+MODELS={"qwen4":"qwen4:35b-a3b","glimmer":"muse-glimmer-1.5:30b-nvfp4","qwencoder":"qwen3-coder-next:q4_K_M"}
 CTX=int(os.environ.get("CTX") or 49152)
 def chat(key,messages,think,max_tokens=8000,fmt=None,timeout=2400):
     body={"model":MODELS[key],"messages":messages,"stream":False,"think":think,"options":{"num_ctx":CTX,"num_predict":max_tokens},"keep_alive":"2h"}
+    if think=="none": body.pop("think")  # a model without a thinking mode
+    if think=="off": body["think"]=False  # a model with a thinking mode that is switched off
     if fmt: body["format"]=fmt
     t=time.time()
     try:

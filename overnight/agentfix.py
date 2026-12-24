@@ -1,5 +1,5 @@
 """Agent test: the model gets a small project and five tools, and works until it stops calling tools. Hidden tests decide.
-agentfix.py selftest [hard] | agentfix.py <model> <attempts> <low|high> [hard|hard32|hard32again]
+agentfix.py selftest [hard] | agentfix.py <model> <attempts> <none|low|high> [hard|hard32|hard32again]
 hard32: the hard projects with 32,000 tokens for each turn and 30 minutes for each attempt (12,000 and 20 without it).
 hard32again: again the attempts of hard32 that a server error ended; the harness now sends a request again up to two times, as the OpenAI client does."""
 import json,os,re,shutil,subprocess,sys,tempfile,time,urllib.error,urllib.request
@@ -33,6 +33,8 @@ API=os.environ.get("AGENT_API","http://localhost:11434/v1/chat/completions"); RE
 def ask(model,effort,mt=12000):
     def f(ms):
         b=dict(model=model,messages=ms,tools=TOOLS,reasoning_effort=effort,max_tokens=mt)
+        if effort=="none": b.pop("reasoning_effort")  # a model without a thinking mode
+        if effort=="off": b["reasoning_effort"]="none"  # Ollama switches the thinking off
         for k in range(RESEND+1):
             try: r=json.load(urllib.request.urlopen(urllib.request.Request(API,json.dumps(b).encode(),{"Content-Type":"application/json"}),timeout=1800)); return r["choices"][0]["message"],r["usage"]["completion_tokens"],r["choices"][0]["finish_reason"]
             except urllib.error.HTTPError as e:
@@ -62,8 +64,8 @@ if __name__=="__main__":
             fx=[dict(content=None,tool_calls=[dict(id=f"c{i}",type="function",function=dict(name="write_file",arguments=json.dumps(dict(path=str(p.relative_to(RP/n/"fix")),content=p.read_text()))))]) for i,p in enumerate((RP/n/"fix").rglob("*.py"))]+[dict(content=None,tool_calls=[dict(id="t",type="function",function=dict(name="run_tests",arguments="{}")),dict(id="u",type="function",function=dict(name="read_file",arguments='{"path":"../../../etc/hosts"}'))]),dict(content="done")]
             it=iter(fx); g=drive(n,lambda ms:(next(it),1,"stop")); b=drive(n,lambda ms:(dict(content="done"),1,"stop")); print(n,"fix",g["solved"],f"{g['passed']}/{g['total']}","blocked path",g["bad_calls"]==1,"| nothing done",b["solved"],f"{b['passed']}/{b['total']}")
         sys.exit()
-    key,reps,eff=sys.argv[1],int(sys.argv[2]),sys.argv[3]; again=hard=="hard32again"; p=O/f"results/agentfix{"_"+hard if hard else ""}.{key}.{eff}.jsonl"; done={json.loads(l)["id"] for l in p.open()} if p.exists() else set()
-    if again: RESEND=2; todo={x["id"] for x in map(json.loads,(O/f"results/agentfix_hard32.{key}.{eff}.jsonl").open()) if x["end"].startswith("error")}  # only the attempts that a server error ended
+    key,reps,eff=sys.argv[1],int(sys.argv[2]),sys.argv[3]; again=hard=="hard32again"; RD=Path(os.environ.get("RES_DIR") or O/"results"); p=RD/f"agentfix{"_"+hard if hard else ""}.{key}.{eff}.jsonl"; done={json.loads(l)["id"] for l in p.open()} if p.exists() else set()
+    if again: RESEND=2; todo={x["id"] for x in map(json.loads,(RD/f"agentfix_hard32.{key}.{eff}.jsonl").open()) if x["end"].startswith("error")}  # only the attempts that a server error ended
     with p.open("a") as f:
         for r in range(1,reps+1):
             for n in NAMES:

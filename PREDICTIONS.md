@@ -185,3 +185,54 @@ cuts it, the comparison uses only the questions that both models answered.
 | N16 | Yes: Glimmer 5 of 8, Qwen 4 0 of 8. The storage engine was solved most often (Glimmer 2 of 2); the spreadsheet was not the worst, it was level with two others (1 of 2) |
 | N17 | Yes: 24 of 24 for both |
 | N18 | Yes for the scores: Qwen 4 1 of 4, Glimmer 1 of 1. No for the broken calls: Qwen 4 wrote none in the repeats, but Glimmer wrote three in a row |
+
+## Seventh test: the specialized Qwen model for code (written 2026-12-24, before the model was installed for this test)
+
+The author asked for a test of Alibaba's specialized coding model. The newest is Qwen3-Coder-Next (`qwen3-coder-next:q4_K_M`, February 2026, 80 billion parameters, 3 billion active,
+4-bit). It has no thinking mode, so it answers directly, and Glimmer and Qwen 4 keep their results at high thinking (low in LangGraph). Same requests, hidden tests, limits
+and number of attempts. This compares what a person gets from each model at its good setting, not equal settings.
+
+| # | Test | Expectation | Counts against it |
+|---|---|---|---|
+| C1 | The 12 coding tasks, 3 attempts | Solves 14 to 24 of 36, near Qwen 4 (21) and clearly behind Glimmer (35) | 29 or more |
+| C2 | Coding agent, ten projects, 2 attempts | Solves 9 to 14 of 20: ahead of Qwen 4 (9), behind Glimmer (17) | 16 or more, or 6 or fewer |
+| C3 | LangGraph, 11 scenarios, 10 attempts | 75 to 98 of 110 | 103 or more, or below 66 |
+| C4 | Average time for one coding attempt | Less than 60 s, because it does not think first (Qwen 4 126 s, Glimmer 186 s) | 100 s or more |
+
+### Control for the seventh test (written 2026-12-24, after the scores and before the control)
+
+The scores were lower than all my predictions: code 10 of 36, ten projects 3 of 20, LangGraph 59 of 110. The model repeated the same tool call many times, which can be a fault of the
+file, the engine or the connection. Checked first: the sampler settings are the ones that Qwen recommends; samples from 7 of the 48 layers agree with the original weights (exact for the
+full-precision parts, 7% rounding in the 4-bit parts); GPU and CPU give almost the same probabilities; the prompt of Ollama differs from Qwen's own template only in spaces, one blank line and an empty list.
+
+The control uses the same file, tests and sampler settings, but not the Ollama layer: `llama-server` with Qwen's own chat template and the tool-call parser of llama.cpp.
+
+| # | Test | Expectation | The connection is the cause if |
+|---|---|---|---|
+| K1 | Ten projects, 2 attempts | 2 to 7 of 20 | 9 or more |
+| K2 | LangGraph, 11 scenarios, 10 attempts | 50 to 75 of 110 | 85 or more |
+
+The published result stays the Ollama one, as for the other two models, unless the connection is the cause.
+
+### Qwen 4 without thinking (written 2026-12-24, before its first request)
+
+Qwen3-Coder-Next cannot think before it answers, and the other two models did. To separate the model from the thinking, Qwen 4 does the same code and project tests with its thinking switched off.
+Glimmer is not in this comparison, because Ollama does not switch off its thinking.
+
+| # | Test | Expectation | Counts against it |
+|---|---|---|---|
+| Q1 | The 12 coding tasks, 3 attempts, Qwen 4 without thinking | 8 to 17 of 36: below its 21 with thinking, near the 10 of Qwen3-Coder-Next | 21 or more, or 5 or fewer |
+| Q2 | Ten projects, 2 attempts, Qwen 4 without thinking | 3 to 8 of 20 | 10 or more, or 1 or fewer |
+
+### Outcomes of the seventh test and its controls (written 2026-12-24, after the tests)
+
+| # | Outcome |
+|---|---|
+| C1 | **Wrong**, too high: 10 of 36. By task 31 points behind Qwen 4 (interval 6 to 56) and 69 behind Glimmer (44 to 92) |
+| C2 | **Wrong**, too high: 3 of 20. By project 30 points behind Qwen 4 (5 to 55) and 70 behind Glimmer (50 to 90) |
+| C3 | **Wrong**, too high: 59 of 110 on the strict check. With any final line, 93 of 110 (Qwen 4 100, Glimmer 107) |
+| C4 | Yes: 18 s |
+| K1 | As expected: 2 of 20 without the Ollama layer. The connection is not the cause |
+| K2 | As expected: 62 of 110 without the Ollama layer (94 with any final line). The connection is not the cause |
+| Q1 | Yes, at the top of the range: Qwen 4 without thinking solved 17 of 36, in 15 s on average. 19 points ahead of Qwen3-Coder-Next (3 to 39, clear) and 11 behind Qwen 4 with thinking (-19 to 39, not clear) |
+| Q2 | Yes: 7 of 20. 20 points ahead of Qwen3-Coder-Next (0 to 40, not clear) and 10 behind Qwen 4 with thinking (-10 to 35, not clear) |
