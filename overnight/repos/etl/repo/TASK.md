@@ -1,0 +1,1 @@
+When the nightly job runs two times in the same process, the second report has too many rows and wrong totals. On some days one step also appears to run too early. Find the causes and correct the program. The rules are in README.md. Do not change the tests.

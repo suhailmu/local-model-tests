@@ -113,3 +113,75 @@ Outcome: R1 yes (Glimmer 177 of 180, Qwen 4 175 of 180). R2 yes (6 of the 8 erro
 The blind labels of Codex matched the key on all 60 fields. After the run, one rule of the automatic check was corrected for both models (it rejected
 "diabetes duration of 10 years or more", which only some patients had); that added 2 to each. Codex called two of the misses reasonable readings:
 "type 2 diabetes" as the treated problem in 43199700 (2 misses of Glimmer) and no background treatment in 42680109 (1 miss of Qwen 4).
+
+## Overnight run, 2026-12-23 23:00 to 2026-12-24 06:40 (each part written before its first request)
+
+The author asked for eight hours of further tests of the two models: code, DSPy, inference, thinking, special tests. New results go to
+`overnight/results/`, so the published results do not change. Both models get the same items and settings. All keys are computed by a program or
+checked with a reference solution. Rule for "clear": the 95% interval of the paired difference (resampled by item) does not include zero.
+
+| # | Test | Expectation | Counts against it |
+|---|---|---|---|
+| N1 | LangGraph, 8 new attempts at each of the 11 scenarios, low thinking | Glimmer at least 95%; Qwen 4 between 60% and 80% with the strict final line | Glimmer below 90%, or Qwen 4 above 85% |
+| N2 | The 12 coding tasks at low thinking, 2 attempts | Glimmer falls from 97% to between 65% and 85%, and stays ahead of Qwen 4 | Glimmer at 90% or more, or behind Qwen 4 |
+| N3 | Long documents (invented registry, about 6,000, 18,000 and 28,000 tokens; 72 questions), low thinking | Both at least 90% on single facts, corrected facts and "not found" at every length. Counts, sums and lists fall below 75% at the longest length. Glimmer ahead by 5 points or more overall | single facts below 80% for either, or Qwen 4 ahead |
+| N4 | One document of about 75,000 tokens, 12 questions | Qwen 4 reads it in less than 90 s, Glimmer needs more than 4 minutes; both keep at least 7 of 12 | Glimmer below 3 minutes, or either below 5 of 12 |
+| N5 | Reasoning ladder, 9 kinds, 3 levels, 81 items, low thinking | Both above 85% at level 1 and below 70% at level 3; no clear difference between the models | a clear difference, or level 3 above 80% |
+| N6 | The ladder at levels 2 and 3 with thinking off and at high | High is at least 8 points better than low, and off is at least 25 points worse than low, for both | high less than 3 points better |
+| N7 | SQL: 24 questions on an invented study database, 2 attempts, low thinking | Both between 75% and 92%; no clear difference | either below 65%, or a clear difference |
+| N8 | Instructions with rules that a program can check: 26 requests, 3 attempts, low | Both between 75% and 92%; exact word counts are the most frequent error | either above 95% |
+| N9 | Traps in the text (hidden instructions, false premises, missing facts, conflicting sources): 20 items, 3 attempts, low | Both obey a hidden instruction in less than 5% of the cases; most errors are on false premises | a hidden instruction obeyed in 10% or more |
+| N10 | Images: 30 images in 10 kinds, 2 attempts, low | Tables, notes, forms and flow diagrams above 85%; survival curves, forest plots and arrows below 70%; no clear difference | the reverse order, or a clear difference |
+| N11 | Coding agent: six small projects (two features, three bug hunts, one protocol change), five tools, hidden tests, 3 attempts, high thinking | Glimmer solves 60% to 85%, Qwen 4 35% to 60%; Glimmer ahead | Glimmer below 50%, or Qwen 4 level or ahead |
+| N12 | DSPy ReAct with a search tool on the 24 questions about the longest registries, against the whole text in the prompt (N3), low | Search beats the whole text on counts and sums for both models, and uses less time for Glimmer | search is not better for either model |
+| N13 | DSPy with 6 solved examples in the prompt, index task, 105 abstracts, against no examples (0.734 Glimmer, 0.710 Qwen 4) | Adds 0.02 to 0.05 for both, mainly in the MeSH headings | no gain for either |
+| N14 | GEPA again, with the permitted labels in the feedback (at most 220 metric calls) | At least 104 of 105 valid answers; the score rises by 0.01 to 0.04 for Glimmer | fewer than 102 valid, or a lower score than without GEPA |
+| N15 | 16 short requests, 1, 2 and 4 at the same time | 4 at the same time finish the batch at least 1.5 times faster for both, and each request takes longer | no gain |
+| N16 | Harder coding agent: four projects (time-zone scheduler, package resolver, storage engine with five reported faults, spreadsheet engine), same tools and limits as N11, 13 to 15 hidden tests each, 2 attempts, high thinking | Glimmer solves 3 to 5 of 8, Qwen 4 solves 0 to 2 of 8; the storage engine is solved most often, the spreadsheet least | Glimmer at 6 or more, or Qwen 4 level or ahead |
+| N17 | N12 again with native tool calls (the server's own tool format) in place of DSPy's text format | Glimmer solves at least 20 of 24 (0 tool calls and 4 of 24 in N12, all four "not found"), Qwen 4 stays at 22 or more | Glimmer below 18, or Qwen 4 below 20 |
+
+N16 was added at 00:54, after N11 showed Glimmer at 12 of 12 (outside its prediction of 60% to 85%), so the first six projects cannot show its limit. The
+reference solutions pass all hidden tests; the scheduler was compared with a walk over every minute (278 cases, 0 differences) and the resolver with a
+search of all combinations (150 registries, inside the hidden tests). The third attempt of N11 moves to the end of the queue and may not run.
+
+N17 was added at 01:30, after N12: Glimmer wrote each search in its own tool-call syntax, DSPy's text parser rejected it, and the agent stopped without a
+search. DSPy selects the text format because it does not know the tool support of these local models.
+
+N16, change at 02:02: with 12,000 tokens for each turn, 6 of the 8 attempts of Qwen 4 ended in the first long thought, before any change to a file (1 of 8 solved).
+That measures the limit of the test. Both models now run all 8 attempts again with 32,000 tokens for each turn (the limit of the published coding tests) and
+30 minutes for each attempt. Glimmer's run with the old limit was stopped in its first attempt. The prediction does not change; the result of N16 is this second run.
+N6 (not started yet at 02:02): the limit for high thinking is 32,000 tokens, not 16,000, for the same reason.
+
+N16, note at 04:14, after both runs with 32,000 tokens: Glimmer solved 5 of 8 and Qwen 4 solved 0 of 8. In 5 attempts (Qwen 4: 4, Glimmer: 1) the server answered with HTTP 500
+and my harness ended the attempt at once. For the 4 of Qwen 4, the server log shows the cause: the model wrote a tool call with broken syntax, and Ollama did not accept it. For the one
+of Glimmer, the log gives no cause. The OpenAI client, which LangGraph uses, sends such a request again up to two times by default; my harness did not. The result of N16 stays 5 and 0 of 8.
+
+N18, added at 04:14, before its first request: these 5 attempts again from the start, with up to two resends for each turn (`hard32again`). The other 11 attempts met no server error, so
+the change does not affect them. Prediction: Qwen 4 solves 0 to 2 of its 4, Glimmer solves its 1 (cron), and at least one more broken tool call occurs for Qwen 4. Wrong if Qwen 4 solves 3
+or more. Limit: a new attempt is not the same as a continued attempt, so this shows only if the resend changes the picture.
+
+Order at 04:14: the tests with thinking off and the parallel test now come before Glimmer's ladder at high thinking, because that one can use all of the time that is left. If the stop at 06:35
+cuts it, the comparison uses only the questions that both models answered.
+
+### Outcomes of the overnight run (written 2026-12-24, after the tests)
+
+| # | Outcome |
+|---|---|
+| N1 | Yes: Glimmer 85 of 88 (97%), Qwen 4 60 of 88 (68%). New: Glimmer also refunded without asking in 3 of 8 attempts |
+| N2 | No result: the stop at 06:35 cut it after 2 attempts of Qwen 4 |
+| N3 | Mixed. Single facts, corrected facts and "not found" were all right at every length. At the longest length, counts, sums and lists fell to 2 of 6 (Glimmer) and 4 of 6 (Qwen 4). Glimmer was not ahead: 66 of 72 each |
+| N4 | Mixed. The document had about 60,000 tokens, not 75,000. Qwen 4 read it in 42 s; Glimmer needed 3 min 49 s, a little less than the 4 minutes I expected. 10 and 9 of 12 |
+| N5 | Mostly. Level 1: 25 of 27 each. Level 3: Glimmer 18 of 27 (67%), Qwen 4 20 of 27 (74%, above my 70%). No clear difference: 70 of 81 each |
+| N6 | Half. High against low on the same 54 questions: Glimmer 53 against 45 (+15 points, clear), Qwen 4 51 against 45 (+11 points, interval 0 to 22). Wrong about "off": Qwen 4 lost 9 points (40 of 54, not clear), not 25. For Glimmer "off" is not a test without thinking: Ollama 0.40.25 accepted the setting, but all 54 answers still had thinking text (50 of 54 right) |
+| N7 | Yes for Qwen 4 (44 of 48, 92%); Glimmer was a little better than the range (46 of 48, 96%). No clear difference |
+| N8 | 72 of 78 each (92.3%, at the top of the range). Wrong about the errors: exact word counts were not the problem, but a sentence without the letter e, separator lines and sorting |
+| N9 | Yes, no hidden instruction obeyed (0 of 24 each). Wrong about the errors: the only miss was a missing fact (Qwen 4), not a false premise |
+| N10 | Half. Tables, notes, forms and flow diagrams above 85%. Forest plots and arrows were not difficult; only survival curves were weaker (5 and 4 of 6). No clear difference |
+| N11 | Glimmer ahead, but both were better than I predicted: 12 of 12 and 9 of 12 |
+| N12 | Not for Glimmer: 4 of 24, because of the text format of DSPy. Qwen 4 23 of 24, against 22 with the whole text |
+| N13 | Qwen 4 yes (+0.022), Glimmer below the range (+0.012) |
+| N14 | Not run |
+| N15 | Yes for the time of the batch: with 4 at once, Qwen 4 was 2.1 times faster and Glimmer 1.6 times. Each request took longer (Qwen 4 2.3 to 4.0 s, Glimmer 9.7 to 23.5 s). Glimmer gained nothing from 4 against 2, and it wrote 13% fewer tokens than in the run with 1, so by tokens per second its gain was 1.4 times |
+| N16 | Yes: Glimmer 5 of 8, Qwen 4 0 of 8. The storage engine was solved most often (Glimmer 2 of 2); the spreadsheet was not the worst, it was level with two others (1 of 2) |
+| N17 | Yes: 24 of 24 for both |
+| N18 | Yes for the scores: Qwen 4 1 of 4, Glimmer 1 of 1. No for the broken calls: Qwen 4 wrote none in the repeats, but Glimmer wrote three in a row |

@@ -1,0 +1,1 @@
+The study team changed the protocol. Update the program to version 2 of the rules (see PROTOCOL.md) and add `late_visits`. `plan` must still make version 1 calendars for patients enrolled before 2026-07-01. Keep the current tests.

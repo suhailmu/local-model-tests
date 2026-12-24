@@ -1,0 +1,569 @@
+[
+ {
+  "id": "trace-L1-1",
+  "kind": "trace",
+  "level": 1,
+  "q": "What does this Python program print? Work it out by hand.\n\n```python\ns = 'dbadcbe'\ntotal = 0\nfor i in range(6):\n    j = (i * 6 + total) % len(s)\n    s = s[j+1:] + s[j] + s[:j]\n    if s[0] in 'ae':\n        s = s[::-1]\n    total += 'abcde'.index(s[-1]) * (i % 3 + 1)\nprint(s, total)\n```\n\nEnd with one line in exactly this form:\nANSWER: <the exact printed line>",
+  "a": "bedcbad 28"
+ },
+ {
+  "id": "swaps-L1-1",
+  "kind": "swaps",
+  "level": 1,
+  "q": "Each person holds one object at the start.\n- Ann: white shell\n- Ben: black pen\n- Cat: red book\n- Dan: old map\n- Eve: blue cup\n- Fay: brass key\n- Gus: green hat\n\nThen, in this order:\n1. Ben and Eve swap their objects.\n2. Ben and Fay swap their objects.\n3. Gus and Fay swap their objects.\n4. Cat gives their object to Ben, Ben gives theirs to Fay, and Fay gives theirs to Cat, all at the same time.\n5. Ben and Fay swap their objects.\n6. Cat gives their object to Ann, Ann gives theirs to Eve, and Eve gives theirs to Cat, all at the same time.\n7. Eve and Gus swap their objects.\n8. Cat and Fay swap their objects.\n9. Cat and Dan swap their objects.\n10. Ann and Eve swap their objects.\n11. Eve and Dan swap their objects.\n12. Ann and Fay swap their objects.\n\nWhich object does Ben hold at the end?\n\nEnd with one line in exactly this form:\nANSWER: <object>",
+  "a": "brass key"
+ },
+ {
+  "id": "knaves-L1-1",
+  "kind": "knaves",
+  "level": 1,
+  "q": "On an island, knights always tell the truth and knaves always lie. 6 islanders speak:\n- Ann: \"Ben and Cat are of the same type.\"\n- Ben: \"Exactly one of Dan and Fay is a knight.\"\n- Cat: \"Eve is a knave.\"\n- Dan: \"Cat and Ben are of the same type.\"\n- Eve: \"Exactly 3 of us are knights.\"\n- Fay: \"Ann and Eve are of the same type.\"\n\nWho are the knights?\n\nEnd with one line in exactly this form:\nANSWER: <names of all the knights, separated by commas>",
+  "a": "Ann, Ben, Cat, Dan"
+ },
+ {
+  "id": "zebra-L1-1",
+  "kind": "zebra",
+  "level": 1,
+  "q": "4 houses stand in a row, numbered 1 to 4 from left to right. One person lives in each. Each person has a different pet and a different drink.\n- people: Ann, Ben, Cat, Dan\n- pets: cat, dog, fish, parrot\n- drinks: tea, coffee, milk, juice\n\nClues:\n1. The owner of the cat does not live in house 4.\n2. The owner of the parrot lives directly to the left of the person who drinks tea.\n3. The owner of the dog is also the person who drinks coffee.\n4. Dan lives next to the person who drinks coffee.\n5. The owner of the fish lives directly to the left of the person who drinks coffee.\n6. Ann lives directly to the left of the owner of the parrot.\n7. Ben lives next to the person who drinks juice.\n\nWho drinks tea, and in which house?\n\nEnd with one line in exactly this form:\nANSWER: <name>, house <number>",
+  "a": "Dan, house 3"
+ },
+ {
+  "id": "multiply-L1-1",
+  "kind": "multiply",
+  "level": 1,
+  "q": "Calculate 363 \u00d7 328 without a tool.\n\nEnd with one line in exactly this form:\nANSWER: <number>",
+  "a": "119064"
+ },
+ {
+  "id": "path-L1-1",
+  "kind": "path",
+  "level": 1,
+  "q": "These two-way roads connect towns. The number is the length in km.\n- A to B: 4\n- B to E: 14\n- F to G: 10\n- C to D: 7\n- A to H: 19\n- D to G: 2\n- D to H: 12\n- F to H: 13\n- A to E: 2\n- A to D: 5\n- B to G: 4\n- C to E: 2\n- B to F: 9\n- E to F: 2\n- B to C: 18\n- D to E: 18\n\nHow long is the shortest route from A to H, in km?\n\nEnd with one line in exactly this form:\nANSWER: <number>",
+  "a": "17"
+ },
+ {
+  "id": "countdown-L1-1",
+  "kind": "countdown",
+  "level": 1,
+  "q": "Use the numbers 1, 7, 25, 3 to make 172. Use every number exactly one time. You can use +, -, *, / and parentheses.\n\nEnd with one line in exactly this form:\nANSWER: <one arithmetic expression, without an equals sign>",
+  "a": "{\"nums\": [1, 7, 25, 3], \"target\": 172, \"one\": \"(((25*7)*1)-3)\"}"
+ },
+ {
+  "id": "rules-L1-1",
+  "kind": "rules",
+  "level": 1,
+  "q": "Rules:\n- Everything that is not a fep and a dax is a zorp.\n- Everything that is not a zorp is not a wug.\n- Everything that is not a blicket and a fep is not a zorp.\n- Everything that is not a wug is a zorp.\n- Everything that is a dax is a blicket or a wug, or both.\n\nFacts:\n- Rolo is a fep.\n\nStatement: Rolo is a blicket.\nDo the rules and the facts prove the statement, prove that it is false, or leave it open?\n\nEnd with one line in exactly this form:\nANSWER: TRUE, FALSE or UNKNOWN",
+  "a": "TRUE"
+ },
+ {
+  "id": "workdays-L1-1",
+  "kind": "workdays",
+  "level": 1,
+  "q": "A contract is signed on Wednesday, 17 February 2027. The reply is due exactly 8 working days later; the day after the signature is the first day that can count. Saturdays, Sundays and these holidays are not working days: 21 February 2027; 26 February 2027. On which date is the reply due?\n\nEnd with one line in exactly this form:\nANSWER: <YYYY-MM-DD>",
+  "a": "2027-03-02"
+ },
+ {
+  "id": "trace-L1-2",
+  "kind": "trace",
+  "level": 1,
+  "q": "What does this Python program print? Work it out by hand.\n\n```python\ns = 'ccaabde'\ntotal = 0\nfor i in range(6):\n    j = (i * 8 + total) % len(s)\n    s = s[j+1:] + s[j] + s[:j]\n    if s[0] in 'ae':\n        s = s[::-1]\n    total += 'abcde'.index(s[-1]) * (i % 3 + 1)\nprint(s, total)\n```\n\nEnd with one line in exactly this form:\nANSWER: <the exact printed line>",
+  "a": "bcedcaa 2"
+ },
+ {
+  "id": "swaps-L1-2",
+  "kind": "swaps",
+  "level": 1,
+  "q": "Each person holds one object at the start.\n- Ann: blue cup\n- Ben: brass key\n- Cat: black pen\n- Dan: green hat\n- Eve: old map\n- Fay: red book\n- Gus: white shell\n\nThen, in this order:\n1. Eve and Gus swap their objects.\n2. Eve gives their object to Ben, Ben gives theirs to Cat, and Cat gives theirs to Eve, all at the same time.\n3. Cat and Fay swap their objects.\n4. Fay and Ben swap their objects.\n5. Cat gives their object to Fay, Fay gives theirs to Ben, and Ben gives theirs to Cat, all at the same time.\n6. Eve and Cat swap their objects.\n7. Eve and Cat swap their objects.\n8. Ben and Ann swap their objects.\n9. Cat and Gus swap their objects.\n10. Cat gives their object to Dan, Dan gives theirs to Eve, and Eve gives theirs to Cat, all at the same time.\n11. Ben and Eve swap their objects.\n12. Fay and Gus swap their objects.\n\nWhich object does Cat hold at the end?\n\nEnd with one line in exactly this form:\nANSWER: <object>",
+  "a": "black pen"
+ },
+ {
+  "id": "knaves-L1-2",
+  "kind": "knaves",
+  "level": 1,
+  "q": "On an island, knights always tell the truth and knaves always lie. 6 islanders speak:\n- Ann: \"Eve and Cat are of the same type.\"\n- Ben: \"Dan is a knave.\"\n- Cat: \"Ann and Fay are of the same type.\"\n- Dan: \"Fay and Ann are of the same type.\"\n- Eve: \"If Fay is a knight, then Cat is a knave.\"\n- Fay: \"If Dan is a knight, then Ann is a knave.\"\n\nWho are the knights?\n\nEnd with one line in exactly this form:\nANSWER: <names of all the knights, separated by commas>",
+  "a": "Ben, Eve, Fay"
+ },
+ {
+  "id": "zebra-L1-2",
+  "kind": "zebra",
+  "level": 1,
+  "q": "4 houses stand in a row, numbered 1 to 4 from left to right. One person lives in each. Each person has a different pet and a different drink.\n- people: Ann, Ben, Cat, Dan\n- pets: cat, dog, fish, parrot\n- drinks: tea, coffee, milk, juice\n\nClues:\n1. Cat is also the owner of the dog.\n2. The owner of the cat is also the person who drinks juice.\n3. Dan lives somewhere to the right of the owner of the fish, but not next to them.\n4. The owner of the cat lives next to the person who drinks tea.\n5. Cat lives somewhere to the right of the person who drinks coffee, but not next to them.\n6. Ann lives directly to the left of the person who drinks coffee.\n\nWho has the dog, and in which house?\n\nEnd with one line in exactly this form:\nANSWER: <name>, house <number>",
+  "a": "Cat, house 4"
+ },
+ {
+  "id": "multiply-L1-2",
+  "kind": "multiply",
+  "level": 1,
+  "q": "Calculate 866 \u00d7 823 without a tool.\n\nEnd with one line in exactly this form:\nANSWER: <number>",
+  "a": "712718"
+ },
+ {
+  "id": "path-L1-2",
+  "kind": "path",
+  "level": 1,
+  "q": "These two-way roads connect towns. The number is the length in km.\n- B to E: 4\n- A to E: 5\n- B to D: 6\n- C to D: 4\n- A to B: 8\n- E to F: 16\n- B to C: 13\n- D to F: 11\n- D to H: 16\n- F to H: 13\n- A to D: 11\n- A to C: 15\n- F to G: 3\n- A to F: 18\n- E to G: 16\n- E to H: 6\n\nHow long is the shortest route from A to G, in km?\n\nEnd with one line in exactly this form:\nANSWER: <number>",
+  "a": "21"
+ },
+ {
+  "id": "countdown-L1-2",
+  "kind": "countdown",
+  "level": 1,
+  "q": "Use the numbers 50, 50, 1, 25 to make 126. Use every number exactly one time. You can use +, -, *, / and parentheses.\n\nEnd with one line in exactly this form:\nANSWER: <one arithmetic expression, without an equals sign>",
+  "a": "{\"nums\": [50, 50, 1, 25], \"target\": 126, \"one\": \"(((25+1)+50)+50)\"}"
+ },
+ {
+  "id": "rules-L1-2",
+  "kind": "rules",
+  "level": 1,
+  "q": "Rules:\n- Everything that is a wug and a zorp is not a blicket.\n- Everything that is a zorp and a blicket is a fep.\n- Everything that is a zorp is a fep.\n- Everything that is a blicket is not a dax.\n- Everything that is not a zorp is a dax.\n\nFacts:\n- Rolo is not a zorp.\n\nStatement: Rolo is a blicket.\nDo the rules and the facts prove the statement, prove that it is false, or leave it open?\n\nEnd with one line in exactly this form:\nANSWER: TRUE, FALSE or UNKNOWN",
+  "a": "FALSE"
+ },
+ {
+  "id": "workdays-L1-2",
+  "kind": "workdays",
+  "level": 1,
+  "q": "A contract is signed on Tuesday, 14 September 2027. The reply is due exactly 8 working days later; the day after the signature is the first day that can count. Saturdays, Sundays and these holidays are not working days: 16 September 2027; 23 September 2027. On which date is the reply due?\n\nEnd with one line in exactly this form:\nANSWER: <YYYY-MM-DD>",
+  "a": "2027-09-28"
+ },
+ {
+  "id": "trace-L1-3",
+  "kind": "trace",
+  "level": 1,
+  "q": "What does this Python program print? Work it out by hand.\n\n```python\nd = {}\nx = 15\nfor i in range(6):\n    x = (x * 2 + 3) % 21\n    key = 'abc'[x % 3]\n    d[key] = d.get(key, 0) * 2 % 7 + x\n    if len(d) == 3 and i % 4 == 0:\n        d.pop(min(d, key=d.get))\nprint(sorted(d.items()), x)\n```\n\nEnd with one line in exactly this form:\nANSWER: <the exact printed line>",
+  "a": "[('a', 17)] 15"
+ },
+ {
+  "id": "swaps-L1-3",
+  "kind": "swaps",
+  "level": 1,
+  "q": "Each person holds one object at the start.\n- Ann: red book\n- Ben: green hat\n- Cat: white shell\n- Dan: old map\n- Eve: brass key\n- Fay: blue cup\n- Gus: black pen\n\nThen, in this order:\n1. Ann and Eve swap their objects.\n2. Fay and Eve swap their objects.\n3. Eve and Dan swap their objects.\n4. Ben and Fay swap their objects.\n5. Dan and Gus swap their objects.\n6. Cat and Ben swap their objects.\n7. Ben and Eve swap their objects.\n8. Gus and Dan swap their objects.\n9. Dan and Fay swap their objects.\n10. Dan and Fay swap their objects.\n11. Eve and Cat swap their objects.\n12. Gus and Cat swap their objects.\n\nWhich object does Ben hold at the end?\n\nEnd with one line in exactly this form:\nANSWER: <object>",
+  "a": "old map"
+ },
+ {
+  "id": "knaves-L1-3",
+  "kind": "knaves",
+  "level": 1,
+  "q": "On an island, knights always tell the truth and knaves always lie. 6 islanders speak:\n- Ann: \"Fay and Dan are of the same type.\"\n- Ben: \"Fay and Ann are of the same type.\"\n- Cat: \"If Dan is a knight, then Eve is a knave.\"\n- Dan: \"Exactly 2 of us are knights.\"\n- Eve: \"Fay and Cat are of the same type.\"\n- Fay: \"Ann is a knave.\"\n\nWho are the knights?\n\nEnd with one line in exactly this form:\nANSWER: <names of all the knights, separated by commas>",
+  "a": "Cat, Eve, Fay"
+ },
+ {
+  "id": "zebra-L1-3",
+  "kind": "zebra",
+  "level": 1,
+  "q": "4 houses stand in a row, numbered 1 to 4 from left to right. One person lives in each. Each person has a different pet and a different drink.\n- people: Ann, Ben, Cat, Dan\n- pets: cat, dog, fish, parrot\n- drinks: tea, coffee, milk, juice\n\nClues:\n1. Ann is also the person who drinks coffee.\n2. Ben lives next to the owner of the fish.\n3. Dan is also the owner of the cat.\n4. Ann lives directly to the left of the owner of the cat.\n5. Ann lives somewhere to the right of the person who drinks tea, but not next to them.\n6. The owner of the dog lives next to the person who drinks milk.\n7. Cat is also the owner of the dog.\n\nWho has the dog, and in which house?\n\nEnd with one line in exactly this form:\nANSWER: <name>, house <number>",
+  "a": "Cat, house 1"
+ },
+ {
+  "id": "multiply-L1-3",
+  "kind": "multiply",
+  "level": 1,
+  "q": "Calculate 246 \u00d7 777 without a tool.\n\nEnd with one line in exactly this form:\nANSWER: <number>",
+  "a": "191142"
+ },
+ {
+  "id": "path-L1-3",
+  "kind": "path",
+  "level": 1,
+  "q": "These two-way roads connect towns. The number is the length in km.\n- B to H: 17\n- A to C: 16\n- A to H: 4\n- B to D: 12\n- C to E: 16\n- B to C: 19\n- C to D: 10\n- A to B: 4\n- E to F: 16\n- A to G: 4\n- D to E: 7\n- A to D: 10\n- G to H: 10\n- D to F: 15\n- B to F: 13\n- A to F: 19\n\nHow long is the shortest route from A to F, in km?\n\nEnd with one line in exactly this form:\nANSWER: <number>",
+  "a": "17"
+ },
+ {
+  "id": "countdown-L1-3",
+  "kind": "countdown",
+  "level": 1,
+  "q": "Use the numbers 4, 25, 1, 6 to make 594. Use every number exactly one time. You can use +, -, *, / and parentheses.\n\nEnd with one line in exactly this form:\nANSWER: <one arithmetic expression, without an equals sign>",
+  "a": "{\"nums\": [4, 25, 1, 6], \"target\": 594, \"one\": \"(((25*4)-1)*6)\"}"
+ },
+ {
+  "id": "rules-L1-3",
+  "kind": "rules",
+  "level": 1,
+  "q": "Rules:\n- Everything that is a wug is not a dax.\n- Everything that is not a blicket and a wug is not a dax.\n- Everything that is not a dax and a zorp is a blicket.\n- Everything that is a fep is a dax or a wug, or both.\n- Everything that is a blicket and a fep is a dax.\n\nFacts:\n- Rolo is a blicket.\n\nStatement: Rolo is a dax.\nDo the rules and the facts prove the statement, prove that it is false, or leave it open?\n\nEnd with one line in exactly this form:\nANSWER: TRUE, FALSE or UNKNOWN",
+  "a": "UNKNOWN"
+ },
+ {
+  "id": "workdays-L1-3",
+  "kind": "workdays",
+  "level": 1,
+  "q": "A contract is signed on Saturday, 24 July 2027. The reply is due exactly 8 working days later; the day after the signature is the first day that can count. Saturdays, Sundays and these holidays are not working days: 30 July 2027; 3 August 2027. On which date is the reply due?\n\nEnd with one line in exactly this form:\nANSWER: <YYYY-MM-DD>",
+  "a": "2027-08-06"
+ },
+ {
+  "id": "trace-L2-1",
+  "kind": "trace",
+  "level": 2,
+  "q": "What does this Python program print? Work it out by hand.\n\n```python\nd = {}\nx = 10\nfor i in range(14):\n    x = (x * 9 + 10) % 21\n    key = 'abc'[x % 3]\n    d[key] = d.get(key, 0) * 2 % 7 + x\n    if len(d) == 3 and i % 4 == 0:\n        d.pop(min(d, key=d.get))\nprint(sorted(d.items()), x)\n```\n\nEnd with one line in exactly this form:\nANSWER: <the exact printed line>",
+  "a": "[('b', 12)] 7"
+ },
+ {
+  "id": "swaps-L2-1",
+  "kind": "swaps",
+  "level": 2,
+  "q": "Each person holds one object at the start.\n- Ann: blue cup\n- Ben: black pen\n- Cat: white shell\n- Dan: old map\n- Eve: green hat\n- Fay: brass key\n- Gus: red book\n\nThen, in this order:\n1. Cat and Ann swap their objects.\n2. Ann and Cat swap their objects.\n3. Ann and Gus swap their objects.\n4. Gus and Cat swap their objects.\n5. Cat and Eve swap their objects.\n6. Ann and Fay swap their objects.\n7. Ben and Fay swap their objects.\n8. Ann gives their object to Eve, Eve gives theirs to Ben, and Ben gives theirs to Ann, all at the same time.\n9. Gus and Eve swap their objects.\n10. Gus and Eve swap their objects.\n11. Gus and Eve swap their objects.\n12. Cat and Gus swap their objects.\n13. Eve and Fay swap their objects.\n14. Cat and Gus swap their objects.\n15. Dan and Fay swap their objects.\n16. Ann gives their object to Cat, Cat gives theirs to Dan, and Dan gives theirs to Ann, all at the same time.\n17. Gus and Ann swap their objects.\n18. Gus and Cat swap their objects.\n19. Eve and Fay swap their objects.\n20. Cat and Ann swap their objects.\n21. Eve and Dan swap their objects.\n22. Ben gives their object to Gus, Gus gives theirs to Fay, and Fay gives theirs to Ben, all at the same time.\n23. Eve and Ann swap their objects.\n24. Eve gives their object to Fay, Fay gives theirs to Gus, and Gus gives theirs to Eve, all at the same time.\n25. Fay and Gus swap their objects.\n26. Eve and Fay swap their objects.\n27. Cat and Eve swap their objects.\n28. Dan and Gus swap their objects.\n29. Eve and Fay swap their objects.\n30. Eve and Fay swap their objects.\n\nWhich object does Dan hold at the end?\n\nEnd with one line in exactly this form:\nANSWER: <object>",
+  "a": "white shell"
+ },
+ {
+  "id": "knaves-L2-1",
+  "kind": "knaves",
+  "level": 2,
+  "q": "On an island, knights always tell the truth and knaves always lie. 8 islanders speak:\n- Ann: \"Exactly 6 of us are knights.\"\n- Ben: \"If Cat is a knight, then Fay is a knave.\"\n- Cat: \"Exactly 6 of us are knights.\"\n- Dan: \"If Ann is a knight, then Gus is a knave.\"\n- Eve: \"Exactly 2 of us are knights.\"\n- Fay: \"If Gus is a knight, then Ann is a knave.\"\n- Gus: \"If Dan is a knight, then Ben is a knave.\"\n- Hal: \"Exactly 6 of us are knights.\"\n\nWho are the knights?\n\nEnd with one line in exactly this form:\nANSWER: <names of all the knights, separated by commas>",
+  "a": "Ben, Dan, Fay"
+ },
+ {
+  "id": "zebra-L2-1",
+  "kind": "zebra",
+  "level": 2,
+  "q": "5 houses stand in a row, numbered 1 to 5 from left to right. One person lives in each. Each person has a different pet and a different drink.\n- people: Ann, Ben, Cat, Dan, Eve\n- pets: cat, dog, fish, parrot, horse\n- drinks: tea, coffee, milk, juice, water\n\nClues:\n1. Ben is also the owner of the parrot.\n2. The owner of the horse lives directly to the left of the person who drinks milk.\n3. The owner of the fish lives directly to the left of the person who drinks coffee.\n4. Eve lives next to the person who drinks tea.\n5. Dan lives directly to the left of the person who drinks tea.\n6. Cat is also the owner of the horse.\n7. The owner of the cat lives somewhere to the right of the person who drinks juice, but not next to them.\n8. Eve lives next to the person who drinks coffee.\n9. The owner of the fish does not live in house 3.\n10. Ben is also the person who drinks tea.\n\nWho drinks tea, and in which house?\n\nEnd with one line in exactly this form:\nANSWER: <name>, house <number>",
+  "a": "Ben, house 3"
+ },
+ {
+  "id": "multiply-L2-1",
+  "kind": "multiply",
+  "level": 2,
+  "q": "Calculate 40680 \u00d7 3612 without a tool.\n\nEnd with one line in exactly this form:\nANSWER: <number>",
+  "a": "146936160"
+ },
+ {
+  "id": "path-L2-1",
+  "kind": "path",
+  "level": 2,
+  "q": "These two-way roads connect towns. The number is the length in km.\n- I to L: 18\n- A to F: 2\n- G to L: 13\n- A to D: 2\n- G to K: 15\n- B to G: 9\n- E to I: 14\n- C to J: 17\n- C to D: 11\n- D to E: 19\n- A to B: 3\n- H to J: 4\n- F to H: 6\n- C to E: 2\n- A to I: 14\n- E to H: 13\n- C to G: 2\n- F to G: 3\n- A to G: 4\n- F to K: 14\n- B to C: 2\n- C to H: 2\n- C to K: 9\n- B to F: 11\n\nHow long is the shortest route from A to L, in km?\n\nEnd with one line in exactly this form:\nANSWER: <number>",
+  "a": "17"
+ },
+ {
+  "id": "countdown-L2-1",
+  "kind": "countdown",
+  "level": 2,
+  "q": "Use the numbers 1, 3, 5, 8, 4 to make 103. Use every number exactly one time. You can use +, -, *, / and parentheses.\n\nEnd with one line in exactly this form:\nANSWER: <one arithmetic expression, without an equals sign>",
+  "a": "{\"nums\": [1, 3, 5, 8, 4], \"target\": 103, \"one\": \"((((8+1)*3)*4)-5)\"}"
+ },
+ {
+  "id": "rules-L2-1",
+  "kind": "rules",
+  "level": 2,
+  "q": "Rules:\n- Everything that is a toma is not a blicket.\n- Everything that is not a blicket is not a dax.\n- Everything that is not a zorp is a blicket.\n- Everything that is a dax is a zorp.\n- Everything that is a gazzer and a zorp is a fep.\n- Everything that is a mip is a fep.\n- Everything that is not a dax is a blicket.\n- Everything that is a wug and a toma is not a fep.\n- Everything that is a mip and a zorp is a toma.\n- Everything that is a fep is a dax.\n\nFacts:\n- Rolo is a wug.\n- Rolo is a gazzer.\n\nStatement: Rolo is a blicket.\nDo the rules and the facts prove the statement, prove that it is false, or leave it open?\n\nEnd with one line in exactly this form:\nANSWER: TRUE, FALSE or UNKNOWN",
+  "a": "TRUE"
+ },
+ {
+  "id": "workdays-L2-1",
+  "kind": "workdays",
+  "level": 2,
+  "q": "A contract is signed on Thursday, 20 May 2027. The reply is due exactly 25 working days later; the day after the signature is the first day that can count. Saturdays, Sundays and these holidays are not working days: 24 May 2027; 6 June 2027; 14 June 2027; 17 June 2027. On which date is the reply due?\n\nEnd with one line in exactly this form:\nANSWER: <YYYY-MM-DD>",
+  "a": "2027-06-29"
+ },
+ {
+  "id": "trace-L2-2",
+  "kind": "trace",
+  "level": 2,
+  "q": "What does this Python program print? Work it out by hand.\n\n```python\nxs = [14, 3, 19, 26, 19, 3]\nfor i in range(14):\n    k = (xs[i % 6] * 2 + i) % 6\n    xs[k], xs[i % 6] = xs[i % 6] + 4 % (i + 2), xs[k]\n    if xs[k] % 3 == 0:\n        xs[k] -= i\nprint(xs)\n```\n\nEnd with one line in exactly this form:\nANSWER: <the exact printed line>",
+  "a": "[19, -3, 14, 20, 11, -7]"
+ },
+ {
+  "id": "swaps-L2-2",
+  "kind": "swaps",
+  "level": 2,
+  "q": "Each person holds one object at the start.\n- Ann: blue cup\n- Ben: white shell\n- Cat: black pen\n- Dan: red book\n- Eve: old map\n- Fay: green hat\n- Gus: brass key\n\nThen, in this order:\n1. Ben and Eve swap their objects.\n2. Ann and Eve swap their objects.\n3. Eve and Cat swap their objects.\n4. Ben and Fay swap their objects.\n5. Dan and Ben swap their objects.\n6. Dan gives their object to Ben, Ben gives theirs to Eve, and Eve gives theirs to Dan, all at the same time.\n7. Dan and Ann swap their objects.\n8. Fay and Cat swap their objects.\n9. Gus and Fay swap their objects.\n10. Dan and Fay swap their objects.\n11. Fay and Ann swap their objects.\n12. Dan and Eve swap their objects.\n13. Ann and Ben swap their objects.\n14. Dan and Ben swap their objects.\n15. Dan gives their object to Fay, Fay gives theirs to Gus, and Gus gives theirs to Dan, all at the same time.\n16. Fay and Dan swap their objects.\n17. Ann and Gus swap their objects.\n18. Fay gives their object to Gus, Gus gives theirs to Cat, and Cat gives theirs to Fay, all at the same time.\n19. Cat and Ben swap their objects.\n20. Cat and Dan swap their objects.\n21. Fay and Cat swap their objects.\n22. Ann and Gus swap their objects.\n23. Fay and Cat swap their objects.\n24. Ann and Cat swap their objects.\n25. Eve and Fay swap their objects.\n26. Cat and Gus swap their objects.\n27. Dan and Cat swap their objects.\n28. Dan and Eve swap their objects.\n29. Fay and Gus swap their objects.\n30. Cat and Eve swap their objects.\n\nWhich object does Ann hold at the end?\n\nEnd with one line in exactly this form:\nANSWER: <object>",
+  "a": "white shell"
+ },
+ {
+  "id": "knaves-L2-2",
+  "kind": "knaves",
+  "level": 2,
+  "q": "On an island, knights always tell the truth and knaves always lie. 8 islanders speak:\n- Ann: \"If Hal is a knight, then Cat is a knave.\"\n- Ben: \"Exactly 2 of us are knights.\"\n- Cat: \"Exactly 2 of us are knights.\"\n- Dan: \"Fay and Eve are of the same type.\"\n- Eve: \"Exactly one of Fay and Ann is a knight.\"\n- Fay: \"Gus and Hal are of the same type.\"\n- Gus: \"Ben and Fay are of the same type.\"\n- Hal: \"Ann is a knave.\"\n\nWho are the knights?\n\nEnd with one line in exactly this form:\nANSWER: <names of all the knights, separated by commas>",
+  "a": "Ann, Eve, Gus"
+ },
+ {
+  "id": "zebra-L2-2",
+  "kind": "zebra",
+  "level": 2,
+  "q": "5 houses stand in a row, numbered 1 to 5 from left to right. One person lives in each. Each person has a different pet and a different drink.\n- people: Ann, Ben, Cat, Dan, Eve\n- pets: cat, dog, fish, parrot, horse\n- drinks: tea, coffee, milk, juice, water\n\nClues:\n1. The owner of the horse lives next to the person who drinks coffee.\n2. The owner of the fish lives directly to the left of the person who drinks juice.\n3. Ben lives next to the person who drinks juice.\n4. Cat is also the owner of the dog.\n5. The owner of the horse lives next to the person who drinks tea.\n6. Cat is also the person who drinks tea.\n7. Ann lives somewhere to the right of the person who drinks coffee, but not next to them.\n8. Eve lives next to the owner of the fish.\n9. The owner of the parrot is also the person who drinks juice.\n10. The owner of the fish lives somewhere to the right of the person who drinks milk, but not next to them.\n\nWho has the parrot, and in which house?\n\nEnd with one line in exactly this form:\nANSWER: <name>, house <number>",
+  "a": "Ann, house 5"
+ },
+ {
+  "id": "multiply-L2-2",
+  "kind": "multiply",
+  "level": 2,
+  "q": "Calculate 22833 \u00d7 2282 without a tool.\n\nEnd with one line in exactly this form:\nANSWER: <number>",
+  "a": "52104906"
+ },
+ {
+  "id": "path-L2-2",
+  "kind": "path",
+  "level": 2,
+  "q": "These two-way roads connect towns. The number is the length in km.\n- D to L: 5\n- F to G: 10\n- E to K: 16\n- G to J: 6\n- B to F: 18\n- I to L: 9\n- B to E: 12\n- E to J: 15\n- A to B: 2\n- I to J: 2\n- B to H: 15\n- C to F: 8\n- B to D: 13\n- B to C: 12\n- F to H: 13\n- F to L: 7\n- C to I: 8\n- A to J: 19\n- E to F: 15\n- A to F: 3\n- I to K: 8\n- D to G: 10\n- A to D: 9\n- D to E: 12\n\nHow long is the shortest route from A to K, in km?\n\nEnd with one line in exactly this form:\nANSWER: <number>",
+  "a": "27"
+ },
+ {
+  "id": "countdown-L2-2",
+  "kind": "countdown",
+  "level": 2,
+  "q": "Use the numbers 2, 7, 3, 8, 4 to make 368. Use every number exactly one time. You can use +, -, *, / and parentheses.\n\nEnd with one line in exactly this form:\nANSWER: <one arithmetic expression, without an equals sign>",
+  "a": "{\"nums\": [2, 7, 3, 8, 4], \"target\": 368, \"one\": \"((((3*7)*2)+4)*8)\"}"
+ },
+ {
+  "id": "rules-L2-2",
+  "kind": "rules",
+  "level": 2,
+  "q": "Rules:\n- Everything that is a wug is a dax or a mip, or both.\n- Everything that is a wug is a fep.\n- Everything that is a gazzer and not a dax is not a mip.\n- Everything that is a dax is a gazzer or a toma, or both.\n- Everything that is a blicket is a toma.\n- Everything that is a blicket is not a mip.\n- Everything that is a toma is a gazzer or a zorp, or both.\n- Everything that is a zorp is not a fep or not a dax, or both.\n- Everything that is a mip is a dax or a gazzer, or both.\n- Everything that is a gazzer and a dax is a toma.\n\nFacts:\n- Rolo is a blicket.\n- Rolo is not a dax.\n\nStatement: Rolo is a wug.\nDo the rules and the facts prove the statement, prove that it is false, or leave it open?\n\nEnd with one line in exactly this form:\nANSWER: TRUE, FALSE or UNKNOWN",
+  "a": "FALSE"
+ },
+ {
+  "id": "workdays-L2-2",
+  "kind": "workdays",
+  "level": 2,
+  "q": "A contract is signed on Saturday, 4 September 2027. The reply is due exactly 25 working days later; the day after the signature is the first day that can count. Saturdays, Sundays and these holidays are not working days: 15 September 2027; 24 September 2027; 2 October 2027; 5 October 2027. On which date is the reply due?\n\nEnd with one line in exactly this form:\nANSWER: <YYYY-MM-DD>",
+  "a": "2027-10-13"
+ },
+ {
+  "id": "trace-L2-3",
+  "kind": "trace",
+  "level": 2,
+  "q": "What does this Python program print? Work it out by hand.\n\n```python\ns = 'bccbdcd'\ntotal = 0\nfor i in range(14):\n    j = (i * 8 + total) % len(s)\n    s = s[j+1:] + s[j] + s[:j]\n    if s[0] in 'ae':\n        s = s[::-1]\n    total += 'abcde'.index(s[-1]) * (i % 3 + 1)\nprint(s, total)\n```\n\nEnd with one line in exactly this form:\nANSWER: <the exact printed line>",
+  "a": "cbcdcbd 55"
+ },
+ {
+  "id": "swaps-L2-3",
+  "kind": "swaps",
+  "level": 2,
+  "q": "Each person holds one object at the start.\n- Ann: old map\n- Ben: black pen\n- Cat: green hat\n- Dan: blue cup\n- Eve: brass key\n- Fay: white shell\n- Gus: red book\n\nThen, in this order:\n1. Eve and Ben swap their objects.\n2. Dan and Gus swap their objects.\n3. Fay gives their object to Ben, Ben gives theirs to Ann, and Ann gives theirs to Fay, all at the same time.\n4. Cat and Eve swap their objects.\n5. Dan and Gus swap their objects.\n6. Fay and Cat swap their objects.\n7. Eve and Ann swap their objects.\n8. Eve and Cat swap their objects.\n9. Cat and Fay swap their objects.\n10. Gus and Dan swap their objects.\n11. Eve and Ben swap their objects.\n12. Ben and Fay swap their objects.\n13. Ben and Cat swap their objects.\n14. Dan and Gus swap their objects.\n15. Cat gives their object to Ann, Ann gives theirs to Gus, and Gus gives theirs to Cat, all at the same time.\n16. Ann and Dan swap their objects.\n17. Ben and Ann swap their objects.\n18. Eve and Gus swap their objects.\n19. Ben and Dan swap their objects.\n20. Ben gives their object to Eve, Eve gives theirs to Gus, and Gus gives theirs to Ben, all at the same time.\n21. Gus and Ben swap their objects.\n22. Fay and Ben swap their objects.\n23. Fay and Gus swap their objects.\n24. Gus and Eve swap their objects.\n25. Cat and Ben swap their objects.\n26. Ben and Dan swap their objects.\n27. Ann gives their object to Gus, Gus gives theirs to Eve, and Eve gives theirs to Ann, all at the same time.\n28. Ben and Gus swap their objects.\n29. Gus and Ann swap their objects.\n30. Fay and Cat swap their objects.\n\nWhich object does Ann hold at the end?\n\nEnd with one line in exactly this form:\nANSWER: <object>",
+  "a": "blue cup"
+ },
+ {
+  "id": "knaves-L2-3",
+  "kind": "knaves",
+  "level": 2,
+  "q": "On an island, knights always tell the truth and knaves always lie. 8 islanders speak:\n- Ann: \"Dan is a knave.\"\n- Ben: \"If Cat is a knight, then Gus is a knave.\"\n- Cat: \"Exactly one of Ann and Fay is a knight.\"\n- Dan: \"Fay is a knave.\"\n- Eve: \"If Cat is a knight, then Ann is a knave.\"\n- Fay: \"Exactly 3 of us are knights.\"\n- Gus: \"Exactly one of Ann and Fay is a knight.\"\n- Hal: \"Fay is a knave.\"\n\nWho are the knights?\n\nEnd with one line in exactly this form:\nANSWER: <names of all the knights, separated by commas>",
+  "a": "Ben, Dan, Eve, Hal"
+ },
+ {
+  "id": "zebra-L2-3",
+  "kind": "zebra",
+  "level": 2,
+  "q": "5 houses stand in a row, numbered 1 to 5 from left to right. One person lives in each. Each person has a different pet and a different drink.\n- people: Ann, Ben, Cat, Dan, Eve\n- pets: cat, dog, fish, parrot, horse\n- drinks: tea, coffee, milk, juice, water\n\nClues:\n1. The owner of the parrot lives next to the person who drinks water.\n2. The owner of the fish does not live in house 1.\n3. Dan lives next to the person who drinks coffee.\n4. The owner of the horse is also the person who drinks milk.\n5. Ben lives directly to the left of the person who drinks coffee.\n6. Eve lives next to the person who drinks milk.\n7. Ben lives next to the person who drinks juice.\n8. Cat lives directly to the left of the person who drinks juice.\n9. The person who drinks water does not live in house 5.\n10. Cat lives directly to the left of the owner of the dog.\n11. The owner of the horse lives somewhere to the right of the person who drinks tea, but not next to them.\n\nWho has the dog, and in which house?\n\nEnd with one line in exactly this form:\nANSWER: <name>, house <number>",
+  "a": "Ann, house 2"
+ },
+ {
+  "id": "multiply-L2-3",
+  "kind": "multiply",
+  "level": 2,
+  "q": "Calculate 91849 \u00d7 2863 without a tool.\n\nEnd with one line in exactly this form:\nANSWER: <number>",
+  "a": "262963687"
+ },
+ {
+  "id": "path-L2-3",
+  "kind": "path",
+  "level": 2,
+  "q": "These two-way roads connect towns. The number is the length in km.\n- H to J: 18\n- F to L: 5\n- A to D: 9\n- G to I: 18\n- A to E: 14\n- C to D: 12\n- A to C: 11\n- C to L: 14\n- A to K: 10\n- C to H: 6\n- G to L: 4\n- B to F: 13\n- G to K: 5\n- E to G: 7\n- D to H: 5\n- F to G: 16\n- B to J: 12\n- B to E: 6\n- A to B: 14\n- A to H: 4\n- A to J: 3\n- B to I: 9\n- B to K: 17\n- E to F: 19\n\nHow long is the shortest route from A to F, in km?\n\nEnd with one line in exactly this form:\nANSWER: <number>",
+  "a": "24"
+ },
+ {
+  "id": "countdown-L2-3",
+  "kind": "countdown",
+  "level": 2,
+  "q": "Use the numbers 3, 25, 10, 3, 6 to make 210. Use every number exactly one time. You can use +, -, *, / and parentheses.\n\nEnd with one line in exactly this form:\nANSWER: <one arithmetic expression, without an equals sign>",
+  "a": "{\"nums\": [3, 25, 10, 3, 6], \"target\": 210, \"one\": \"((((10+25)*6)+3)-3)\"}"
+ },
+ {
+  "id": "rules-L2-3",
+  "kind": "rules",
+  "level": 2,
+  "q": "Rules:\n- Everything that is a wug is a zorp.\n- Everything that is a gazzer is a zorp or a fep, or both.\n- Everything that is a mip is a gazzer.\n- Everything that is not a gazzer and not a dax is a toma.\n- Everything that is a blicket and a mip is a fep.\n- Everything that is not a blicket is a toma.\n- Everything that is not a wug is a dax or not a fep, or both.\n- Everything that is a gazzer is a zorp or a dax, or both.\n- Everything that is not a zorp is not a gazzer.\n- Everything that is a mip and not a blicket is a wug.\n\nFacts:\n- Rolo is a dax.\n- Rolo is a gazzer.\n\nStatement: Rolo is a wug.\nDo the rules and the facts prove the statement, prove that it is false, or leave it open?\n\nEnd with one line in exactly this form:\nANSWER: TRUE, FALSE or UNKNOWN",
+  "a": "UNKNOWN"
+ },
+ {
+  "id": "workdays-L2-3",
+  "kind": "workdays",
+  "level": 2,
+  "q": "A contract is signed on Thursday, 10 June 2027. The reply is due exactly 25 working days later; the day after the signature is the first day that can count. Saturdays, Sundays and these holidays are not working days: 14 June 2027; 3 July 2027; 7 July 2027; 14 July 2027. On which date is the reply due?\n\nEnd with one line in exactly this form:\nANSWER: <YYYY-MM-DD>",
+  "a": "2027-07-20"
+ },
+ {
+  "id": "trace-L3-1",
+  "kind": "trace",
+  "level": 3,
+  "q": "What does this Python program print? Work it out by hand.\n\n```python\ns = 'ceeaecd'\ntotal = 0\nfor i in range(30):\n    j = (i * 6 + total) % len(s)\n    s = s[j+1:] + s[j] + s[:j]\n    if s[0] in 'ae':\n        s = s[::-1]\n    total += 'abcde'.index(s[-1]) * (i % 3 + 1)\nprint(s, total)\n```\n\nEnd with one line in exactly this form:\nANSWER: <the exact printed line>",
+  "a": "ccedaee 167"
+ },
+ {
+  "id": "swaps-L3-1",
+  "kind": "swaps",
+  "level": 3,
+  "q": "Each person holds one object at the start.\n- Ann: white shell\n- Ben: black pen\n- Cat: brass key\n- Dan: old map\n- Eve: blue cup\n- Fay: green hat\n- Gus: red book\n\nThen, in this order:\n1. Dan and Gus swap their objects.\n2. Ann gives their object to Dan, Dan gives theirs to Ben, and Ben gives theirs to Ann, all at the same time.\n3. Dan and Cat swap their objects.\n4. Eve and Cat swap their objects.\n5. Fay and Ben swap their objects.\n6. Gus and Eve swap their objects.\n7. Fay and Gus swap their objects.\n8. Gus and Eve swap their objects.\n9. Cat and Ann swap their objects.\n10. Dan and Ben swap their objects.\n11. Dan and Cat swap their objects.\n12. Eve and Fay swap their objects.\n13. Fay gives their object to Dan, Dan gives theirs to Ben, and Ben gives theirs to Fay, all at the same time.\n14. Fay and Ben swap their objects.\n15. Dan and Cat swap their objects.\n16. Fay and Eve swap their objects.\n17. Gus and Dan swap their objects.\n18. Gus and Ann swap their objects.\n19. Cat and Ben swap their objects.\n20. Ann and Dan swap their objects.\n21. Ben and Fay swap their objects.\n22. Eve and Fay swap their objects.\n23. Gus and Ben swap their objects.\n24. Eve and Fay swap their objects.\n25. Dan gives their object to Ben, Ben gives theirs to Cat, and Cat gives theirs to Dan, all at the same time.\n26. Cat and Ann swap their objects.\n27. Eve and Cat swap their objects.\n28. Fay and Ben swap their objects.\n29. Ann and Dan swap their objects.\n30. Ben and Ann swap their objects.\n31. Ann gives their object to Ben, Ben gives theirs to Cat, and Cat gives theirs to Ann, all at the same time.\n32. Dan and Ben swap their objects.\n33. Ann and Ben swap their objects.\n34. Ann and Gus swap their objects.\n35. Fay gives their object to Ben, Ben gives theirs to Gus, and Gus gives theirs to Fay, all at the same time.\n36. Cat and Dan swap their objects.\n37. Ben and Dan swap their objects.\n38. Fay and Cat swap their objects.\n39. Gus gives their object to Eve, Eve gives theirs to Dan, and Dan gives theirs to Gus, all at the same time.\n40. Fay and Gus swap their objects.\n41. Fay and Cat swap their objects.\n42. Ben gives their object to Ann, Ann gives theirs to Cat, and Cat gives theirs to Ben, all at the same time.\n43. Ann and Fay swap their objects.\n44. Gus gives their object to Ben, Ben gives theirs to Eve, and Eve gives theirs to Gus, all at the same time.\n45. Gus and Eve swap their objects.\n46. Dan and Cat swap their objects.\n47. Ann and Cat swap their objects.\n48. Gus and Cat swap their objects.\n49. Fay and Ann swap their objects.\n50. Ben and Eve swap their objects.\n51. Ben gives their object to Fay, Fay gives theirs to Gus, and Gus gives theirs to Ben, all at the same time.\n52. Gus and Ann swap their objects.\n53. Eve and Cat swap their objects.\n54. Eve and Cat swap their objects.\n55. Fay and Gus swap their objects.\n56. Ben and Dan swap their objects.\n57. Eve gives their object to Fay, Fay gives theirs to Cat, and Cat gives theirs to Eve, all at the same time.\n58. Dan and Ben swap their objects.\n59. Eve and Ben swap their objects.\n60. Ben and Eve swap their objects.\n\nWhich object does Fay hold at the end?\n\nEnd with one line in exactly this form:\nANSWER: <object>",
+  "a": "red book"
+ },
+ {
+  "id": "knaves-L3-1",
+  "kind": "knaves",
+  "level": 3,
+  "q": "On an island, knights always tell the truth and knaves always lie. 10 islanders speak:\n- Ann: \"Eve is a knave.\"\n- Ben: \"If Fay is a knight, then Eve is a knave.\"\n- Cat: \"Ann and Gus are of the same type.\"\n- Dan: \"If Eve is a knight, then Hal is a knave.\"\n- Eve: \"If Hal is a knight, then Fay is a knave.\"\n- Fay: \"If Eve is a knight, then Dan is a knave.\"\n- Gus: \"Exactly one of Jon and Ivy is a knight.\"\n- Hal: \"Exactly one of Gus and Ivy is a knight.\"\n- Ivy: \"Ben is a knave.\"\n- Jon: \"If Ivy is a knight, then Ben is a knave.\"\n\nWho are the knights?\n\nEnd with one line in exactly this form:\nANSWER: <names of all the knights, separated by commas>",
+  "a": "Ann, Ben, Cat, Dan, Fay, Gus, Hal, Jon"
+ },
+ {
+  "id": "zebra-L3-1",
+  "kind": "zebra",
+  "level": 3,
+  "q": "5 houses stand in a row, numbered 1 to 5 from left to right. One person lives in each. Each person has a different pet and a different drink and a different job.\n- people: Ann, Ben, Cat, Dan, Eve\n- pets: cat, dog, fish, parrot, horse\n- drinks: tea, coffee, milk, juice, water\n- jobs: nurse, pilot, baker, lawyer, farmer\n\nClues:\n1. Cat is also the owner of the dog.\n2. Eve lives somewhere to the right of the owner of the horse, but not next to them.\n3. The owner of the horse lives next to the person who drinks tea.\n4. The owner of the parrot lives next to the pilot.\n5. The person who drinks water is also the lawyer.\n6. The owner of the dog lives next to the farmer.\n7. Ann is also the person who drinks milk.\n8. The person who drinks coffee lives directly to the left of the pilot.\n9. The person who drinks coffee lives somewhere to the right of the baker, but not next to them.\n10. Dan lives directly to the left of the person who drinks water.\n11. Cat lives next to the owner of the cat.\n12. Ben is also the person who drinks coffee.\n13. The person who drinks tea is also the farmer.\n\nWho drinks tea, and in which house?\n\nEnd with one line in exactly this form:\nANSWER: <name>, house <number>",
+  "a": "Dan, house 2"
+ },
+ {
+  "id": "multiply-L3-1",
+  "kind": "multiply",
+  "level": 3,
+  "q": "Calculate 5555046 \u00d7 394576 without a tool.\n\nEnd with one line in exactly this form:\nANSWER: <number>",
+  "a": "2191887830496"
+ },
+ {
+  "id": "path-L3-1",
+  "kind": "path",
+  "level": 3,
+  "q": "These two-way roads connect towns. The number is the length in km.\n- E to G: 9\n- F to J: 11\n- J to P: 18\n- C to N: 15\n- D to M: 14\n- G to K: 4\n- H to R: 18\n- D to G: 14\n- K to P: 13\n- J to R: 18\n- G to R: 15\n- B to H: 14\n- C to G: 19\n- F to H: 15\n- J to O: 15\n- J to M: 18\n- A to I: 15\n- D to O: 16\n- D to E: 14\n- A to J: 17\n- A to E: 10\n- H to L: 5\n- C to P: 18\n- A to C: 6\n- A to O: 11\n- N to O: 2\n- C to D: 6\n- G to Q: 8\n- B to N: 16\n- I to R: 16\n- N to Q: 11\n- I to J: 8\n- I to M: 17\n- A to B: 4\n- A to R: 19\n- C to F: 12\n\nHow long is the shortest route from A to M, in km?\n\nEnd with one line in exactly this form:\nANSWER: <number>",
+  "a": "26"
+ },
+ {
+  "id": "countdown-L3-1",
+  "kind": "countdown",
+  "level": 3,
+  "q": "Use the numbers 9, 4, 1, 1, 4, 4 to make 156. Use every number exactly one time. You can use +, -, *, / and parentheses.\n\nEnd with one line in exactly this form:\nANSWER: <one arithmetic expression, without an equals sign>",
+  "a": "{\"nums\": [9, 4, 1, 1, 4, 4], \"target\": 156, \"one\": \"(((((9*4)+4)-1)*1)*4)\"}"
+ },
+ {
+  "id": "rules-L3-1",
+  "kind": "rules",
+  "level": 3,
+  "q": "Rules:\n- Everything that is a lorp is a kern.\n- Everything that is a dax and not a kern is a fep.\n- Everything that is not a toma is a zorp or a dax, or both.\n- Everything that is a lorp and a kern is a fep.\n- Everything that is not a fep is not a dax.\n- Everything that is a wug is a blicket.\n- Everything that is not a blicket is not a fep or a lorp, or both.\n- Everything that is a zorp and not a toma is a lorp.\n- Everything that is a kern is a toma.\n- Everything that is a wug is a zorp or a fep, or both.\n- Everything that is a dax and a fep is a kern.\n- Everything that is not a blicket and a dax is a wug.\n- Everything that is a kern is not a vusk or a blicket, or both.\n- Everything that is a gazzer is a vusk.\n- Everything that is a wug and a blicket is a toma.\n\nFacts:\n- Rolo is a vusk.\n- Rolo is a lorp.\n\nStatement: Rolo is a fep.\nDo the rules and the facts prove the statement, prove that it is false, or leave it open?\n\nEnd with one line in exactly this form:\nANSWER: TRUE, FALSE or UNKNOWN",
+  "a": "TRUE"
+ },
+ {
+  "id": "workdays-L3-1",
+  "kind": "workdays",
+  "level": 3,
+  "q": "A contract is signed on Friday, 13 August 2027. The reply is due exactly 60 working days later; the day after the signature is the first day that can count. Saturdays, Sundays and these holidays are not working days: 15 August 2027; 21 September 2027; 22 October 2027; 2 November 2027; 3 November 2027; 4 November 2027. On which date is the reply due?\n\nEnd with one line in exactly this form:\nANSWER: <YYYY-MM-DD>",
+  "a": "2027-11-12"
+ },
+ {
+  "id": "trace-L3-2",
+  "kind": "trace",
+  "level": 3,
+  "q": "What does this Python program print? Work it out by hand.\n\n```python\nd = {}\nx = 1\nfor i in range(30):\n    x = (x * 2 + 9) % 21\n    key = 'abc'[x % 3]\n    d[key] = d.get(key, 0) * 2 % 7 + x\n    if len(d) == 3 and i % 4 == 0:\n        d.pop(min(d, key=d.get))\nprint(sorted(d.items()), x)\n```\n\nEnd with one line in exactly this form:\nANSWER: <the exact printed line>",
+  "a": "[('b', 7), ('c', 21)] 1"
+ },
+ {
+  "id": "swaps-L3-2",
+  "kind": "swaps",
+  "level": 3,
+  "q": "Each person holds one object at the start.\n- Ann: white shell\n- Ben: brass key\n- Cat: red book\n- Dan: black pen\n- Eve: blue cup\n- Fay: old map\n- Gus: green hat\n\nThen, in this order:\n1. Ben gives their object to Eve, Eve gives theirs to Cat, and Cat gives theirs to Ben, all at the same time.\n2. Cat and Dan swap their objects.\n3. Eve and Fay swap their objects.\n4. Fay and Eve swap their objects.\n5. Dan and Eve swap their objects.\n6. Fay and Dan swap their objects.\n7. Eve gives their object to Cat, Cat gives theirs to Ann, and Ann gives theirs to Eve, all at the same time.\n8. Gus and Dan swap their objects.\n9. Ben and Ann swap their objects.\n10. Ben and Dan swap their objects.\n11. Cat and Ann swap their objects.\n12. Cat and Eve swap their objects.\n13. Ann and Fay swap their objects.\n14. Cat and Gus swap their objects.\n15. Ben and Cat swap their objects.\n16. Ann and Ben swap their objects.\n17. Cat gives their object to Eve, Eve gives theirs to Ben, and Ben gives theirs to Cat, all at the same time.\n18. Eve and Dan swap their objects.\n19. Gus and Dan swap their objects.\n20. Eve gives their object to Ben, Ben gives theirs to Cat, and Cat gives theirs to Eve, all at the same time.\n21. Ann and Fay swap their objects.\n22. Fay and Gus swap their objects.\n23. Cat and Ann swap their objects.\n24. Ann and Cat swap their objects.\n25. Gus and Ann swap their objects.\n26. Ben and Dan swap their objects.\n27. Dan and Ben swap their objects.\n28. Ben and Eve swap their objects.\n29. Fay gives their object to Ben, Ben gives theirs to Ann, and Ann gives theirs to Fay, all at the same time.\n30. Dan and Eve swap their objects.\n31. Ben gives their object to Cat, Cat gives theirs to Gus, and Gus gives theirs to Ben, all at the same time.\n32. Gus and Dan swap their objects.\n33. Ann and Eve swap their objects.\n34. Eve and Ben swap their objects.\n35. Dan gives their object to Cat, Cat gives theirs to Ben, and Ben gives theirs to Dan, all at the same time.\n36. Dan and Fay swap their objects.\n37. Ben and Fay swap their objects.\n38. Cat gives their object to Eve, Eve gives theirs to Fay, and Fay gives theirs to Cat, all at the same time.\n39. Cat and Fay swap their objects.\n40. Fay and Ben swap their objects.\n41. Ann and Gus swap their objects.\n42. Ann and Dan swap their objects.\n43. Dan gives their object to Ben, Ben gives theirs to Eve, and Eve gives theirs to Dan, all at the same time.\n44. Fay and Gus swap their objects.\n45. Ben gives their object to Cat, Cat gives theirs to Eve, and Eve gives theirs to Ben, all at the same time.\n46. Cat gives their object to Gus, Gus gives theirs to Dan, and Dan gives theirs to Cat, all at the same time.\n47. Dan and Gus swap their objects.\n48. Fay gives their object to Ben, Ben gives theirs to Gus, and Gus gives theirs to Fay, all at the same time.\n49. Ben and Dan swap their objects.\n50. Ann and Eve swap their objects.\n51. Ann and Gus swap their objects.\n52. Eve gives their object to Gus, Gus gives theirs to Dan, and Dan gives theirs to Eve, all at the same time.\n53. Ann and Gus swap their objects.\n54. Dan and Eve swap their objects.\n55. Ben and Eve swap their objects.\n56. Ann and Gus swap their objects.\n57. Eve and Ann swap their objects.\n58. Eve and Ben swap their objects.\n59. Cat and Gus swap their objects.\n60. Eve and Fay swap their objects.\n\nWhich object does Fay hold at the end?\n\nEnd with one line in exactly this form:\nANSWER: <object>",
+  "a": "blue cup"
+ },
+ {
+  "id": "knaves-L3-2",
+  "kind": "knaves",
+  "level": 3,
+  "q": "On an island, knights always tell the truth and knaves always lie. 10 islanders speak:\n- Ann: \"Jon is a knave.\"\n- Ben: \"Exactly one of Fay and Ivy is a knight.\"\n- Cat: \"Exactly one of Jon and Eve is a knight.\"\n- Dan: \"Exactly one of Hal and Fay is a knight.\"\n- Eve: \"If Gus is a knight, then Ben is a knave.\"\n- Fay: \"Exactly one of Cat and Gus is a knight.\"\n- Gus: \"Dan and Ben are of the same type.\"\n- Hal: \"If Jon is a knight, then Eve is a knave.\"\n- Ivy: \"Exactly one of Eve and Hal is a knight.\"\n- Jon: \"Dan is a knave.\"\n\nWho are the knights?\n\nEnd with one line in exactly this form:\nANSWER: <names of all the knights, separated by commas>",
+  "a": "Ben, Eve, Ivy, Jon"
+ },
+ {
+  "id": "zebra-L3-2",
+  "kind": "zebra",
+  "level": 3,
+  "q": "5 houses stand in a row, numbered 1 to 5 from left to right. One person lives in each. Each person has a different pet and a different drink and a different job.\n- people: Ann, Ben, Cat, Dan, Eve\n- pets: cat, dog, fish, parrot, horse\n- drinks: tea, coffee, milk, juice, water\n- jobs: nurse, pilot, baker, lawyer, farmer\n\nClues:\n1. The owner of the parrot lives next to the person who drinks juice.\n2. Ben lives next to the lawyer.\n3. Ben lives next to the owner of the fish.\n4. Ben is also the nurse.\n5. Dan lives directly to the left of the baker.\n6. The person who drinks water lives somewhere to the right of the lawyer, but not next to them.\n7. The owner of the horse lives directly to the left of the pilot.\n8. Ann lives directly to the left of the person who drinks tea.\n9. The owner of the dog lives somewhere to the right of the person who drinks coffee, but not next to them.\n10. Eve is also the person who drinks milk.\n11. Dan lives next to the owner of the horse.\n12. The person who drinks milk lives directly to the left of the farmer.\n13. Ann lives next to the person who drinks milk.\n\nWho drinks water, and in which house?\n\nEnd with one line in exactly this form:\nANSWER: <name>, house <number>",
+  "a": "Cat, house 5"
+ },
+ {
+  "id": "multiply-L3-2",
+  "kind": "multiply",
+  "level": 3,
+  "q": "Calculate 1936451 \u00d7 864563 without a tool.\n\nEnd with one line in exactly this form:\nANSWER: <number>",
+  "a": "1674183885913"
+ },
+ {
+  "id": "path-L3-2",
+  "kind": "path",
+  "level": 3,
+  "q": "These two-way roads connect towns. The number is the length in km.\n- A to B: 7\n- O to Q: 15\n- C to D: 14\n- B to C: 18\n- F to J: 15\n- F to O: 2\n- B to H: 8\n- K to L: 3\n- G to P: 6\n- B to L: 10\n- F to L: 9\n- C to G: 5\n- G to I: 5\n- A to I: 2\n- A to E: 12\n- D to G: 16\n- G to H: 18\n- K to R: 5\n- G to Q: 2\n- A to K: 3\n- H to K: 13\n- A to J: 5\n- D to O: 11\n- A to F: 16\n- J to N: 18\n- M to Q: 8\n- F to R: 8\n- A to H: 7\n- D to P: 12\n- E to K: 19\n- M to N: 2\n- D to E: 8\n- B to J: 11\n- I to L: 3\n- G to L: 7\n- H to M: 17\n\nHow long is the shortest route from A to D, in km?\n\nEnd with one line in exactly this form:\nANSWER: <number>",
+  "a": "20"
+ },
+ {
+  "id": "countdown-L3-2",
+  "kind": "countdown",
+  "level": 3,
+  "q": "Use the numbers 6, 1, 10, 9, 4, 4 to make 139. Use every number exactly one time. You can use +, -, *, / and parentheses.\n\nEnd with one line in exactly this form:\nANSWER: <one arithmetic expression, without an equals sign>",
+  "a": "{\"nums\": [6, 1, 10, 9, 4, 4], \"target\": 139, \"one\": \"(((((9*4)*4)+6)-10)-1)\"}"
+ },
+ {
+  "id": "rules-L3-2",
+  "kind": "rules",
+  "level": 3,
+  "q": "Rules:\n- Everything that is a dax is a fep.\n- Everything that is a wug is a mip.\n- Everything that is not a toma is a zorp or a lorp, or both.\n- Everything that is a toma is a kern.\n- Everything that is not a toma is a wug.\n- Everything that is a gazzer is a toma.\n- Everything that is a fep is a gazzer or not a lorp, or both.\n- Everything that is not a lorp and not a toma is a vusk.\n- Everything that is not a dax and not a fep is not a gazzer.\n- Everything that is a kern and not a mip is a toma.\n- Everything that is not a toma is a gazzer or not a lorp, or both.\n- Everything that is a dax is a blicket.\n- Everything that is not a fep and a mip is a kern.\n- Everything that is a dax and a fep is not a gazzer.\n- Everything that is a blicket is a gazzer.\n\nFacts:\n- Rolo is a mip.\n- Rolo is not a vusk.\n\nStatement: Rolo is a dax.\nDo the rules and the facts prove the statement, prove that it is false, or leave it open?\n\nEnd with one line in exactly this form:\nANSWER: TRUE, FALSE or UNKNOWN",
+  "a": "FALSE"
+ },
+ {
+  "id": "workdays-L3-2",
+  "kind": "workdays",
+  "level": 3,
+  "q": "A contract is signed on Sunday, 21 March 2027. The reply is due exactly 60 working days later; the day after the signature is the first day that can count. Saturdays, Sundays and these holidays are not working days: 29 March 2027; 31 March 2027; 5 May 2027; 29 May 2027; 4 June 2027; 8 June 2027. On which date is the reply due?\n\nEnd with one line in exactly this form:\nANSWER: <YYYY-MM-DD>",
+  "a": "2027-06-18"
+ },
+ {
+  "id": "trace-L3-3",
+  "kind": "trace",
+  "level": 3,
+  "q": "What does this Python program print? Work it out by hand.\n\n```python\nd = {}\nx = 18\nfor i in range(30):\n    x = (x * 5 + 7) % 51\n    key = 'abc'[x % 3]\n    d[key] = d.get(key, 0) * 2 % 17 + x\n    if len(d) == 3 and i % 4 == 0:\n        d.pop(min(d, key=d.get))\nprint(sorted(d.items()), x)\n```\n\nEnd with one line in exactly this form:\nANSWER: <the exact printed line>",
+  "a": "[('a', 59), ('b', 55)] 48"
+ },
+ {
+  "id": "swaps-L3-3",
+  "kind": "swaps",
+  "level": 3,
+  "q": "Each person holds one object at the start.\n- Ann: black pen\n- Ben: brass key\n- Cat: white shell\n- Dan: old map\n- Eve: green hat\n- Fay: blue cup\n- Gus: red book\n\nThen, in this order:\n1. Cat and Fay swap their objects.\n2. Ben and Dan swap their objects.\n3. Ann and Cat swap their objects.\n4. Dan and Fay swap their objects.\n5. Cat and Dan swap their objects.\n6. Gus and Eve swap their objects.\n7. Gus and Ben swap their objects.\n8. Fay and Eve swap their objects.\n9. Cat gives their object to Ann, Ann gives theirs to Dan, and Dan gives theirs to Cat, all at the same time.\n10. Eve and Ann swap their objects.\n11. Dan and Fay swap their objects.\n12. Dan gives their object to Gus, Gus gives theirs to Eve, and Eve gives theirs to Dan, all at the same time.\n13. Eve and Cat swap their objects.\n14. Fay gives their object to Eve, Eve gives theirs to Ann, and Ann gives theirs to Fay, all at the same time.\n15. Ann and Dan swap their objects.\n16. Ben and Eve swap their objects.\n17. Gus and Cat swap their objects.\n18. Cat and Gus swap their objects.\n19. Gus and Fay swap their objects.\n20. Dan and Ben swap their objects.\n21. Ben gives their object to Fay, Fay gives theirs to Ann, and Ann gives theirs to Ben, all at the same time.\n22. Gus and Ben swap their objects.\n23. Fay and Gus swap their objects.\n24. Ann and Dan swap their objects.\n25. Dan gives their object to Ann, Ann gives theirs to Eve, and Eve gives theirs to Dan, all at the same time.\n26. Ann and Eve swap their objects.\n27. Cat and Dan swap their objects.\n28. Ann and Dan swap their objects.\n29. Gus and Eve swap their objects.\n30. Ann and Fay swap their objects.\n31. Eve and Gus swap their objects.\n32. Ben gives their object to Ann, Ann gives theirs to Gus, and Gus gives theirs to Ben, all at the same time.\n33. Ben and Gus swap their objects.\n34. Ann and Fay swap their objects.\n35. Fay and Gus swap their objects.\n36. Gus and Fay swap their objects.\n37. Cat and Gus swap their objects.\n38. Fay and Ben swap their objects.\n39. Ann and Ben swap their objects.\n40. Dan and Eve swap their objects.\n41. Fay and Eve swap their objects.\n42. Fay and Gus swap their objects.\n43. Dan and Ann swap their objects.\n44. Ben and Eve swap their objects.\n45. Fay and Eve swap their objects.\n46. Eve and Gus swap their objects.\n47. Cat and Ben swap their objects.\n48. Eve and Cat swap their objects.\n49. Ben and Gus swap their objects.\n50. Ann and Eve swap their objects.\n51. Ben and Fay swap their objects.\n52. Ben gives their object to Eve, Eve gives theirs to Fay, and Fay gives theirs to Ben, all at the same time.\n53. Cat gives their object to Gus, Gus gives theirs to Dan, and Dan gives theirs to Cat, all at the same time.\n54. Ben and Dan swap their objects.\n55. Eve and Cat swap their objects.\n56. Cat gives their object to Eve, Eve gives theirs to Ben, and Ben gives theirs to Cat, all at the same time.\n57. Cat and Fay swap their objects.\n58. Ben gives their object to Fay, Fay gives theirs to Eve, and Eve gives theirs to Ben, all at the same time.\n59. Eve gives their object to Fay, Fay gives theirs to Dan, and Dan gives theirs to Eve, all at the same time.\n60. Eve and Ann swap their objects.\n\nWhich object does Ben hold at the end?\n\nEnd with one line in exactly this form:\nANSWER: <object>",
+  "a": "old map"
+ },
+ {
+  "id": "knaves-L3-3",
+  "kind": "knaves",
+  "level": 3,
+  "q": "On an island, knights always tell the truth and knaves always lie. 10 islanders speak:\n- Ann: \"If Jon is a knight, then Ivy is a knave.\"\n- Ben: \"If Eve is a knight, then Dan is a knave.\"\n- Cat: \"Hal and Ann are of the same type.\"\n- Dan: \"If Hal is a knight, then Cat is a knave.\"\n- Eve: \"Exactly one of Dan and Ivy is a knight.\"\n- Fay: \"Exactly one of Jon and Ivy is a knight.\"\n- Gus: \"Dan is a knave.\"\n- Hal: \"Gus is a knave.\"\n- Ivy: \"Jon and Dan are of the same type.\"\n- Jon: \"Fay and Eve are of the same type.\"\n\nWho are the knights?\n\nEnd with one line in exactly this form:\nANSWER: <names of all the knights, separated by commas>",
+  "a": "Ben, Dan, Hal, Ivy, Jon"
+ },
+ {
+  "id": "zebra-L3-3",
+  "kind": "zebra",
+  "level": 3,
+  "q": "5 houses stand in a row, numbered 1 to 5 from left to right. One person lives in each. Each person has a different pet and a different drink and a different job.\n- people: Ann, Ben, Cat, Dan, Eve\n- pets: cat, dog, fish, parrot, horse\n- drinks: tea, coffee, milk, juice, water\n- jobs: nurse, pilot, baker, lawyer, farmer\n\nClues:\n1. The owner of the dog does not live in house 4.\n2. Eve lives directly to the left of the baker.\n3. The owner of the horse lives next to the nurse.\n4. The owner of the fish lives somewhere to the right of the person who drinks coffee, but not next to them.\n5. The owner of the fish lives next to the person who drinks milk.\n6. The owner of the cat lives next to the baker.\n7. Cat is also the lawyer.\n8. Dan lives next to the pilot.\n9. Dan lives somewhere to the right of the owner of the fish, but not next to them.\n10. The owner of the dog lives next to the baker.\n11. The person who drinks tea is also the farmer.\n12. Ann is also the baker.\n13. The person who drinks juice lives next to the lawyer.\n\nWho has the fish, and in which house?\n\nEnd with one line in exactly this form:\nANSWER: <name>, house <number>",
+  "a": "Ann, house 3"
+ },
+ {
+  "id": "multiply-L3-3",
+  "kind": "multiply",
+  "level": 3,
+  "q": "Calculate 8747473 \u00d7 175109 without a tool.\n\nEnd with one line in exactly this form:\nANSWER: <number>",
+  "a": "1531761249557"
+ },
+ {
+  "id": "path-L3-3",
+  "kind": "path",
+  "level": 3,
+  "q": "These two-way roads connect towns. The number is the length in km.\n- F to N: 8\n- N to P: 12\n- D to P: 10\n- F to P: 4\n- C to F: 17\n- K to L: 18\n- A to H: 8\n- B to M: 12\n- E to I: 9\n- L to R: 5\n- B to Q: 16\n- A to B: 2\n- F to I: 16\n- H to M: 14\n- K to Q: 10\n- C to K: 6\n- M to P: 16\n- A to C: 12\n- B to G: 13\n- A to D: 19\n- A to J: 14\n- K to P: 5\n- L to P: 15\n- B to C: 12\n- P to R: 10\n- I to L: 12\n- A to Q: 7\n- D to L: 14\n- H to K: 14\n- F to O: 18\n- A to O: 5\n- F to J: 6\n- F to H: 7\n- A to G: 7\n- D to E: 13\n- B to P: 17\n\nHow long is the shortest route from A to L, in km?\n\nEnd with one line in exactly this form:\nANSWER: <number>",
+  "a": "33"
+ },
+ {
+  "id": "countdown-L3-3",
+  "kind": "countdown",
+  "level": 3,
+  "q": "Use the numbers 8, 7, 25, 8, 7, 2 to make 889. Use every number exactly one time. You can use +, -, *, / and parentheses.\n\nEnd with one line in exactly this form:\nANSWER: <one arithmetic expression, without an equals sign>",
+  "a": "{\"nums\": [8, 7, 25, 8, 7, 2], \"target\": 889, \"one\": \"(((((25-8)-2)*8)+7)*7)\"}"
+ },
+ {
+  "id": "rules-L3-3",
+  "kind": "rules",
+  "level": 3,
+  "q": "Rules:\n- Everything that is not a zorp is a vusk.\n- Everything that is not a wug is a gazzer.\n- Everything that is a gazzer is a lorp.\n- Everything that is a dax and a mip is a zorp.\n- Everything that is a mip is a blicket.\n- Everything that is a fep is a mip or a zorp, or both.\n- Everything that is a vusk is a gazzer or not a blicket, or both.\n- Everything that is a vusk is a wug.\n- Everything that is a kern is a vusk or a dax, or both.\n- Everything that is a mip and a fep is not a kern.\n- Everything that is a toma is a wug.\n- Everything that is a dax is a blicket or a wug, or both.\n- Everything that is a dax is a toma or a blicket, or both.\n- Everything that is a zorp and not a gazzer is a mip.\n- Everything that is a vusk is a zorp.\n\nFacts:\n- Rolo is a gazzer.\n- Rolo is a dax.\n\nStatement: Rolo is a mip.\nDo the rules and the facts prove the statement, prove that it is false, or leave it open?\n\nEnd with one line in exactly this form:\nANSWER: TRUE, FALSE or UNKNOWN",
+  "a": "UNKNOWN"
+ },
+ {
+  "id": "workdays-L3-3",
+  "kind": "workdays",
+  "level": 3,
+  "q": "A contract is signed on Thursday, 5 August 2027. The reply is due exactly 60 working days later; the day after the signature is the first day that can count. Saturdays, Sundays and these holidays are not working days: 20 August 2027; 20 September 2027; 11 October 2027; 17 October 2027; 28 October 2027. On which date is the reply due?\n\nEnd with one line in exactly this form:\nANSWER: <YYYY-MM-DD>",
+  "a": "2027-11-03"
+ }
+]

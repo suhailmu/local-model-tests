@@ -1,0 +1,608 @@
+[
+ {
+  "id": "bar1#1",
+  "kind": "bar",
+  "img": "bar1.png",
+  "q": "Read the chart. About how many patients did Perth and Quito enroll? Give the two numbers in this order, separated by a comma.",
+  "a": [
+   34,
+   62
+  ],
+  "tol": 3
+ },
+ {
+  "id": "line1#1",
+  "kind": "line",
+  "img": "line1.png",
+  "q": "In which month is the Drug line above the Placebo line for the first time? Give the three-letter month.",
+  "a": "May"
+ },
+ {
+  "id": "forest1#1",
+  "kind": "forest",
+  "img": "forest1.png",
+  "q": "This is a forest plot. List the studies whose 95% confidence interval includes 1. Give each name with its year, separated by commas.",
+  "a": [
+   "Lund 2013",
+   "Dimas 2015",
+   "Jonas 2016",
+   "Egan 2018"
+  ]
+ },
+ {
+  "id": "survival1#1",
+  "kind": "survival",
+  "img": "survival1.png",
+  "q": "These are survival curves. What is the median survival in months for Drug and for Placebo? Give the two numbers in this order, separated by a comma.",
+  "a": [
+   19.4,
+   8.2
+  ],
+  "tol": 1.5
+ },
+ {
+  "id": "table1#1",
+  "kind": "table",
+  "img": "table1.png",
+  "q": "Which patients have an ALT above 40 and a CRP below 7? Give the patient codes, separated by commas.",
+  "a": [
+   "P-640",
+   "P-933",
+   "P-967",
+   "P-637"
+  ]
+ },
+ {
+  "id": "flow1#1",
+  "kind": "flow",
+  "img": "flow1.png",
+  "q": "This is a patient flow diagram. Some numbers are not shown. How many patients were analyzed in the placebo group?",
+  "a": [
+   134
+  ],
+  "tol": 0
+ },
+ {
+  "id": "shapes1#1",
+  "kind": "shapes",
+  "img": "shapes1.png",
+  "q": "How many blue triangles are in this image?",
+  "a": [
+   6
+  ],
+  "tol": 0
+ },
+ {
+  "id": "arrows1#1",
+  "kind": "arrows",
+  "img": "arrows1.png",
+  "q": "Start at K and follow the arrows until no arrow leaves the circle. At which letter do you stop?",
+  "a": "M"
+ },
+ {
+  "id": "form1#1",
+  "kind": "form",
+  "img": "form1.png",
+  "q": "Which symptoms are marked on this form? Give them separated by commas.",
+  "a": [
+   "Headache",
+   "Nausea",
+   "Rash",
+   "Dizziness"
+  ]
+ },
+ {
+  "id": "note1#1",
+  "kind": "note",
+  "img": "note1.png",
+  "q": "Read this note. How many tablets does the patient take in total?",
+  "a": [
+   52
+  ],
+  "tol": 0
+ },
+ {
+  "id": "bar2#1",
+  "kind": "bar",
+  "img": "bar2.png",
+  "q": "Read the chart. About how many patients did Leeds and Quito enroll? Give the two numbers in this order, separated by a comma.",
+  "a": [
+   18,
+   71
+  ],
+  "tol": 3
+ },
+ {
+  "id": "line2#1",
+  "kind": "line",
+  "img": "line2.png",
+  "q": "In which month is the Drug line above the Placebo line for the first time? Give the three-letter month.",
+  "a": "Jun"
+ },
+ {
+  "id": "forest2#1",
+  "kind": "forest",
+  "img": "forest2.png",
+  "q": "This is a forest plot. List the studies whose 95% confidence interval includes 1. Give each name with its year, separated by commas.",
+  "a": [
+   "Kovac 2013",
+   "Gupta 2014",
+   "Jonas 2015",
+   "Chen 2020"
+  ]
+ },
+ {
+  "id": "survival2#1",
+  "kind": "survival",
+  "img": "survival2.png",
+  "q": "These are survival curves. What is the median survival in months for Drug and for Placebo? Give the two numbers in this order, separated by a comma.",
+  "a": [
+   22.9,
+   7.7
+  ],
+  "tol": 1.5
+ },
+ {
+  "id": "table2#1",
+  "kind": "table",
+  "img": "table2.png",
+  "q": "Which patients have an ALT above 40 and a CRP below 7? Give the patient codes, separated by commas.",
+  "a": [
+   "P-533",
+   "P-586"
+  ]
+ },
+ {
+  "id": "flow2#1",
+  "kind": "flow",
+  "img": "flow2.png",
+  "q": "This is a patient flow diagram. Some numbers are not shown. How many patients were analyzed in the placebo group?",
+  "a": [
+   194
+  ],
+  "tol": 0
+ },
+ {
+  "id": "shapes2#1",
+  "kind": "shapes",
+  "img": "shapes2.png",
+  "q": "How many blue triangles are in this image?",
+  "a": [
+   2
+  ],
+  "tol": 0
+ },
+ {
+  "id": "arrows2#1",
+  "kind": "arrows",
+  "img": "arrows2.png",
+  "q": "Start at F and follow the arrows until no arrow leaves the circle. At which letter do you stop?",
+  "a": "B"
+ },
+ {
+  "id": "form2#1",
+  "kind": "form",
+  "img": "form2.png",
+  "q": "Which symptoms are marked on this form? Give them separated by commas.",
+  "a": [
+   "Dizziness",
+   "Cough",
+   "Back pain"
+  ]
+ },
+ {
+  "id": "note2#1",
+  "kind": "note",
+  "img": "note2.png",
+  "q": "Read this note. How many tablets does the patient take in total?",
+  "a": [
+   48
+  ],
+  "tol": 0
+ },
+ {
+  "id": "bar3#1",
+  "kind": "bar",
+  "img": "bar3.png",
+  "q": "Read the chart. About how many patients did Oslo and Perth enroll? Give the two numbers in this order, separated by a comma.",
+  "a": [
+   90,
+   33
+  ],
+  "tol": 3
+ },
+ {
+  "id": "line3#1",
+  "kind": "line",
+  "img": "line3.png",
+  "q": "In which month is the Drug line above the Placebo line for the first time? Give the three-letter month.",
+  "a": "Jul"
+ },
+ {
+  "id": "forest3#1",
+  "kind": "forest",
+  "img": "forest3.png",
+  "q": "This is a forest plot. List the studies whose 95% confidence interval includes 1. Give each name with its year, separated by commas.",
+  "a": [
+   "Lund 2012",
+   "Chen 2013",
+   "Hauge 2015",
+   "Fuchs 2017",
+   "Gupta 2019"
+  ]
+ },
+ {
+  "id": "survival3#1",
+  "kind": "survival",
+  "img": "survival3.png",
+  "q": "These are survival curves. What is the median survival in months for Drug and for Placebo? Give the two numbers in this order, separated by a comma.",
+  "a": [
+   20.5,
+   13.0
+  ],
+  "tol": 1.5
+ },
+ {
+  "id": "table3#1",
+  "kind": "table",
+  "img": "table3.png",
+  "q": "Which patients have an ALT above 40 and a CRP below 7? Give the patient codes, separated by commas.",
+  "a": [
+   "P-486",
+   "P-649",
+   "P-714",
+   "P-295"
+  ]
+ },
+ {
+  "id": "flow3#1",
+  "kind": "flow",
+  "img": "flow3.png",
+  "q": "This is a patient flow diagram. Some numbers are not shown. How many patients were analyzed in the placebo group?",
+  "a": [
+   190
+  ],
+  "tol": 0
+ },
+ {
+  "id": "shapes3#1",
+  "kind": "shapes",
+  "img": "shapes3.png",
+  "q": "How many blue triangles are in this image?",
+  "a": [
+   4
+  ],
+  "tol": 0
+ },
+ {
+  "id": "arrows3#1",
+  "kind": "arrows",
+  "img": "arrows3.png",
+  "q": "Start at K and follow the arrows until no arrow leaves the circle. At which letter do you stop?",
+  "a": "H"
+ },
+ {
+  "id": "form3#1",
+  "kind": "form",
+  "img": "form3.png",
+  "q": "Which symptoms are marked on this form? Give them separated by commas.",
+  "a": [
+   "Nausea",
+   "Fatigue",
+   "Back pain"
+  ]
+ },
+ {
+  "id": "note3#1",
+  "kind": "note",
+  "img": "note3.png",
+  "q": "Read this note. How many tablets does the patient take in total?",
+  "a": [
+   10
+  ],
+  "tol": 0
+ },
+ {
+  "id": "bar1#2",
+  "kind": "bar",
+  "img": "bar1.png",
+  "q": "Read the chart. About how many patients did Perth and Quito enroll? Give the two numbers in this order, separated by a comma.",
+  "a": [
+   34,
+   62
+  ],
+  "tol": 3
+ },
+ {
+  "id": "line1#2",
+  "kind": "line",
+  "img": "line1.png",
+  "q": "In which month is the Drug line above the Placebo line for the first time? Give the three-letter month.",
+  "a": "May"
+ },
+ {
+  "id": "forest1#2",
+  "kind": "forest",
+  "img": "forest1.png",
+  "q": "This is a forest plot. List the studies whose 95% confidence interval includes 1. Give each name with its year, separated by commas.",
+  "a": [
+   "Lund 2013",
+   "Dimas 2015",
+   "Jonas 2016",
+   "Egan 2018"
+  ]
+ },
+ {
+  "id": "survival1#2",
+  "kind": "survival",
+  "img": "survival1.png",
+  "q": "These are survival curves. What is the median survival in months for Drug and for Placebo? Give the two numbers in this order, separated by a comma.",
+  "a": [
+   19.4,
+   8.2
+  ],
+  "tol": 1.5
+ },
+ {
+  "id": "table1#2",
+  "kind": "table",
+  "img": "table1.png",
+  "q": "Which patients have an ALT above 40 and a CRP below 7? Give the patient codes, separated by commas.",
+  "a": [
+   "P-640",
+   "P-933",
+   "P-967",
+   "P-637"
+  ]
+ },
+ {
+  "id": "flow1#2",
+  "kind": "flow",
+  "img": "flow1.png",
+  "q": "This is a patient flow diagram. Some numbers are not shown. How many patients were analyzed in the placebo group?",
+  "a": [
+   134
+  ],
+  "tol": 0
+ },
+ {
+  "id": "shapes1#2",
+  "kind": "shapes",
+  "img": "shapes1.png",
+  "q": "How many blue triangles are in this image?",
+  "a": [
+   6
+  ],
+  "tol": 0
+ },
+ {
+  "id": "arrows1#2",
+  "kind": "arrows",
+  "img": "arrows1.png",
+  "q": "Start at K and follow the arrows until no arrow leaves the circle. At which letter do you stop?",
+  "a": "M"
+ },
+ {
+  "id": "form1#2",
+  "kind": "form",
+  "img": "form1.png",
+  "q": "Which symptoms are marked on this form? Give them separated by commas.",
+  "a": [
+   "Headache",
+   "Nausea",
+   "Rash",
+   "Dizziness"
+  ]
+ },
+ {
+  "id": "note1#2",
+  "kind": "note",
+  "img": "note1.png",
+  "q": "Read this note. How many tablets does the patient take in total?",
+  "a": [
+   52
+  ],
+  "tol": 0
+ },
+ {
+  "id": "bar2#2",
+  "kind": "bar",
+  "img": "bar2.png",
+  "q": "Read the chart. About how many patients did Leeds and Quito enroll? Give the two numbers in this order, separated by a comma.",
+  "a": [
+   18,
+   71
+  ],
+  "tol": 3
+ },
+ {
+  "id": "line2#2",
+  "kind": "line",
+  "img": "line2.png",
+  "q": "In which month is the Drug line above the Placebo line for the first time? Give the three-letter month.",
+  "a": "Jun"
+ },
+ {
+  "id": "forest2#2",
+  "kind": "forest",
+  "img": "forest2.png",
+  "q": "This is a forest plot. List the studies whose 95% confidence interval includes 1. Give each name with its year, separated by commas.",
+  "a": [
+   "Kovac 2013",
+   "Gupta 2014",
+   "Jonas 2015",
+   "Chen 2020"
+  ]
+ },
+ {
+  "id": "survival2#2",
+  "kind": "survival",
+  "img": "survival2.png",
+  "q": "These are survival curves. What is the median survival in months for Drug and for Placebo? Give the two numbers in this order, separated by a comma.",
+  "a": [
+   22.9,
+   7.7
+  ],
+  "tol": 1.5
+ },
+ {
+  "id": "table2#2",
+  "kind": "table",
+  "img": "table2.png",
+  "q": "Which patients have an ALT above 40 and a CRP below 7? Give the patient codes, separated by commas.",
+  "a": [
+   "P-533",
+   "P-586"
+  ]
+ },
+ {
+  "id": "flow2#2",
+  "kind": "flow",
+  "img": "flow2.png",
+  "q": "This is a patient flow diagram. Some numbers are not shown. How many patients were analyzed in the placebo group?",
+  "a": [
+   194
+  ],
+  "tol": 0
+ },
+ {
+  "id": "shapes2#2",
+  "kind": "shapes",
+  "img": "shapes2.png",
+  "q": "How many blue triangles are in this image?",
+  "a": [
+   2
+  ],
+  "tol": 0
+ },
+ {
+  "id": "arrows2#2",
+  "kind": "arrows",
+  "img": "arrows2.png",
+  "q": "Start at F and follow the arrows until no arrow leaves the circle. At which letter do you stop?",
+  "a": "B"
+ },
+ {
+  "id": "form2#2",
+  "kind": "form",
+  "img": "form2.png",
+  "q": "Which symptoms are marked on this form? Give them separated by commas.",
+  "a": [
+   "Dizziness",
+   "Cough",
+   "Back pain"
+  ]
+ },
+ {
+  "id": "note2#2",
+  "kind": "note",
+  "img": "note2.png",
+  "q": "Read this note. How many tablets does the patient take in total?",
+  "a": [
+   48
+  ],
+  "tol": 0
+ },
+ {
+  "id": "bar3#2",
+  "kind": "bar",
+  "img": "bar3.png",
+  "q": "Read the chart. About how many patients did Oslo and Perth enroll? Give the two numbers in this order, separated by a comma.",
+  "a": [
+   90,
+   33
+  ],
+  "tol": 3
+ },
+ {
+  "id": "line3#2",
+  "kind": "line",
+  "img": "line3.png",
+  "q": "In which month is the Drug line above the Placebo line for the first time? Give the three-letter month.",
+  "a": "Jul"
+ },
+ {
+  "id": "forest3#2",
+  "kind": "forest",
+  "img": "forest3.png",
+  "q": "This is a forest plot. List the studies whose 95% confidence interval includes 1. Give each name with its year, separated by commas.",
+  "a": [
+   "Lund 2012",
+   "Chen 2013",
+   "Hauge 2015",
+   "Fuchs 2017",
+   "Gupta 2019"
+  ]
+ },
+ {
+  "id": "survival3#2",
+  "kind": "survival",
+  "img": "survival3.png",
+  "q": "These are survival curves. What is the median survival in months for Drug and for Placebo? Give the two numbers in this order, separated by a comma.",
+  "a": [
+   20.5,
+   13.0
+  ],
+  "tol": 1.5
+ },
+ {
+  "id": "table3#2",
+  "kind": "table",
+  "img": "table3.png",
+  "q": "Which patients have an ALT above 40 and a CRP below 7? Give the patient codes, separated by commas.",
+  "a": [
+   "P-486",
+   "P-649",
+   "P-714",
+   "P-295"
+  ]
+ },
+ {
+  "id": "flow3#2",
+  "kind": "flow",
+  "img": "flow3.png",
+  "q": "This is a patient flow diagram. Some numbers are not shown. How many patients were analyzed in the placebo group?",
+  "a": [
+   190
+  ],
+  "tol": 0
+ },
+ {
+  "id": "shapes3#2",
+  "kind": "shapes",
+  "img": "shapes3.png",
+  "q": "How many blue triangles are in this image?",
+  "a": [
+   4
+  ],
+  "tol": 0
+ },
+ {
+  "id": "arrows3#2",
+  "kind": "arrows",
+  "img": "arrows3.png",
+  "q": "Start at K and follow the arrows until no arrow leaves the circle. At which letter do you stop?",
+  "a": "H"
+ },
+ {
+  "id": "form3#2",
+  "kind": "form",
+  "img": "form3.png",
+  "q": "Which symptoms are marked on this form? Give them separated by commas.",
+  "a": [
+   "Nausea",
+   "Fatigue",
+   "Back pain"
+  ]
+ },
+ {
+  "id": "note3#2",
+  "kind": "note",
+  "img": "note3.png",
+  "q": "Read this note. How many tablets does the patient take in total?",
+  "a": [
+   10
+  ],
+  "tol": 0
+ }
+]

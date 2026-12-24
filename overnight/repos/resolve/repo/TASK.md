@@ -1,0 +1,1 @@
+The package resolver is a first version. It compares versions as text, knows only exact versions and `>=`, and takes the first version that fits without going back when that leads to a conflict. Make it obey all the rules in README.md. Keep the current tests.

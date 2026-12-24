@@ -16,8 +16,8 @@ class Index(dspy.Signature):
     title:str=dspy.InputField()
     abstract:str=dspy.InputField()
     meta:ArticleMeta=dspy.OutputField()
-def lm(key,think,mt=12000):
-    return dspy.LM("openai/"+MODELS[key],api_base="http://localhost:11434/v1",api_key="ollama",temperature=1.0,max_tokens=mt,cache=False,num_retries=1,reasoning_effort=think,timeout=1800)
+def lm(key,think,mt=12000,cls=None):
+    return (cls or dspy.LM)("openai/"+MODELS[key],api_base=os.environ.get("API_BASE","http://localhost:11434/v1"),api_key="ollama",temperature=1.0,max_tokens=mt,cache=False,num_retries=1,reasoning_effort=think,timeout=1800)
 def f1(gold,pred):
     g={x.lower() for x in gold}; p={x.strip().lower() for x in pred}; k=len(g&p); return 2*k/(len(g)+len(p)) if g or p else 1.0
 def parts(gold,meta): return dict(study=float(meta.study_type==gold["study_type"]),species=float(meta.species==gold["species"]),mesh=f1(gold["mesh"],meta.mesh_headings))

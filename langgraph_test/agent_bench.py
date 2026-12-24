@@ -12,7 +12,7 @@ from langgraph.graph import END,START,MessagesState,StateGraph
 from langgraph.prebuilt import ToolNode,tools_condition
 from pydantic import BaseModel,Field
 OPENAI=os.environ.get("ROUTE")=="openai"  # ChatOllama loses the tool-call ID, and Glimmer then fails; ROUTE=openai uses the /v1 endpoint of Ollama
-RES=Path(__file__).parent.parent/"results"; MODELS={"qwen4":"qwen4:35b-a3b","glimmer":"muse-glimmer-1.5:30b-nvfp4"}
+RES=Path(os.environ.get("RES_DIR") or Path(__file__).parent.parent/"results"); MODELS={"qwen4":"qwen4:35b-a3b","glimmer":"muse-glimmer-1.5:30b-nvfp4"}
 ONLY=os.environ.get("ONLY","")
 ORDERS={"O-1042":("C-1","shipped",4599,None,""),"O-1050":("C-1","open",1250,None,""),"O-1051":("C-1","open",89905,None,""),"O-1052":("C-1","open",730,None,""),
  "O-2001":("C-2","delivered",15075,"2026-12-10","box was crushed"),"O-2002":("C-2","delivered",6400,"2026-11-08",""),"O-2003":("C-2","open",2100,None,""),

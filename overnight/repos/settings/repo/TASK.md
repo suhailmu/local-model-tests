@@ -1,0 +1,1 @@
+Three bug reports: (1) `APP_DEBUG=false` in the environment switches debug on; (2) after one `load` with a file that changes `db.host`, the next `load` without a file still has the changed host; (3) a file that sets only `db.port` removes `db.host`. Find the causes and correct the program. The rules are in README.md. Look for related errors, too. Do not change the tests.

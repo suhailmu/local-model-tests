@@ -1,0 +1,1 @@
+Users report that the balance of an account in another currency is sometimes wrong by a few cents, and that a second report on a different day shows the rate of the first day. Find the causes and correct the program. Do not change the public functions or the tests.

@@ -20,7 +20,19 @@ I used AI to design and run the tests. Claude Opus 5.6, in Claude Code, wrote th
 | arXiv: hard claims | low and high | 35 of 35 | 35 of 35 | `ai_papers.py` |
 | Logic and statistics | high | 42 of 42 | 40 of 42 | `qa.py` |
 | Exam questions (MMLU-Pro), 120 | low | 85.8% | 87.5% | `qa.py` |
-| LangGraph agent, 11 scenarios, 2 attempts each | low | 22 of 22 | 15 of 22 | `langgraph_test/agent_bench.py` |
+| LangGraph agent, 11 scenarios, 10 attempts each | low | 107 of 110 | 75 of 110 | `langgraph_test/agent_bench.py` |
+| Coding agent, 6 easier projects, 2 attempts each | high | 12 of 12 | 9 of 12 | `overnight/agentfix.py` |
+| Coding agent, 4 harder projects, 2 attempts each | high | 5 of 8 | 0 of 8 | `overnight/agentfix.py` |
+| Long documents (5,000 to 25,000 tokens), 72 questions | low | 66 of 72 | 66 of 72 | `overnight/suites.py` |
+| One document of about 60,000 tokens, 12 questions | low | 9 of 12 | 10 of 12 | `overnight/suites.py` |
+| Puzzles, 3 levels, 81 items | low | 70 of 81 | 70 of 81 | `overnight/suites.py` |
+| Puzzles, levels 2 and 3, 54 items | high | 53 of 54 | 51 of 54 | `overnight/suites.py` |
+| SQL, 24 questions, 2 attempts each | low | 46 of 48 | 44 of 48 | `overnight/suites.py` |
+| Instructions with exact rules, 26, 3 attempts each | low | 72 of 78 | 72 of 78 | `overnight/suites.py` |
+| Texts with traps, 20, 3 attempts each | low | 60 of 60 | 59 of 60 | `overnight/suites.py` |
+| Images, 30, 2 attempts each | low | 57 of 60 | 58 of 60 | `overnight/suites.py` |
+
+The tests in `overnight/` ran in the night of 23 to 24 December 2026. In the harder projects of the coding agent, five attempts ended early because the model wrote a tool call with broken syntax (Qwen 4: 4, Glimmer: 1). They were repeated with two more tries after such an error: Qwen 4 passed 1 of 4 and Glimmer 1 of 1. The table has the first result.
 
 The article explains each result and its limits. `PREDICTIONS.md` has the predictions, the rule for a winner, the changes during the tests, and the outcomes. The predictions were written before each test, but this repository was made later, so its history does not prove the dates.
 
@@ -32,11 +44,12 @@ You do not need a model for this step. The answers are in `results/`.
 uv sync
 uv run python score.py
 uv run python roles.py score
+uv run python overnight/suites.py score
 ```
 
 ## Run the tests again
 
-You need a Mac with enough memory for the models (33 GB and 43 GB in my test), [Ollama](https://ollama.com) and [uv](https://docs.astral.sh/uv/). I used Ollama 0.40.25 with a context of 49,152 tokens.
+You need a Mac with enough memory for the models (33 GB and 43 GB in my test), [Ollama](https://ollama.com) and [uv](https://docs.astral.sh/uv/). I used Ollama 0.40.25 with a context of 49,152 tokens (131,072 for the document of about 60,000 tokens).
 
 ```
 ollama pull muse-glimmer-1.5:30b-nvfp4

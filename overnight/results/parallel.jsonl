@@ -1,0 +1,6 @@
+{"model": "qwen4", "parallel": 1, "requests": 16, "seconds": 36.10529088973999, "tokens": 3904, "tokens_per_s": 108.12819683193291, "mean_latency": 2.25655660033226}
+{"model": "qwen4", "parallel": 2, "requests": 16, "seconds": 21.70396590232849, "tokens": 3927, "tokens_per_s": 180.93467422830292, "mean_latency": 2.6987901479005814}
+{"model": "qwen4", "parallel": 4, "requests": 16, "seconds": 16.916971921920776, "tokens": 4070, "tokens_per_s": 240.5867917015427, "mean_latency": 4.019110903143883}
+{"model": "glimmer", "parallel": 1, "requests": 16, "seconds": 155.0540909767151, "tokens": 9515, "tokens_per_s": 61.36568174411402, "mean_latency": 9.690857350826263}
+{"model": "glimmer", "parallel": 2, "requests": 16, "seconds": 98.76377296447754, "tokens": 8114, "tokens_per_s": 82.15563011063146, "mean_latency": 12.197535023093224}
+{"model": "glimmer", "parallel": 4, "requests": 16, "seconds": 99.64344501495361, "tokens": 8288, "tokens_per_s": 83.17657020746533, "mean_latency": 23.52532809972763}

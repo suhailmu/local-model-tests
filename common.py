@@ -1,8 +1,8 @@
 import json, os, time, urllib.request, urllib.error
 from pathlib import Path
-ROOT=Path(__file__).parent; RES=ROOT/"results"; RES.mkdir(exist_ok=True)
+ROOT=Path(__file__).parent; RES=Path(os.environ.get("RES_DIR") or ROOT/"results"); RES.mkdir(exist_ok=True)
 MODELS={"qwen4":"qwen4:35b-a3b","glimmer":"muse-glimmer-1.5:30b-nvfp4"}
-CTX=49152
+CTX=int(os.environ.get("CTX") or 49152)
 def chat(key,messages,think,max_tokens=8000,fmt=None,timeout=2400):
     body={"model":MODELS[key],"messages":messages,"stream":False,"think":think,"options":{"num_ctx":CTX,"num_predict":max_tokens},"keep_alive":"2h"}
     if fmt: body["format"]=fmt
