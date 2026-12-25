@@ -40,7 +40,7 @@ A result is a tie when the 95% confidence interval of the difference includes ze
 
 - **Glimmer ahead (6):** code at high thinking, code at xhigh thinking, the ten projects of the coding agent, the PubMed index at high thinking (narrow), the PubMed index through DSPy (narrow), and plain-language summaries.
 - **Ties (12):** the PubMed index at low thinking, drugs and conditions and patients, arXiv categories, arXiv claims, long documents, logic and statistics, the 54 more difficult puzzles, exam questions, SQL, instructions with exact rules, texts with traps, and images.
-- **Not in the count:** LangGraph, because the result depended on the connector and on the format of the last line, and the single document of about 60,000 tokens, because it had only 12 questions.
+- **Not in the count:** LangGraph, because the result depended on the LangGraph connector and on the format of the last line, and the single document of about 60,000 tokens, because it had only 12 questions.
 
 ### Qwen3-Coder-Next, and Qwen 4 without thinking
 
