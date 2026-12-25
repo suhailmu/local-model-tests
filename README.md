@@ -77,7 +77,7 @@ uv run python overnight/score_coder.py
 | Five schedules with fixed rules, limit of 32,000 tokens for the local models | 3 of 5 | 2 of 5 | 5 of 5 | 5 of 5 | 5 of 5 |
 
 - **Project plan:** `challenge.md` is the request, and `RUBRIC.md` has the 16 points and the predictions, which were written first. The judges, new sessions of Claude Opus 5.6 and OpenAI Codex, saw one plan at a time without a name (`judged/`).
-- **Schedules:** a solver found the best answer for each problem, and a program checked each plan against the rules. One problem has no solution, and the correct answer is to say so. The schedules that ended at the token limit ran again with 64,000 tokens (`results64/`).
+- **Schedules:** a solver found the best answer for each problem, and a program checked each plan against the rules. One problem has no solution, and the correct answer is to say so. The schedules that ended at the token limit ran again with 64,000 tokens and a larger context (`results64/`). Glimmer then solved both of its two, for 5 of 5 in total. Qwen 4 solved one of its three, for 3 of 5, and reached the limit again on the other two.
 
 ## Run the tests again
 
