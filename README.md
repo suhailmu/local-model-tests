@@ -1,6 +1,6 @@
 # Local model tests: Muse Glimmer 1.5 and Qwen 4 on a Mac
 
-These are the tests behind my article *Use Glimmer for local coding and Qwen 4 for speed* on [suhailmughal.com](https://www.suhailmughal.com). They compare two free AI models that run on one Mac: Muse Glimmer 1.5 (30B) from Meta and Qwen 4 (35B-A3B) from Alibaba. The repository has the requests, the held-out tests, the answer keys, the answers of the models and the predictions.
+These are the tests behind my article *Meta's New Model Glimmer Beat Alibaba's Qwen 4 at Coding, 35 to 21* on [suhailmughal.com](https://www.suhailmughal.com). They compare two free AI models that run on one Mac: Muse Glimmer 1.5 (30B) from Meta and Qwen 4 (35B-A3B) from Alibaba. The repository has the requests, the held-out tests, the answer keys, the answers of the models and the predictions.
 
 I used AI to design and run the tests. Claude Opus 5.6, in Claude Code, wrote the programs, the claims and most of the tests. OpenAI Codex labeled the hard claims and the 10 clinical abstracts without the answer keys.
 
