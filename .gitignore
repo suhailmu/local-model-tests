@@ -4,3 +4,9 @@ __pycache__/
 logs/
 vendor_cpp/*/*/cases/large*/
 results-published/
+
+# keys and local settings
+.env
+.env.*
+*.pem
+*.key
