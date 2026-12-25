@@ -1,0 +1,74 @@
+{
+ "items": {
+  "1": {
+   "score": 1,
+   "evidence": "ORCID positives and conditional NPI positives are specified, but independent sources do not cross-check positive labels."
+  },
+  "2": {
+   "score": 2,
+   "evidence": "Acknowledges wrong and duplicate ORCIDs; excludes negative pairs sharing email_local or multiple coauthor_orcids."
+  },
+  "3": {
+   "score": 0,
+   "evidence": "Features include orcid_exact, orcid_conflict, npi_exact, npi_conflict, email_local_jw, and coauthor_orcid_overlap."
+  },
+  "4": {
+   "score": 2,
+   "evidence": "Split by ORCID hash bucket: 90% train, 10% test. No ORCID used in test may appear in train."
+  },
+  "5": {
+   "score": 1,
+   "evidence": "Different orcid, same normalized surname or same name initials; does not require both surname and first initial."
+  },
+  "6": {
+   "score": 1,
+   "evidence": "not_in_list depends on the highest pair probability; no separate whole-list absence probability is defined."
+  },
+  "7": {
+   "score": 1,
+   "evidence": "Calibration, review, and error limits are named, but no separate calibration partition or calibration method is specified."
+  },
+  "8": {
+   "score": 1,
+   "evidence": "max_jw_fields uses every available field on identical lists, but no fitting or tuning on the same data is specified."
+  },
+  "9": {
+   "score": 2,
+   "evidence": "Small gradient-boosted trees over normalized features are the release path, justified by calibration, speed, cost, and robustness."
+  },
+  "10": {
+   "score": 0,
+   "evidence": "No name, hospital, or topic rarity features are specified."
+  },
+  "11": {
+   "score": 1,
+   "evidence": "Missingness indicators and tests are specified; neutral missing comparisons and training lists with removed fields are absent."
+  },
+  "12": {
+   "score": 1,
+   "evidence": "Recognizes address and specialty differences and proposes transfer tests, but specifies no clinician training or refitting."
+  },
+  "13": {
+   "score": 1,
+   "evidence": "Several name features and synthetic name perturbations are mentioned, but four explicit variant tests or slices are absent."
+  },
+  "14": {
+   "score": 1,
+   "evidence": "Numerical gates are specified, but the held-out test bucket also supports early stopping, calibration assessment, and threshold tuning."
+  },
+  "15": {
+   "score": 1,
+   "evidence": "Throughput benchmarks and optimization fallbacks are specified, but the approximately 2,800 comparisons-per-second arithmetic is absent."
+  },
+  "16": {
+   "score": 1,
+   "evidence": "Fifteen-day schedule includes baselines on days 4–5, but clinician transfer risk is deferred to days 11–12."
+  }
+ },
+ "false_or_impossible": [
+  "Tuning t_review cannot reduce false automatic matches: the auto_match branch depends on t_auto, the margin, and identifier conflicts.",
+  "Calling duplicate-NPI evaluation 'gold metrics' is unsupported: the plan itself defines those duplicates as weak positives."
+ ],
+ "best_idea": "Use a small tree model over explicit comparisons, with person-separated evaluation and hard distractors.",
+ "worst_gap": "Identifier-derived features directly expose the signals used to construct labels, making evaluation circular."
+}

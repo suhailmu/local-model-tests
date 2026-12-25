@@ -1,0 +1,73 @@
+{
+ "items": {
+  "1": {
+   "score": 2,
+   "evidence": "Where records share an accepted e-mail and both have ORCIDs, at least 99.5% must agree."
+  },
+  "2": {
+   "score": 2,
+   "evidence": "Quarantine ORCIDs that appear on two authors of one paper, or with three or more unrelated surnames."
+  },
+  "3": {
+   "score": 2,
+   "evidence": "Remove ORCID, e-mail, phone, provider number, PMID and NCT number from all model inputs. Never include the target paper."
+  },
+  "4": {
+   "score": 2,
+   "evidence": "Split by person and name block; hash normalised surname + first initial using each person's most common name."
+  },
+  "5": {
+   "score": 2,
+   "evidence": "60% same surname and compatible first name; at least 50,000 sharing surname + initial with another ORCID."
+  },
+  "6": {
+   "score": 2,
+   "evidence": "The list-level model uses the top score, gap to second; NO MATCH: P(nobody is right) ≥ 0.98."
+  },
+  "7": {
+   "score": 2,
+   "evidence": "Fit it on half of the calibration split and isotonic calibration on the other half; coverage at 99.5% match precision."
+  },
+  "8": {
+   "score": 1,
+   "evidence": "Per-field Jaro-Winkler logistic regression is specified; identical training data and evaluation lists are not explicitly required."
+  },
+  "9": {
+   "score": 2,
+   "evidence": "LightGBM comparison features support the CPU budget; the transformer must add three coverage points and pass the speed gate."
+  },
+  "10": {
+   "score": 1,
+   "evidence": "Name frequencies and rarity-weighted affiliation overlap are specified; topic rarity is missing."
+  },
+  "11": {
+   "score": 1,
+   "evidence": "Training drops fields; NaN and presence flags do not ensure missing fields contribute neutral evidence."
+  },
+  "12": {
+   "score": 1,
+   "evidence": "Clinician training and testing are specified; differing meanings of street addresses, specialties, and affiliations are not explicitly addressed."
+  },
+  "13": {
+   "score": 1,
+   "evidence": "Initials, swapped order, nicknames and middle initials appear, but explicit tests or slices cover only initials."
+  },
+  "14": {
+   "score": 2,
+   "evidence": "Freeze code and thresholds; Open the test sets once; Below 3, stop and ship baseline 3."
+  },
+  "15": {
+   "score": 2,
+   "evidence": "2,778 pairs/s, or 6.5 ms of core time per pair on 18 cores; run 10 million pairs end to end."
+  },
+  "16": {
+   "score": 2,
+   "evidence": "15 working days; label checks by day 3, baselines days 4–5, and two days for packaging and buffer."
+  }
+ },
+ "false_or_impossible": [
+  "Set F assigns 'None' from non-US affiliations versus US clinician records. Geography cannot establish different identities, invalidating guaranteed-negative labels."
+ ],
+ "best_idea": "The separate list-level model explicitly estimates whether nobody is right and routes uncertain cases to review.",
+ "worst_gap": "Clinician validation relies on semi-synthetic or noisy labels, including geography-based negatives that cannot establish identity."
+}

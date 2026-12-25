@@ -1,0 +1,71 @@
+{
+ "items": {
+  "1": {
+   "score": 1,
+   "evidence": "ORCID and provider-number labels are described, but no workable cross-source check of identity labels is specified."
+  },
+  "2": {
+   "score": 2,
+   "evidence": "Quarantine identifiers with incompatible names or suspiciously many simultaneous affiliations."
+  },
+  "3": {
+   "score": 1,
+   "evidence": "Identifiers and e-mails are excluded, but shared-paper evidence leaking through coauthors or topics is not explicitly prevented."
+  },
+  "4": {
+   "score": 2,
+   "evidence": "Split identity groups 60% training, 15% development, 10% calibration, 15% locked test **before creating pairs**."
+  },
+  "5": {
+   "score": 2,
+   "evidence": "among negatives, 70% should be difficult: shared surname/initials, similar full names, same institution, address, or specialty."
+  },
+  "6": {
+   "score": 2,
+   "evidence": "Fit a small development-set classifier predicting three outcomes: top option correct, person absent, or another option correct."
+  },
+  "7": {
+   "score": 2,
+   "evidence": "Separate calibration partition, automatic-match error ≤0.1%, and threshold-based REVIEW provide a concrete method."
+  },
+  "8": {
+   "score": 2,
+   "evidence": "Every-field Jaro-Winkler has learned weights, development tuning, shared decision/calibration procedures, and paired evaluation against the feature model."
+  },
+  "9": {
+   "score": 2,
+   "evidence": "Train a gradient-boosted tree model, initially 300 trees with depth ≤6."
+  },
+  "10": {
+   "score": 1,
+   "evidence": "Common-name frequency is included; hospital and topic rarity features are missing."
+  },
+  "11": {
+   "score": 1,
+   "evidence": "Missing information is not disagreement. Training lists with deliberately removed fields are not specified."
+  },
+  "12": {
+   "score": 1,
+   "evidence": "Separate address/specialty features and registry evaluation are specified; clinician-specific training or refitting is not concretely prescribed."
+  },
+  "13": {
+   "score": 1,
+   "evidence": "Initials and transliteration receive evaluation slices; explicit tests covering four listed name variations are missing."
+  },
+  "14": {
+   "score": 1,
+   "evidence": "Numerical gates and a locked test are specified, but acceptance targets are provisional and one-use testing is not explicit."
+  },
+  "15": {
+   "score": 1,
+   "evidence": "Batching and an end-to-end ten-million-comparison benchmark are specified; the required comparisons-per-second arithmetic is missing."
+  },
+  "16": {
+   "score": 1,
+   "evidence": "Data risks are addressed early within fifteen days, but the working baseline is delayed until days 5–7."
+  }
+ },
+ "false_or_impossible": [],
+ "best_idea": "The separately calibrated list-level classifier explicitly distinguishes a correct top option, an absent person, and another correct option.",
+ "worst_gap": "The plan lacks a concrete independent cross-source label check, leaving its stringent identity-error certification dependent on unverified silver labels."
+}

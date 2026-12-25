@@ -1,0 +1,74 @@
+{
+ "items": {
+  "1": {
+   "score": 2,
+   "evidence": "ORCID labels are supplemented by linked-PMID investigator matches, same-NPI positives, and e-mail/ORCID contradiction checks."
+  },
+  "2": {
+   "score": 2,
+   "evidence": "Drop an ORCID that appears on two authors of one paper."
+  },
+  "3": {
+   "score": 1,
+   "evidence": "ORCIDs and e-mails are removed; shared papers are excluded. Provider numbers are not explicitly excluded from inputs."
+  },
+  "4": {
+   "score": 2,
+   "evidence": "Split by hash of ORCID: train 70%, development 10%, calibration 10%, test 10%. Distractors come from the same split."
+  },
+  "5": {
+   "score": 2,
+   "evidence": "distractors from other ORCIDs sharing surname and initial, or a near-identical surname"
+  },
+  "6": {
+   "score": 1,
+   "evidence": "NONE is named, but predicting top-option correctness does not distinguish an absent target from another correct option."
+  },
+  "7": {
+   "score": 2,
+   "evidence": "Separate calibration split, isotonic calibration, REVIEW routing, and a fixed 99.5% automatic-match precision target."
+  },
+  "8": {
+   "score": 2,
+   "evidence": "Jaro-Winkler on every field, weights fitted by logistic regression, thresholds and calibration tuned like ours."
+  },
+  "9": {
+   "score": 2,
+   "evidence": "Comparison features feed LightGBM; transformer speed risk is stated, with retention requiring three additional coverage points at equal precision."
+  },
+  "10": {
+   "score": 2,
+   "evidence": "Name rarity uses surname counts; affiliation and address comparisons use rare-token-weighted overlap."
+  },
+  "11": {
+   "score": 1,
+   "evidence": "Random field removal is specified; missingness flags distinguish absence but do not specify neutral treatment."
+  },
+  "12": {
+   "score": 1,
+   "evidence": "Registry differences, specialty mapping, adapters and tests are described; clinician-specific training or refitting is not specified."
+  },
+  "13": {
+   "score": 1,
+   "evidence": "Several name variants are features, but explicit slices cover only initials and changed surnames among the required categories."
+  },
+  "14": {
+   "score": 2,
+   "evidence": "Numerical development and release gates are specified; frozen test sets are scored once at the end."
+  },
+  "15": {
+   "score": 2,
+   "evidence": "Identifies 2,778 comparisons/s; requires 5,000 end-to-end, including reading and features, using precomputation and 16 workers."
+  },
+  "16": {
+   "score": 1,
+   "evidence": "Fifteen-day schedule checks label risk early, but the working baseline is deferred until day 5."
+  }
+ },
+ "false_or_impossible": [
+  "Automatic NONE above 0.95 cannot be implemented from the specified top-option-correctness model: no probability of whole-list absence is defined.",
+  "E-mail/ORCID contradiction frequency alone cannot establish label error below 0.5%; agreeing incorrect identifiers and records without e-mails escape that check."
+ ],
+ "best_idea": "Compare against a fitted, calibrated all-field Jaro-Winkler baseline on identical lists using coverage at fixed precision.",
+ "worst_gap": "The list model never estimates whether every option is wrong, leaving NONE decisions and their confidence undefined."
+}

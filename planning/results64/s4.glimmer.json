@@ -1,0 +1,1 @@
+{"content": "{\"possible\": false, \"reason\": \"No schedule can satisfy the GPU, memory, CPU, precedence, release, and blackout constraints while finishing by minute 325.\"}", "thinking": 124289, "done": "stop", "out": 35765, "prompt": 676, "gen_s": 792.431934667, "prompt_s": 0.048200292, "wall": 795.3470788002014}

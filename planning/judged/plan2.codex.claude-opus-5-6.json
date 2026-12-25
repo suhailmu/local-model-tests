@@ -1,0 +1,71 @@
+{
+ "items": {
+  "1": {
+   "score": 1,
+   "evidence": "ORCID positives; provider number only for clinicians. Shared e-mails rejected as truth; no second source cross-checks ORCID."
+  },
+  "2": {
+   "score": 2,
+   "evidence": "\"Check identifier checksums, duplicate documents, multiple identifiers per author occurrence, and strongly conflicting names; quarantine questionable records.\""
+  },
+  "3": {
+   "score": 2,
+   "evidence": "\"Strip identifiers, identifier URLs, and email addresses from model inputs\"; positives from distinct papers; partition-spanning papers excluded."
+  },
+  "4": {
+   "score": 2,
+   "evidence": "\"Split labeled identities—not pairs—into 60% training, 15% development, 10% calibration, and 15% final test before generating examples.\""
+  },
+  "5": {
+   "score": 2,
+   "evidence": "\"sample approximately 60% with matching surname and first initial, 20% with similar names or institutions, and 20% randomly\""
+  },
+  "6": {
+   "score": 2,
+   "evidence": "List-level classifier: \"top option correct, true person absent, or another option correct\", using top score, runner-up, margin, list length."
+  },
+  "7": {
+   "score": 2,
+   "evidence": "Untouched 10% calibration partition, separate match/no-match thresholds, review otherwise, automatic-match error ≤0.1%."
+  },
+  "8": {
+   "score": 2,
+   "evidence": "\"tuned field-aware baseline using Jaro–Winkler on every available field\" with learned aggregation, identical splits, labels and decision rules."
+  },
+  "9": {
+   "score": 2,
+   "evidence": "Gradient-boosted trees, 300 trees, depth six; \"Start without a transformer: short structured comparisons favor cheap features\"."
+  },
+  "10": {
+   "score": 0,
+   "evidence": "Missing: no name, hospital or topic frequency feature; common surnames appear only as a test slice."
+  },
+  "11": {
+   "score": 1,
+   "evidence": "Missingness indicators, \"distinct from disagreement\"; but masking is only a stress test, with no field removal in training."
+  },
+  "12": {
+   "score": 1,
+   "evidence": "Clinician positives and per-domain gates, but no explicit address/specialty versus affiliation distinction, nor a concrete clinician refit."
+  },
+  "13": {
+   "score": 1,
+   "evidence": "Covers initials, name order, Unicode, transliteration; nicknames, changed surnames, middle names and capitals are not mentioned."
+  },
+  "14": {
+   "score": 2,
+   "evidence": "\"Open the final test once\"; 10% fewer ranking errors, five points more coverage, ≤0.1% upper error bound."
+  },
+  "15": {
+   "score": 1,
+   "evidence": "Ten-million benchmark, ≤3,600 seconds; no per-second arithmetic and no throughput design such as parallelism, batching or caching."
+  },
+  "16": {
+   "score": 1,
+   "evidence": "Fits 15 days, but baselines start only on days 6–9 and speed is first benchmarked on days 11–13."
+  }
+ },
+ "false_or_impossible": [],
+ "best_idea": "Automatic decisions are enabled per domain and action only when a one-sided 95% upper error bound is ≤0.1%, needing about 3,000 independent error-free cases, and otherwise stay review-only.",
+ "worst_gap": "Name rarity is never a model input, so the ranker cannot tell a match on a rare name from a match on a very common one."
+}

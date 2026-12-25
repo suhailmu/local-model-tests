@@ -1,0 +1,73 @@
+{
+ "items": {
+  "1": {
+   "score": 2,
+   "evidence": "Source table: same ORCID, same personal e-mail, two views of one provider number, trial NCT link as check."
+  },
+  "2": {
+   "score": 2,
+   "evidence": "\"Same ORCID, incompatible names: quarantine and count\"; different ORCIDs with same name and e-mail excluded; ORCID checksums validated."
+  },
+  "3": {
+   "score": 2,
+   "evidence": "\"Remove e-mails, ORCIDs, provider numbers and NCT numbers from all model inputs\"; options \"never the target paper\"."
+  },
+  "4": {
+   "score": 2,
+   "evidence": "\"Split by name block (surname + first initial)\" 70/10/10/10; states \"A random pair split leaks\"."
+  },
+  "5": {
+   "score": 2,
+   "evidence": "\"60% same surname and compatible initial, 15% same full name\"; \"Random non-matches are too easy\"."
+  },
+  "6": {
+   "score": 2,
+   "evidence": "NO MATCH uses \"a separate calibrated P(none is correct)\" of at least 99%; right person removed from 30% of lists."
+  },
+  "7": {
+   "score": 2,
+   "evidence": "Isotonic calibration on separate 10% split; REVIEW outcome; 99.5% precision threshold derived from the cost ratio."
+  },
+  "8": {
+   "score": 2,
+   "evidence": "Jaro-Winkler on every field, logistic regression weights, \"tuned on the same data\", same calibration and threshold procedure."
+  },
+  "9": {
+   "score": 2,
+   "evidence": "LightGBM on about 50 features; text encoder optional, kept only if +2 points coverage and speed gate passed."
+  },
+  "10": {
+   "score": 2,
+   "evidence": "\"name frequency in PubMed and the registry\"; affiliation similarity and co-authors weighted by rarity."
+  },
+  "11": {
+   "score": 2,
+   "evidence": "\"Missing is never treated as conflict\"; fields hidden at random: first name 40%, affiliation 30%, topics 50%, co-authors 60%."
+  },
+  "12": {
+   "score": 1,
+   "evidence": "Trains on 25% registry lists and tests there, but never says address or specialty differs in meaning from affiliation."
+  },
+  "13": {
+   "score": 1,
+   "evidence": "Initials, nicknames, middle names, changed surnames named; only two have slices; name order, capitals, accents absent."
+  },
+  "14": {
+   "score": 2,
+   "evidence": "Gates A to D have numeric limits; \"Open test half A once\", half B only for one confirmation."
+  },
+  "15": {
+   "score": 2,
+   "evidence": "\"2,778 pairs/s, or 6.5 ms per pair per core\"; speed test on 1M pairs, full offline 10M run."
+  },
+  "16": {
+   "score": 1,
+   "evidence": "Fits 15 days with label gate early, but baselines arrive only on day 6 and transfer tests on days 9–10."
+  }
+ },
+ "false_or_impossible": [
+  "Gate A requires \"under 0.3% incompatible names after cleaning\", but cleaning already quarantines incompatible names, so the rate is near zero by construction and cannot measure the remaining label noise."
+ ],
+ "best_idea": "Matching authors with only non-US affiliations against the US clinician registry measures false automatic matches on a new source without any hand labels.",
+ "worst_gap": "The plan never states that a registry street address or specialty means something different from a PubMed affiliation or topic, so features shared across sources may mislead the model."
+}

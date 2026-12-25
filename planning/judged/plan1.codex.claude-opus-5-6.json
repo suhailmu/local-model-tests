@@ -1,0 +1,71 @@
+{
+ "items": {
+  "1": {
+   "score": 1,
+   "evidence": "ORCID positives; \"E-mail agreement may flag records for consistency checks\". No worked second-source cross-check for PubMed labels."
+  },
+  "2": {
+   "score": 2,
+   "evidence": "\"Validate ORCID format/checksum\"; \"Quarantine identifiers with incompatible names or suspiciously many simultaneous affiliations\"; reports identifier conflicts."
+  },
+  "3": {
+   "score": 2,
+   "evidence": "\"Exclude ORCID, provider numbers, and e-mail addresses from model inputs\"; positives come from \"different papers\"."
+  },
+  "4": {
+   "score": 2,
+   "evidence": "\"Split identity groups 60% training, 15% development, 10% calibration, 15% locked test before creating pairs\"."
+  },
+  "5": {
+   "score": 2,
+   "evidence": "\"70% should be difficult: shared surname/initials, similar full names, same institution, address, or specialty\"."
+  },
+  "6": {
+   "score": 2,
+   "evidence": "List-level classifier: \"top option correct, person absent, or another option correct\", using margin, runner-up and list size."
+  },
+  "7": {
+   "score": 2,
+   "evidence": "Separate 10% calibration partition; REVIEW outcome; \"automatic-match error ≤0.1%\"."
+  },
+  "8": {
+   "score": 2,
+   "evidence": "\"Jaro-Winkler on every available field, missingness indicators, and learned field weights\", with the same decision/calibration process."
+  },
+  "9": {
+   "score": 2,
+   "evidence": "Boosted trees, 300 trees, depth ≤6; transformer only if the gate is missed, and must pass throughput; reasons given."
+  },
+  "10": {
+   "score": 1,
+   "evidence": "Only \"common-name frequency\" is listed as a feature; no computation detail, and no hospital or topic rarity."
+  },
+  "11": {
+   "score": 1,
+   "evidence": "\"Missing information is not disagreement\" and missingness indicators; no training lists with fields removed, masking is diagnostic only."
+  },
+  "12": {
+   "score": 1,
+   "evidence": "Separate address features and registry evaluation, but no refit on clinician lists; falls back to \"review-only\"."
+  },
+  "13": {
+   "score": 1,
+   "evidence": "Covers initials, token order, transliteration; nicknames, changed surnames, middle names and capitals are missing."
+  },
+  "14": {
+   "score": 2,
+   "evidence": "Error ≤0.1%, coverage ≥20%, ≥5 points over baseline, ≤3,000 seconds; frozen policy certified on locked test."
+  },
+  "15": {
+   "score": 1,
+   "evidence": "End-to-end ten-million benchmark, ≤3,000 seconds; no per-second arithmetic, and design is only \"batching and reusable record features\"."
+  },
+  "16": {
+   "score": 1,
+   "evidence": "Fits 15 days and audits data early, but baseline waits until days 5–7 and speed until days 12–15."
+  }
+ },
+ "false_or_impossible": [],
+ "best_idea": "A list-level three-outcome classifier (top option correct, person absent, another option correct), calibrated on separate identities, drives match, no-match or review.",
+ "worst_gap": "Clinician-registry matching has no workable training or refitting route and falls back to review-only if independent registry positives are missing, although the request requires it to work there."
+}

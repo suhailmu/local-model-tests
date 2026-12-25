@@ -1,0 +1,74 @@
+{
+ "items": {
+  "1": {
+   "score": 2,
+   "evidence": "Different ORCIDs with the same full name and e-mail: probably one person, so exclude from non-matches."
+  },
+  "2": {
+   "score": 2,
+   "evidence": "Same ORCID, incompatible names: quarantine and count."
+  },
+  "3": {
+   "score": 2,
+   "evidence": "Remove e-mails, ORCIDs, provider numbers and NCT numbers from all model inputs. Options exclude the target paper."
+  },
+  "4": {
+   "score": 2,
+   "evidence": "Assign each person by their most frequent block and draw non-matches only from the same split."
+  },
+  "5": {
+   "score": 2,
+   "evidence": "Non-matches: 60% same surname and compatible initial"
+  },
+  "6": {
+   "score": 1,
+   "evidence": "Names a separate calibrated probability of none; does not specify its training or computation over the whole list."
+  },
+  "7": {
+   "score": 2,
+   "evidence": "fit isotonic calibration on the calibration split; lower 95% bound of precision is at least 99.5%"
+  },
+  "8": {
+   "score": 2,
+   "evidence": "Jaro-Winkler on every field, with weights learned by logistic regression. Baselines tuned on the same data."
+  },
+  "9": {
+   "score": 2,
+   "evidence": "A transformer on every pair is a speed risk. Trees should fit; a text model is an optional challenger."
+  },
+  "10": {
+   "score": 1,
+   "evidence": "Name frequency and affiliation word rarity are included; topic rarity is missing."
+  },
+  "11": {
+   "score": 2,
+   "evidence": "Missing is never treated as conflict. Hide fields at random: affiliation 30%, topics 50%, co-authors 60%."
+  },
+  "12": {
+   "score": 1,
+   "evidence": "Registry training and testing are specified; differences between affiliations, street addresses and specialties are not explicitly addressed."
+  },
+  "13": {
+   "score": 1,
+   "evidence": "Initials, nicknames, middle names and changed surnames appear, but explicit tests or slices cover only initials and changed surnames."
+  },
+  "14": {
+   "score": 2,
+   "evidence": "Open test half A once; if anything changed, confirm once on half B. Numeric release gates are specified."
+  },
+  "15": {
+   "score": 2,
+   "evidence": "2,778 pairs/s, or 6.5 ms per pair per core on 18 cores; full offline 10M-pair measurement."
+  },
+  "16": {
+   "score": 1,
+   "evidence": "Fifteen-day schedule names one engineer, but the baseline arrives on day 6 and transfer tests on days 9–10."
+  }
+ },
+ "false_or_impossible": [
+  "Non-US affiliations do not establish that authors are absent from a US clinician registry; automatic matches cannot be counted as errors without labels.",
+  "The 2,000-match sample claim is statistically unsound as stated: six errors, expected at 99.7% precision, give a lower 95% bound around 99.35%, below 99.5%."
+ ],
+ "best_idea": "Train on hard candidate lists and compare automatic-match coverage against a fitted, all-field Jaro-Winkler baseline at a fixed precision requirement.",
+ "worst_gap": "The separate probability that no candidate is correct has no specified training method, leaving a central output incompletely defined."
+}

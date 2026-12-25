@@ -1,0 +1,663 @@
+[
+ {
+  "id": "s1",
+  "seed": 1,
+  "problem": {
+   "jobs": {
+    "parse": {
+     "minutes": 20,
+     "gpu": 1,
+     "memory": 40,
+     "cores": 2,
+     "after": []
+    },
+    "clean": {
+     "minutes": 75,
+     "gpu": 0,
+     "memory": 70,
+     "cores": 8,
+     "after": [
+      "parse"
+     ]
+    },
+    "link": {
+     "minutes": 60,
+     "gpu": 0,
+     "memory": 50,
+     "cores": 10,
+     "after": []
+    },
+    "split": {
+     "minutes": 40,
+     "gpu": 0,
+     "memory": 70,
+     "cores": 4,
+     "after": []
+    },
+    "lists": {
+     "minutes": 15,
+     "gpu": 0,
+     "memory": 20,
+     "cores": 2,
+     "after": []
+    },
+    "facts": {
+     "minutes": 60,
+     "gpu": 0,
+     "memory": 70,
+     "cores": 4,
+     "after": [
+      "parse",
+      "clean"
+     ],
+     "not_before": 120
+    },
+    "tables": {
+     "minutes": 75,
+     "gpu": 0,
+     "memory": 60,
+     "cores": 4,
+     "after": [
+      "clean"
+     ]
+    },
+    "train_a": {
+     "minutes": 75,
+     "gpu": 0,
+     "memory": 40,
+     "cores": 2,
+     "after": [
+      "lists",
+      "tables"
+     ]
+    },
+    "train_b": {
+     "minutes": 20,
+     "gpu": 0,
+     "memory": 30,
+     "cores": 12,
+     "after": [
+      "clean"
+     ]
+    }
+   },
+   "limits": {
+    "gpu": 1,
+    "memory": 120,
+    "cores": 18
+   },
+   "blocked": [
+    180,
+    210
+   ]
+  },
+  "best": 310,
+  "greedy": 420,
+  "possible": true,
+  "plan": {
+   "parse": 0,
+   "clean": 20,
+   "link": 0,
+   "split": 210,
+   "lists": 0,
+   "facts": 250,
+   "tables": 95,
+   "train_a": 210,
+   "train_b": 95
+  }
+ },
+ {
+  "id": "s2",
+  "seed": 4,
+  "problem": {
+   "jobs": {
+    "parse": {
+     "minutes": 20,
+     "gpu": 1,
+     "memory": 70,
+     "cores": 8,
+     "after": []
+    },
+    "clean": {
+     "minutes": 20,
+     "gpu": 1,
+     "memory": 20,
+     "cores": 8,
+     "after": [
+      "parse"
+     ]
+    },
+    "link": {
+     "minutes": 90,
+     "gpu": 1,
+     "memory": 40,
+     "cores": 6,
+     "after": [
+      "parse"
+     ]
+    },
+    "split": {
+     "minutes": 15,
+     "gpu": 1,
+     "memory": 70,
+     "cores": 6,
+     "after": [
+      "parse"
+     ]
+    },
+    "lists": {
+     "minutes": 40,
+     "gpu": 1,
+     "memory": 70,
+     "cores": 12,
+     "after": [
+      "parse"
+     ]
+    },
+    "facts": {
+     "minutes": 45,
+     "gpu": 0,
+     "memory": 70,
+     "cores": 8,
+     "after": [
+      "clean"
+     ]
+    },
+    "tables": {
+     "minutes": 40,
+     "gpu": 1,
+     "memory": 20,
+     "cores": 10,
+     "after": [
+      "parse"
+     ],
+     "not_before": 90
+    },
+    "train_a": {
+     "minutes": 40,
+     "gpu": 0,
+     "memory": 60,
+     "cores": 4,
+     "after": [
+      "split",
+      "lists"
+     ]
+    },
+    "train_b": {
+     "minutes": 75,
+     "gpu": 1,
+     "memory": 30,
+     "cores": 4,
+     "after": [
+      "lists"
+     ]
+    },
+    "tune": {
+     "minutes": 15,
+     "gpu": 0,
+     "memory": 20,
+     "cores": 2,
+     "after": [
+      "lists",
+      "train_a"
+     ]
+    },
+    "export": {
+     "minutes": 25,
+     "gpu": 0,
+     "memory": 70,
+     "cores": 4,
+     "after": []
+    }
+   },
+   "limits": {
+    "gpu": 1,
+    "memory": 120,
+    "cores": 18
+   },
+   "blocked": [
+    180,
+    210
+   ]
+  },
+  "best": 335,
+  "greedy": 365,
+  "possible": true,
+  "plan": {
+   "parse": 0,
+   "clean": 225,
+   "link": 245,
+   "split": 210,
+   "lists": 20,
+   "facts": 265,
+   "tables": 135,
+   "train_a": 225,
+   "train_b": 60,
+   "tune": 310,
+   "export": 60
+  }
+ },
+ {
+  "id": "s3",
+  "seed": 5,
+  "problem": {
+   "jobs": {
+    "parse": {
+     "minutes": 45,
+     "gpu": 0,
+     "memory": 70,
+     "cores": 12,
+     "after": []
+    },
+    "clean": {
+     "minutes": 30,
+     "gpu": 0,
+     "memory": 70,
+     "cores": 2,
+     "after": [
+      "parse"
+     ]
+    },
+    "link": {
+     "minutes": 30,
+     "gpu": 0,
+     "memory": 50,
+     "cores": 10,
+     "after": []
+    },
+    "split": {
+     "minutes": 15,
+     "gpu": 0,
+     "memory": 70,
+     "cores": 4,
+     "after": [
+      "parse",
+      "clean"
+     ]
+    },
+    "lists": {
+     "minutes": 60,
+     "gpu": 0,
+     "memory": 30,
+     "cores": 2,
+     "after": [
+      "split"
+     ]
+    },
+    "facts": {
+     "minutes": 15,
+     "gpu": 1,
+     "memory": 20,
+     "cores": 4,
+     "after": [
+      "clean"
+     ]
+    },
+    "tables": {
+     "minutes": 40,
+     "gpu": 0,
+     "memory": 40,
+     "cores": 4,
+     "after": [
+      "clean"
+     ]
+    },
+    "train_a": {
+     "minutes": 30,
+     "gpu": 0,
+     "memory": 50,
+     "cores": 6,
+     "after": []
+    },
+    "train_b": {
+     "minutes": 25,
+     "gpu": 0,
+     "memory": 30,
+     "cores": 6,
+     "after": [],
+     "not_before": 120
+    },
+    "tune": {
+     "minutes": 15,
+     "gpu": 1,
+     "memory": 60,
+     "cores": 12,
+     "after": [
+      "clean"
+     ]
+    },
+    "export": {
+     "minutes": 40,
+     "gpu": 1,
+     "memory": 50,
+     "cores": 12,
+     "after": [
+      "link"
+     ]
+    },
+    "speed": {
+     "minutes": 25,
+     "gpu": 0,
+     "memory": 20,
+     "cores": 6,
+     "after": []
+    }
+   },
+   "limits": {
+    "gpu": 1,
+    "memory": 120,
+    "cores": 18
+   },
+   "blocked": [
+    150,
+    180
+   ],
+   "deadline": 195
+  },
+  "best": 195,
+  "greedy": 235,
+  "possible": true,
+  "plan": {
+   "parse": 0,
+   "clean": 45,
+   "link": 55,
+   "split": 75,
+   "lists": 90,
+   "facts": 125,
+   "tables": 90,
+   "train_a": 0,
+   "train_b": 125,
+   "tune": 180,
+   "export": 85,
+   "speed": 30
+  }
+ },
+ {
+  "id": "s4",
+  "seed": 6,
+  "problem": {
+   "jobs": {
+    "parse": {
+     "minutes": 20,
+     "gpu": 0,
+     "memory": 50,
+     "cores": 6,
+     "after": []
+    },
+    "clean": {
+     "minutes": 75,
+     "gpu": 1,
+     "memory": 70,
+     "cores": 6,
+     "after": [
+      "parse"
+     ]
+    },
+    "link": {
+     "minutes": 30,
+     "gpu": 1,
+     "memory": 70,
+     "cores": 8,
+     "after": []
+    },
+    "split": {
+     "minutes": 90,
+     "gpu": 1,
+     "memory": 70,
+     "cores": 12,
+     "after": [
+      "link"
+     ]
+    },
+    "lists": {
+     "minutes": 20,
+     "gpu": 0,
+     "memory": 50,
+     "cores": 6,
+     "after": []
+    },
+    "facts": {
+     "minutes": 60,
+     "gpu": 0,
+     "memory": 40,
+     "cores": 8,
+     "after": [],
+     "not_before": 60
+    },
+    "tables": {
+     "minutes": 40,
+     "gpu": 0,
+     "memory": 20,
+     "cores": 2,
+     "after": [
+      "facts"
+     ]
+    },
+    "train_a": {
+     "minutes": 75,
+     "gpu": 0,
+     "memory": 30,
+     "cores": 10,
+     "after": []
+    },
+    "train_b": {
+     "minutes": 30,
+     "gpu": 0,
+     "memory": 60,
+     "cores": 8,
+     "after": [
+      "facts"
+     ]
+    },
+    "tune": {
+     "minutes": 20,
+     "gpu": 0,
+     "memory": 60,
+     "cores": 12,
+     "after": [
+      "clean"
+     ]
+    },
+    "export": {
+     "minutes": 40,
+     "gpu": 0,
+     "memory": 40,
+     "cores": 12,
+     "after": [
+      "tables"
+     ]
+    },
+    "speed": {
+     "minutes": 25,
+     "gpu": 0,
+     "memory": 60,
+     "cores": 4,
+     "after": []
+    }
+   },
+   "limits": {
+    "gpu": 1,
+    "memory": 120,
+    "cores": 18
+   },
+   "blocked": [
+    120,
+    150
+   ],
+   "deadline": 325
+  },
+  "best": 340,
+  "greedy": 405,
+  "possible": false,
+  "plan": {
+   "parse": 0,
+   "clean": 210,
+   "link": 0,
+   "split": 30,
+   "lists": 20,
+   "facts": 150,
+   "tables": 210,
+   "train_a": 175,
+   "train_b": 290,
+   "tune": 320,
+   "export": 250,
+   "speed": 150
+  }
+ },
+ {
+  "id": "s5",
+  "seed": 7,
+  "problem": {
+   "jobs": {
+    "parse": {
+     "minutes": 25,
+     "gpu": 1,
+     "memory": 50,
+     "cores": 12,
+     "after": []
+    },
+    "clean": {
+     "minutes": 90,
+     "gpu": 1,
+     "memory": 20,
+     "cores": 6,
+     "after": []
+    },
+    "link": {
+     "minutes": 30,
+     "gpu": 0,
+     "memory": 20,
+     "cores": 2,
+     "after": [
+      "parse",
+      "clean"
+     ]
+    },
+    "split": {
+     "minutes": 90,
+     "gpu": 1,
+     "memory": 50,
+     "cores": 2,
+     "after": []
+    },
+    "lists": {
+     "minutes": 15,
+     "gpu": 0,
+     "memory": 60,
+     "cores": 10,
+     "after": [
+      "parse",
+      "split"
+     ]
+    },
+    "facts": {
+     "minutes": 25,
+     "gpu": 1,
+     "memory": 40,
+     "cores": 8,
+     "after": [
+      "lists"
+     ]
+    },
+    "tables": {
+     "minutes": 40,
+     "gpu": 1,
+     "memory": 60,
+     "cores": 12,
+     "after": [
+      "parse"
+     ]
+    },
+    "train_a": {
+     "minutes": 30,
+     "gpu": 0,
+     "memory": 40,
+     "cores": 2,
+     "after": []
+    },
+    "train_b": {
+     "minutes": 30,
+     "gpu": 0,
+     "memory": 50,
+     "cores": 12,
+     "after": [
+      "split",
+      "facts"
+     ]
+    },
+    "tune": {
+     "minutes": 75,
+     "gpu": 0,
+     "memory": 40,
+     "cores": 6,
+     "after": [
+      "link"
+     ]
+    },
+    "export": {
+     "minutes": 30,
+     "gpu": 0,
+     "memory": 20,
+     "cores": 10,
+     "after": [
+      "train_b"
+     ]
+    },
+    "speed": {
+     "minutes": 45,
+     "gpu": 0,
+     "memory": 70,
+     "cores": 8,
+     "after": [
+      "tune"
+     ]
+    },
+    "report": {
+     "minutes": 20,
+     "gpu": 0,
+     "memory": 60,
+     "cores": 8,
+     "after": [
+      "facts"
+     ],
+     "not_before": 120
+    },
+    "demo": {
+     "minutes": 75,
+     "gpu": 1,
+     "memory": 50,
+     "cores": 2,
+     "after": []
+    }
+   },
+   "limits": {
+    "gpu": 1,
+    "memory": 120,
+    "cores": 18
+   },
+   "blocked": [
+    150,
+    180
+   ]
+  },
+  "best": 430,
+  "greedy": 485,
+  "possible": true,
+  "plan": {
+   "parse": 90,
+   "clean": 0,
+   "link": 115,
+   "split": 220,
+   "lists": 310,
+   "facts": 325,
+   "tables": 180,
+   "train_a": 0,
+   "train_b": 350,
+   "tune": 180,
+   "export": 380,
+   "speed": 255,
+   "report": 410,
+   "demo": 350
+  }
+ }
+]

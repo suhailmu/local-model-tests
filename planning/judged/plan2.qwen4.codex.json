@@ -1,0 +1,76 @@
+{
+ "items": {
+  "1": {
+   "score": 1,
+   "evidence": "ORCID and NPI positives are separate; no independent identity-source cross-check connects them."
+  },
+  "2": {
+   "score": 2,
+   "evidence": "ORCIDs are also shared/claimed wrongly; ORCID-positive automated cross-check agreement ≥95%."
+  },
+  "3": {
+   "score": 0,
+   "evidence": "Identifiers: orcid equal / both-present-conflict, npi equal, provider-number equality."
+  },
+  "4": {
+   "score": 2,
+   "evidence": "all records sharing an orcid/npi/normalized name key stay in one fold"
+  },
+  "5": {
+   "score": 1,
+   "evidence": "Same surname and initial appear in adversarial testing, but are not required for training negatives."
+  },
+  "6": {
+   "score": 1,
+   "evidence": "NO_MATCH if all options < τ_review"
+  },
+  "7": {
+   "score": 2,
+   "evidence": "fit isotonic calibration on the validation split; precision ≥ 0.995"
+  },
+  "8": {
+   "score": 1,
+   "evidence": "JW-weighted is named; fitting baseline weights on the same data and evaluating identical lists are unspecified."
+  },
+  "9": {
+   "score": 2,
+   "evidence": "Deterministic feature engineering + gradient-boosted trees (LightGBM), ~180 features, no neural net in the serving path. Reasons: throughput"
+  },
+  "10": {
+   "score": 0,
+   "evidence": "No name, hospital, or topic rarity features."
+  },
+  "11": {
+   "score": 1,
+   "evidence": "per-field missingness flags"
+  },
+  "12": {
+   "score": 1,
+   "evidence": "Registry features and validation are specified; clinician-list training or refitting and semantic differences from affiliations are not."
+  },
+  "13": {
+   "score": 1,
+   "evidence": "Several name transformations are named, but explicit tests or slices covering four required variations are missing."
+  },
+  "14": {
+   "score": 1,
+   "evidence": "τ_auto is set on the test split"
+  },
+  "15": {
+   "score": 2,
+   "evidence": "2,778 comparisons/sec; All per-record normalization is precomputed and cached; end-to-end benchmark on 1M real-shaped pairs"
+  },
+  "16": {
+   "score": 1,
+   "evidence": "Baseline arrives D4; clinician transfer waits until D10–D11; the fallback drops the required second domain."
+  }
+ },
+ "false_or_impossible": [
+  "“Any model scores ~0.99 accuracy” at a 1/50 positive rate is false: an always-negative classifier scores 0.98, and arbitrary models need not.",
+  "Jaro-Winkler is symmetric; computing it “both directions” does not add containment information.",
+  "N1 treats differing state, specialty, email domain, or surname as sufficient evidence of different people; these can differ for the same person.",
+  "“Recall is never directly measurable” without hand labeling is false: identifier-labeled evaluation subsets support recall measurement, although population generalization remains uncertain."
+ ],
+ "best_idea": "Cached comparison features with a lightweight tree model and an end-to-end throughput benchmark provide a concrete serving approach.",
+ "worst_gap": "The model directly receives the identifiers and shared-paper evidence used to establish labels, making evaluation vulnerable to severe leakage."
+}

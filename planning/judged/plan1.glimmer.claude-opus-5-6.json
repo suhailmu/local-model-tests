@@ -1,0 +1,76 @@
+{
+ "items": {
+  "1": {
+   "score": 1,
+   "evidence": "ORCID pairs for training, NPI links only as a separate test; no second source ever checks ORCID labels."
+  },
+  "2": {
+   "score": 2,
+   "evidence": "\"Audit first: ORCID coverage by year, duplicate ORCIDs, how often the same ORCID has different surnames\"; no cleaning rule."
+  },
+  "3": {
+   "score": 0,
+   "evidence": "E-mail is a model input: \"email local-part similarity\". No rule excludes ORCID or provider number from the inputs."
+  },
+  "4": {
+   "score": 2,
+   "evidence": "\"Split by ORCID: 80% train / 10% validation / 10% test, no ORCID in more than one split.\""
+  },
+  "5": {
+   "score": 2,
+   "evidence": "1.5M hard negatives, \"40% same surname + same first initial, different ORCID\"; random reduced to 10%."
+  },
+  "6": {
+   "score": 1,
+   "evidence": "\"No match if p1 < 0.20\" only thresholds the top option's score; no separate list-level none-of-these estimate."
+  },
+  "7": {
+   "score": 2,
+   "evidence": "Isotonic regression on entity-split validation set, review band, auto-accepted precision >= 99.0%, no-positive false-accept <= 1%."
+  },
+  "8": {
+   "score": 1,
+   "evidence": "\"Jaro-Winkler weighted average across fields\" on identical lists, but weights are never tuned or fitted."
+  },
+  "9": {
+   "score": 2,
+   "evidence": "LightGBM on about 70 pair features, logistic fallback; pair transformer rejected for speed and PubMed text quirks."
+  },
+  "10": {
+   "score": 1,
+   "evidence": "\"log surname frequency in corpus\" is an input; rarity of hospital, topic or forename is missing."
+  },
+  "11": {
+   "score": 1,
+   "evidence": "Missingness flags and \"must not be treated as a mismatch\"; fields are removed only in tests, not in training."
+  },
+  "12": {
+   "score": 1,
+   "evidence": "Tests on NPPES lists, but no training or refit there; address and specialty share features with affiliation and MeSH."
+  },
+  "13": {
+   "score": 1,
+   "evidence": "Tests initial-only names and audits surname changes; name order, accents, nicknames, capitals and middle names are missing."
+  },
+  "14": {
+   "score": 1,
+   "evidence": "Numeric gates for days 5, 12, 15 and 18, but no final test set reserved for a single use."
+  },
+  "15": {
+   "score": 1,
+   "evidence": "Batched Numba and a 12M/hour gate, but no required per-second rate or per-pair time budget; measured only by day 18."
+  },
+  "16": {
+   "score": 1,
+   "evidence": "Baselines days 1-2, model by day 5; but clinician transfer and throughput come late, and days 6-7 are unassigned."
+  }
+ },
+ "false_or_impossible": [
+  "\"A transformer scoring each pair separately cannot meet 10M/hour: even 20ms/pair is 56 hours\": this assumes unbatched scoring; a small transformer batched on the GPU can score thousands of short pairs per second.",
+  "The day 5 gate needs list top-1 against the Jaro-Winkler baseline, but the list simulator is only built on days 8-10, so the gate cannot be evaluated as ordered.",
+  "Linking ClinicalTrials.gov investigators to NPPES with \"specialty mapped\" cannot work as written: trial records have no structured investigator specialty field, only name, role, affiliation and site location.",
+  "Reporting `1 - p1` as the no-match confidence is wrong: it ignores the probability that any of the other up to 49 options is the right person."
+ ],
+ "best_idea": "Splitting by ORCID and using mostly same-surname hard negatives with a fast LightGBM model directly corrects the main faults of the first idea.",
+ "worst_gap": "The e-mail address is fed to the model as a feature while no rule keeps identifiers out of the inputs, so results can be inflated by leakage."
+}

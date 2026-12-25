@@ -1,0 +1,73 @@
+{
+ "items": {
+  "1": {
+   "score": 2,
+   "evidence": "ORCID labels; trial-linked PMIDs; NPI positives; label error estimated \"from e-mail/ORCID contradictions\"."
+  },
+  "2": {
+   "score": 2,
+   "evidence": "\"verify the check digit\"; drop ORCID on two authors of one paper; flag incompatible names; error gate 0.5%."
+  },
+  "3": {
+   "score": 2,
+   "evidence": "\"Remove ORCIDs and e-mails from all model inputs\"; \"never share a paper\". NPI exclusion unstated, but not a listed feature."
+  },
+  "4": {
+   "score": 2,
+   "evidence": "\"Split by hash of ORCID\" 70/10/10/10; \"Distractors come from the same split\"; explicitly corrects random pair split."
+  },
+  "5": {
+   "score": 2,
+   "evidence": "\"distractors from other ORCIDs sharing surname and initial, or a near-identical surname\"; random non-matches called too easy."
+  },
+  "6": {
+   "score": 2,
+   "evidence": "True person removed in 30% of lists; second model uses margin and list size; separate NONE outcome."
+  },
+  "7": {
+   "score": 2,
+   "evidence": "Isotonic calibration on separate 10% split; REVIEW zone; threshold at least 0.98, raised to reach 99.5% precision."
+  },
+  "8": {
+   "score": 2,
+   "evidence": "B2: \"Jaro-Winkler on every field, weights fitted by logistic regression\", tuned like ours, \"on identical lists\"."
+  },
+  "9": {
+   "score": 2,
+   "evidence": "LightGBM on comparison features; transformer optional because of speed, kept only if it adds 3 coverage points."
+  },
+  "10": {
+   "score": 2,
+   "evidence": "\"log counts of surname and surname+initial in PubMed and NPPES\"; rare-token-weighted affiliation overlap."
+  },
+  "11": {
+   "score": 2,
+   "evidence": "\"a flag for every field\"; drop affiliations, co-authors or topics at random (30–50% each)."
+  },
+  "12": {
+   "score": 1,
+   "evidence": "Registry test lists and specialty-to-MeSH table, but no training or refitting on clinician lists stated."
+  },
+  "13": {
+   "score": 2,
+   "evidence": "Initials, nicknames, diacritics, name order, middle initial features; slices for initial-only and changed surname."
+  },
+  "14": {
+   "score": 2,
+   "evidence": "Gates 1–3 with numeric limits; \"frozen test sets are scored once, at the end\"."
+  },
+  "15": {
+   "score": 2,
+   "evidence": "2,778 comparisons/s computed; target 5,000/s end to end; precomputed per-record values, 16 workers; measured day 13."
+  },
+  "16": {
+   "score": 1,
+   "evidence": "Fits 15 days, but baselines arrive only day 5, registry adapter day 10, speed measured day 13."
+  }
+ },
+ "false_or_impossible": [
+  "\"NONE: automatic only above 0.95\" cannot be computed as described: the second model only predicts whether the top option is correct, and a wrong top option does not mean the target is absent, so no calibrated probability of NONE exists."
+ ],
+ "best_idea": "Judge success by the share of lists matched automatically at 99.5% precision, against a Jaro-Winkler baseline fitted on every field and tuned on identical lists.",
+ "worst_gap": "The model is never trained or refitted on clinician-registry lists, so the required non-PubMed use depends on untested transfer and ships with automatic matching switched off."
+}

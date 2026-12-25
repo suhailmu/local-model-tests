@@ -1,0 +1,76 @@
+{
+ "items": {
+  "1": {
+   "score": 1,
+   "evidence": "Same-ORCID positives; trial/NPPES silver links used only for a proxy test. No second source cross-checks ORCID labels."
+  },
+  "2": {
+   "score": 1,
+   "evidence": "Only notes \"shared departmental addresses create false positives\"; wrong or duplicated ORCIDs are never mentioned, cleaned or measured."
+  },
+  "3": {
+   "score": 0,
+   "evidence": "\"e-mail exact and local-part match\" is a Stage-2 feature, so the identifier reaches the model."
+  },
+  "4": {
+   "score": 2,
+   "evidence": "\"Split by person, never by pair: group split by ORCID, 80% train / 10% validation / 10% test.\""
+  },
+  "5": {
+   "score": 2,
+   "evidence": "\"70% hard, 30% random\"; hard types include \"same surname + initial\"; 8M negatives; random negatives explicitly rejected."
+  },
+  "6": {
+   "score": 1,
+   "evidence": "NO_MATCH exists, but only as \"p_top < 0.30\", a threshold on one option's score; no list-level model."
+  },
+  "7": {
+   "score": 2,
+   "evidence": "Isotonic regression on person-disjoint validation; HUMAN REVIEW zone; \"auto-match precision ≥99.3% at coverage ≥60%\"."
+  },
+  "8": {
+   "score": 1,
+   "evidence": "Tuned on validation, identical lists, but covers only \"name + affiliation + e-mail\"; omits co-authors, topics and addresses."
+  },
+  "9": {
+   "score": 1,
+   "evidence": "Cross-encoder rejected and LightGBM used, but a neural bi-encoder is built first; LightGBM only reranks the top 5."
+  },
+  "10": {
+   "score": 0,
+   "evidence": "No name, hospital or topic frequency feature; common surnames appear only as a test stratum and a risk."
+  },
+  "11": {
+   "score": 2,
+   "evidence": "\"with probability 0.3 drop affiliation, co-authors, or topics\"; missing-field flags in both stages."
+  },
+  "12": {
+   "score": 1,
+   "evidence": "Registry simulation and silver NPPES test, but no refit on clinician lists; address/specialty versus affiliation difference not addressed."
+  },
+  "13": {
+   "score": 1,
+   "evidence": "Handles initials, middle names, typos; name changes only a risk. No nickname, accent or name-order handling; only an initials slice."
+  },
+  "14": {
+   "score": 1,
+   "evidence": "Numeric gates are preset, but test A is a week 2 gate and thresholds freeze after tests; no single-use test."
+  },
+  "15": {
+   "score": 1,
+   "evidence": "Cached vectors, top-5 rerank and a 200,000 × 50 speed test, but no per-second arithmetic or time budget."
+  },
+  "16": {
+   "score": 1,
+   "evidence": "15 days, one engineer, baselines in days 1–3; but registry transfer, the greatest risk, is tested only days 11–13."
+  }
+ },
+ "false_or_impossible": [
+  "`AffiliationInfo/{Affiliation, Email}`: PubMed XML has no Email element there; e-mail addresses are embedded in the free-text Affiliation string and must be extracted from it.",
+  "Linking trial investigators to NPPES by \"exact name + exact street address\" cannot work: the plan's own trial fields are only name, org and city, with no street address.",
+  "Output of a calibrated `p_match` for every option is impossible as designed: Stage 2 and its calibration apply only to the top 5, so up to 45 options have no calibrated probability.",
+  "The claim that a cross-encoder makes 10M pairs/hour \"infeasible\" is false as stated: about 2,800 short pairs per second is within reach of a small cross-encoder on one GPU."
+ ],
+ "best_idea": "Splitting by ORCID and mining same-surname-plus-initial negatives, with a calibrated review zone, corrects the main faults of the first idea.",
+ "worst_gap": "Exact e-mail match is a model input while ORCID labels are never checked for errors, and the registry test depends on a street-address link that trial records cannot supply."
+}

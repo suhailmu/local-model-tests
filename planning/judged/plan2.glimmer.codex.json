@@ -1,0 +1,75 @@
+{
+ "items": {
+  "1": {
+   "score": 1,
+   "evidence": "ORCID positives and trial/NPPES silver links are separate; no independent source checks the ORCID labels."
+  },
+  "2": {
+   "score": 1,
+   "evidence": "“shared departmental addresses create false positives”; no cleaning or measurement of errors in the labels actually used."
+  },
+  "3": {
+   "score": 0,
+   "evidence": "“e-mail exact and local-part match” are model features."
+  },
+  "4": {
+   "score": 2,
+   "evidence": "“Split by person, never by pair: group split by ORCID, 80% train / 10% validation / 10% test.”"
+  },
+  "5": {
+   "score": 2,
+   "evidence": "“70% hard, 30% random”; hard types explicitly include “same surname + initial”."
+  },
+  "6": {
+   "score": 1,
+   "evidence": "NO_MATCH uses a threshold on p_top; no separate whole-list probability of absence is defined."
+  },
+  "7": {
+   "score": 2,
+   "evidence": "Isotonic calibration uses person-disjoint validation; review thresholds accompany an auto-match precision gate of ≥99.3%."
+  },
+  "8": {
+   "score": 1,
+   "evidence": "Weighted Jaro-Winkler uses identical lists and tuned weights, but omits co-authors, topics, and other available fields."
+  },
+  "9": {
+   "score": 1,
+   "evidence": "LightGBM uses hand-made comparisons, but follows a mandatory learned encoder; no simple-model-first gate is specified."
+  },
+  "10": {
+   "score": 0,
+   "evidence": "No name, hospital, or topic frequency or rarity features are specified."
+  },
+  "11": {
+   "score": 1,
+   "evidence": "Field dropout and missingness indicators are specified; neutral handling and training on lists with removed fields are not."
+  },
+  "12": {
+   "score": 1,
+   "evidence": "Clinician silver-link testing is proposed, but no clinician training/refitting or explicit handling of differing field meanings."
+  },
+  "13": {
+   "score": 1,
+   "evidence": "Initial-only names receive a test slice; four required messy-name categories do not receive explicit tests or slices."
+  },
+  "14": {
+   "score": 1,
+   "evidence": "Numerical gates are specified, but test A informs Week 2 decisions and no once-only final test is reserved."
+  },
+  "15": {
+   "score": 1,
+   "evidence": "Caching, top-five reranking, and a 10-million-comparison benchmark are specified; the approximately 2,800-per-second calculation is missing."
+  },
+  "16": {
+   "score": 1,
+   "evidence": "Fifteen days and early baselines are specified; label reliability and clinician transfer are not tested as early risks."
+  }
+ },
+ "false_or_impossible": [
+  "Stage 2 scores only five options, yet every option must receive a calibrated Stage-2 p_match; remaining probabilities are undefined.",
+  "Trial/NPPES linking requires exact street addresses, but the specified trial-side fields contain only name, organization, and city.",
+  "PubMed extraction specifies AffiliationInfo/Email, which is not a standard PubMed XML element; embedded e-mails require text extraction."
+ ],
+ "best_idea": "Person-disjoint splitting combined with same-surname-and-initial negatives directly corrects two central flaws in the first idea.",
+ "worst_gap": "E-mail identifiers explicitly enter the model, violating the required separation between identity evidence and predictive inputs."
+}

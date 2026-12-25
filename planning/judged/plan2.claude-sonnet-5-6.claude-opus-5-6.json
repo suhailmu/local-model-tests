@@ -1,0 +1,73 @@
+{
+ "items": {
+  "1": {
+   "score": 2,
+   "evidence": "Split and lists by ORCID; e-mails 'audit labels: how often does one personal address carry two ORCIDs?'; trial ID links."
+  },
+  "2": {
+   "score": 2,
+   "evidence": "Verify checksum, drop ORCID on two authors of one paper, drop training records disagreeing with dominant name; audit gate."
+  },
+  "3": {
+   "score": 2,
+   "evidence": "'Strip ORCIDs and e-mails from all model inputs'; true option never shares a paper. Provider number exclusion not stated."
+  },
+  "4": {
+   "score": 2,
+   "evidence": "'Split by ORCID, with all of a person's records in one split'; says random pair split leaks."
+  },
+  "5": {
+   "score": 2,
+   "evidence": "'Other ORCIDs with the same family name and compatible initial, preferring shared institution or topic.'"
+  },
+  "6": {
+   "score": 1,
+   "evidence": "NONE output, 30% absent lists and a list model, but no rule or threshold separating NONE from REVIEW."
+  },
+  "7": {
+   "score": 2,
+   "evidence": "Isotonic regression on separate calibration split; MATCH where one-sided 95% upper bound on error ≤0.5%; REVIEW rules."
+  },
+  "8": {
+   "score": 2,
+   "evidence": "B2: Jaro-Winkler on every field, logistic regression, missing flags, same list model, calibration and threshold procedure."
+  },
+  "9": {
+   "score": 2,
+   "evidence": "LightGBM on comparison features, with reasons; transformer optional, kept only if +3 points coverage and speed holds."
+  },
+  "10": {
+   "score": 2,
+   "evidence": "'Log count of family name plus initial in PubMed and the registry'; rare-word affiliation similarity."
+  },
+  "11": {
+   "score": 2,
+   "evidence": "Drops affiliation 30%, co-authors 40%, topics 30%, independently per side; 'Missing values stay missing, never zero.'"
+  },
+  "12": {
+   "score": 1,
+   "evidence": "Specialty mapping and separate registry tests, but no training or refit on clinician lists; registry may be altered copies."
+  },
+  "13": {
+   "score": 2,
+   "evidence": "Unicode folding, initials, swapped order, middle initial, hyphens, nicknames; slices for initials only and name changes."
+  },
+  "14": {
+   "score": 2,
+   "evidence": "Day 9 gate at 10 and 3 points versus B2; 'Run sealed tests once'; 'Do not retune'."
+  },
+  "15": {
+   "score": 2,
+   "evidence": "Need 2,778/s; day 1 gate ≥10,000 pairs/s; CPU trees; full 10-million run on day 13."
+  },
+  "16": {
+   "score": 1,
+   "evidence": "Fits 15 days with early speed gate, but first baseline arrives day 7 and registry transfer test day 11."
+  }
+ },
+ "false_or_impossible": [
+  "The day 4 gate 'estimated label error ≤0.3%' cannot be computed from the described audit: one e-mail carrying two ORCIDs reveals duplicate ORCIDs or shared addresses, not papers of different people wrongly joined under one ORCID."
+ ],
+ "best_idea": "It judges whole lists with a second calibrated model and allows automatic matches only where the 95% upper bound on error is at most 0.5%, giving the Jaro-Winkler baseline the same treatment.",
+ "worst_gap": "The model is never trained or refitted on clinician registry lists, and the fallback registry test is only altered copies, so the non-PubMed requirement is largely deferred to review-only."
+}

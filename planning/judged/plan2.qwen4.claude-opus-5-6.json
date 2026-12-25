@@ -1,0 +1,79 @@
+{
+ "items": {
+  "1": {
+   "score": 1,
+   "evidence": "P1 ORCID plus corroboration, P2 same `npi`; but P1 passes on surname alone, and registry NPIs yield no natural pairs."
+  },
+  "2": {
+   "score": 2,
+   "evidence": "\"ORCIDs are also shared/claimed wrongly\"; P1 conjunction, negative filter, \"cross-check agreement ≥95%\" at Gate A."
+  },
+  "3": {
+   "score": 0,
+   "evidence": "Model features include \"`orcid` equal / both-present-conflict, `npi` equal, provider-number equality\" and \"shared-paper count\"."
+  },
+  "4": {
+   "score": 1,
+   "evidence": "Entity grouping is only \"secondary\"; the primary split is by time, so the same person can be on both sides."
+  },
+  "5": {
+   "score": 1,
+   "evidence": "N1 uses same `family_name` or domain or city; first initial appears only in the adversarial test; conflict rule mislabels."
+  },
+  "6": {
+   "score": 1,
+   "evidence": "\"`NO_MATCH` if all options `< τ_review`\": only a threshold on single-option scores, no separate list-level decision."
+  },
+  "7": {
+   "score": 2,
+   "evidence": "\"isotonic calibration on the validation split\", `REVIEW` band, \"precision ≥ 0.995\"; the threshold is wrongly set on test."
+  },
+  "8": {
+   "score": 2,
+   "evidence": "\"JW-max-over-fields, then JW-weighted, then a GBM with string features only. We must beat the last one\"."
+  },
+  "9": {
+   "score": 2,
+   "evidence": "\"Deterministic feature engineering + gradient-boosted trees (LightGBM)\", no neural net in serving; throughput and interpretability given as reasons."
+  },
+  "10": {
+   "score": 0,
+   "evidence": "Missing: no frequency or rarity feature for names, hospitals or topics."
+  },
+  "11": {
+   "score": 1,
+   "evidence": "\"per-field missingness flags\" only; no training lists with fields removed, no neutrality rule or check."
+  },
+  "12": {
+   "score": 1,
+   "evidence": "Registry test, Gate C and per-domain thresholds, but no workable registry training pairs; \"may force two models\" is left open."
+  },
+  "13": {
+   "score": 1,
+   "evidence": "Covers initials, order, diacritics, compound surnames; no nicknames or changed surnames, and no slices for these name variants."
+  },
+  "14": {
+   "score": 1,
+   "evidence": "Gates A, B and C have numbers, but \"`τ_auto` is set on the test split\"; no single-use final test set."
+  },
+  "15": {
+   "score": 2,
+   "evidence": "\"2,778 comparisons/sec\", cached per-record normalization, parallel predict, 1M-pair benchmark, top-60 feature fallback."
+  },
+  "16": {
+   "score": 1,
+   "evidence": "15 days with baselines on D4, but registry transfer, a main risk, is first tested on D10–D11."
+  }
+ },
+ "false_or_impossible": [
+  "`orcid` equal and `npi` equal are model features while the same identifiers define the labels: the model can read the answer, so test results are invalid.",
+  "`τ_auto` is set on the test split to reach precision ≥ 0.995: the reported precision is then no longer an independent test result.",
+  "P2 takes positives from the same `npi` in the clinician registry: the registry has essentially one record per provider number, so it gives almost no real pairs.",
+  "N1 accepts one explicit conflict (different state, specialty or e-mail domain) as proof of a non-match: people move and change jobs, so true matches become negatives.",
+  "Clinical-trial test uses \"`npi` where available\": public trial records do not normally carry provider numbers, so this set has almost no verified labels.",
+  "Gate B requires AUC-PR ≥ 2× JW-max: this is impossible if JW-max already scores above 0.5, because AUC-PR cannot exceed 1.",
+  "Jaro-Winkler \"both directions\" to capture containment: the measure is essentially symmetric, so reversing the inputs adds almost nothing and does not detect containment."
+ ],
+ "best_idea": "Use cached hand-made comparisons with LightGBM and require it to beat a GBM trained on string features only, not just raw Jaro-Winkler.",
+ "worst_gap": "The identifiers that define the labels are also model inputs, so the measured precision and every gate based on it cannot be trusted."
+}

@@ -1,0 +1,76 @@
+{
+ "items": {
+  "1": {
+   "score": 1,
+   "evidence": "ORCID positives; duplicate NPI rows only \"if\" they exist. E-mail not used as label; no source checks the other."
+  },
+  "2": {
+   "score": 1,
+   "evidence": "Admits \"ORCID is not perfect\"; filters some suspect negatives by e-mail. Wrong ORCID positives are neither cleaned nor measured."
+  },
+  "3": {
+   "score": 0,
+   "evidence": "Features include `orcid_exact`, `orcid_conflict`, `npi_exact`, `email_local_jw`; the ORCID label itself reaches the model."
+  },
+  "4": {
+   "score": 2,
+   "evidence": "\"Split by ORCID hash bucket: 90% train, 10% test. No ORCID used in test may appear in train.\""
+  },
+  "5": {
+   "score": 2,
+   "evidence": "\"Different `orcid`, same normalized surname or same name initials\"; 4 hard negatives per positive."
+  },
+  "6": {
+   "score": 1,
+   "evidence": "`not_in_list` is an output, but only when the top option's `p_same` is below `t_review`; no list-level decision model."
+  },
+  "7": {
+   "score": 1,
+   "evidence": "Review zone and 0.5% limit exist, but no calibration method, and no calibration data separate from the test bucket."
+  },
+  "8": {
+   "score": 1,
+   "evidence": "`max_jw_fields` on the same pairs/lists, but it is an untuned maximum, not a fitted combination of fields."
+  },
+  "9": {
+   "score": 2,
+   "evidence": "LightGBM on pairwise features is the main line; transformer \"is not the release path\"; reasons given: calibration, speed, robustness."
+  },
+  "10": {
+   "score": 0,
+   "evidence": "Missing: no name, hospital or topic frequency feature anywhere."
+  },
+  "11": {
+   "score": 1,
+   "evidence": "Missingness flags and \"missing-field tests\", but no training lists with fields removed."
+  },
+  "12": {
+   "score": 1,
+   "evidence": "Notes addresses and specialties are not in PubMed; tests transfer on registry, but no refit or clinician training lists."
+  },
+  "13": {
+   "score": 1,
+   "evidence": "Covers initials, name order, middle initial, hyphen/suffix; accents, nicknames, changed surnames missing; no named test slices."
+  },
+  "14": {
+   "score": 1,
+   "evidence": "Numeric gates fixed in advance, but the held-out bucket is reused for early stopping, tuning and final evaluation."
+  },
+  "15": {
+   "score": 1,
+   "evidence": "Benchmark of 12M/hour for 5 minutes; no per-second arithmetic, no parallel design, only a C++ fallback."
+  },
+  "16": {
+   "score": 1,
+   "evidence": "Fits 15 days, but baselines come Day 4–5, throughput Day 8, absent-person Day 9, clinician transfer Day 11–12."
+  }
+ },
+ "false_or_impossible": [
+  "`orcid_exact` and `orcid_conflict` are model inputs while the labels are defined by same or different ORCID, so the model can copy the label and all PubMed test results become meaningless.",
+  "The held-out ORCID bucket is used for early stopping, threshold tuning, calibration checks and the final evaluation, so it is not an independent test and the reported precision will be optimistic.",
+  "`t_review` is said to be tuned to keep false automatic matches below 0.5%, but by the plan's own rule automatic matches depend on `t_auto`, the margin and conflicts, so `t_review` cannot control them.",
+  "The Day 4–5 check accepts 1M pairs in under 10 minutes, which is only about 6M per hour, so passing it is compatible with failing the required 10M per hour."
+ ],
+ "best_idea": "Use a light gradient-boosted tree model on pairwise features, trained with same-surname hard negatives and split by ORCID, instead of a fine-tuned transformer on random pairs.",
+ "worst_gap": "The ORCID that defines the labels is also given to the model as exact/conflict features, so training, calibration, thresholds and go/no-go numbers are all invalid."
+}

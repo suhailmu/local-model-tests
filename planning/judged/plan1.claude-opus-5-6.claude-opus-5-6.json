@@ -1,0 +1,73 @@
+{
+ "items": {
+  "1": {
+   "score": 2,
+   "evidence": "Set A same ORCID; B same e-mail; C provider number; D NCT link; Gate 1 checks e-mail against ORCID (99.5%)."
+  },
+  "2": {
+   "score": 2,
+   "evidence": "Verify ORCID checksum; quarantine ORCIDs on two authors or three unrelated surnames; e-mail surname rule; agreement measured."
+  },
+  "3": {
+   "score": 2,
+   "evidence": "Remove ORCID, e-mail, phone, provider number, PMID, NCT; automated test must fail; never include the target paper."
+  },
+  "4": {
+   "score": 2,
+   "evidence": "Split 70/10/10/10 by hash of normalised surname + first initial; says random pair split leaks people."
+  },
+  "5": {
+   "score": 2,
+   "evidence": "Wrong options: 60% same surname and compatible first name; says random non-matches are too easy."
+  },
+  "6": {
+   "score": 2,
+   "evidence": "List-level model outputs P(nobody is right); NO MATCH at ≥ 0.98; right person absent in 30% of lists."
+  },
+  "7": {
+   "score": 2,
+   "evidence": "Isotonic calibration on separate half of calibration split; T = 0.995; REVIEW for everything else."
+  },
+  "8": {
+   "score": 2,
+   "evidence": "Logistic regression on per-field Jaro-Winkler with missing flags; thresholds tuned on the same calibration data."
+  },
+  "9": {
+   "score": 2,
+   "evidence": "LightGBM on about 60 comparison features; cross-encoder kept only if +3 coverage points and speed gate passes."
+  },
+  "10": {
+   "score": 2,
+   "evidence": "Surname and surname + initial frequency in PubMed and registry; rarity-weighted affiliation token overlap."
+  },
+  "11": {
+   "score": 2,
+   "evidence": "Missing is NaN, never 0, plus presence flags; randomly drop fields to match trial and registry missing rates."
+  },
+  "12": {
+   "score": 2,
+   "evidence": "25% of training lists from registry set C; city/state parsed from affiliations; specialty-topic vectors; tests C, E, F."
+  },
+  "13": {
+   "score": 1,
+   "evidence": "Features cover initials, swapped order, nicknames, middle initials; accents and capitals absent; only initial-only targets get a name-variation slice."
+  },
+  "14": {
+   "score": 2,
+   "evidence": "Gates 1–4 with numeric limits; test sets locked, opened once on day 13; no retuning on test."
+  },
+  "15": {
+   "score": 2,
+   "evidence": "2,778 pairs/s, 6.5 ms core time per pair; 100,000-pair check, then 10 million end to end within 45 minutes."
+  },
+  "16": {
+   "score": 2,
+   "evidence": "15 days for one engineer; label gate day 3; baselines days 4–5; buffer days 14–15; challenger dropped first."
+  }
+ },
+ "false_or_impossible": [
+  "'Below 600 possible matches, that source cannot pass': false for the plan's own per-source gate. A 99% lower bound at 95% confidence needs only about 300 error-free matches; 600 applies to the 99.5% bound."
+ ],
+ "best_idea": "Set F pairs authors with only non-US affiliations against same-name US clinicians, which measures false matches on the registry source without any hand labels.",
+ "worst_gap": "Name variation is weakly handled: accents and capitals are never mentioned, and there are no test slices for nicknames, swapped order, middle names or changed surnames, so failures there would stay hidden."
+}

@@ -1,0 +1,71 @@
+{
+ "items": {
+  "1": {
+   "score": 1,
+   "evidence": "ORCID and provider-number labels are described, but no method cross-checks one identity source against another."
+  },
+  "2": {
+   "score": 2,
+   "evidence": "Check identifier checksums, duplicate documents, multiple identifiers per author occurrence, and strongly conflicting names; quarantine questionable records."
+  },
+  "3": {
+   "score": 1,
+   "evidence": "Identifiers and emails are stripped, but shared-paper evidence is not explicitly excluded from model inputs."
+  },
+  "4": {
+   "score": 2,
+   "evidence": "Split labeled identities—not pairs—into 60% training, 15% development, 10% calibration, and 15% final test before generating examples."
+  },
+  "5": {
+   "score": 2,
+   "evidence": "Among labeled negatives, sample approximately 60% with matching surname and first initial"
+  },
+  "6": {
+   "score": 2,
+   "evidence": "On development lists, fit a small classifier for three outcomes: top option correct, true person absent, or another option correct."
+  },
+  "7": {
+   "score": 2,
+   "evidence": "Separate calibration partition, frozen action thresholds, review otherwise, and a one-sided 95% upper error bound ≤0.1%."
+  },
+  "8": {
+   "score": 2,
+   "evidence": "A tuned field-aware baseline using Jaro–Winkler on every available field, with missingness indicators and learned aggregation."
+  },
+  "9": {
+   "score": 2,
+   "evidence": "Start without a transformer: short structured comparisons favor cheap features"
+  },
+  "10": {
+   "score": 0,
+   "evidence": "No name, hospital, or topic rarity features are specified."
+  },
+  "11": {
+   "score": 1,
+   "evidence": "Missingness indicators and masking stress tests are specified; neutral missing-field contributions and training-list field removal are not."
+  },
+  "12": {
+   "score": 1,
+   "evidence": "Clinician labels and source-specific gates are discussed, but clinician-list training or refitting and field-semantic differences are not specified."
+  },
+  "13": {
+   "score": 1,
+   "evidence": "Initials and name order are addressed, but explicit tests or slices covering four required name variations are absent."
+  },
+  "14": {
+   "score": 2,
+   "evidence": "Open the final test once. Numerical gates specify ranking improvement, coverage improvement, error bounds, and runtime."
+  },
+  "15": {
+   "score": 1,
+   "evidence": "Ten-million-comparison timing is specified; the approximately 2,800-per-second calculation and a concrete throughput design are missing."
+  },
+  "16": {
+   "score": 1,
+   "evidence": "A fifteen-day schedule investigates labels early, but the working baseline is deferred to days 6–9."
+  }
+ },
+ "false_or_impossible": [],
+ "best_idea": "The separate list-level classifier distinguishes a correct top option, an absent person, and an incorrect ranking before calibration and abstention.",
+ "worst_gap": "The plan lacks a concrete clinician-list training or refitting procedure that addresses how addresses and specialties differ from publication affiliations."
+}

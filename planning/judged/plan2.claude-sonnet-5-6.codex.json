@@ -1,0 +1,71 @@
+{
+ "items": {
+  "1": {
+   "score": 2,
+   "evidence": "ORCID labels are checked through an e-mail audit; trial links and provider numbers supply additional labels."
+  },
+  "2": {
+   "score": 2,
+   "evidence": "Normalize ORCIDs, verify checksums, drop within-paper duplicates, and audit addresses associated with multiple ORCIDs."
+  },
+  "3": {
+   "score": 1,
+   "evidence": "ORCIDs and e-mails are stripped and shared papers excluded, but provider numbers are not explicitly excluded from inputs."
+  },
+  "4": {
+   "score": 2,
+   "evidence": "Split by ORCID, with all of a person's records in one split"
+  },
+  "5": {
+   "score": 2,
+   "evidence": "Wrong options are other ORCIDs with the same family name and compatible initial"
+  },
+  "6": {
+   "score": 1,
+   "evidence": "NONE is named, but no rule distinguishes absence from uncertainty about which option is correct."
+  },
+  "7": {
+   "score": 2,
+   "evidence": "Separate calibration split, isotonic regression, a 0.5% error upper bound, and explicit forced-review conditions."
+  },
+  "8": {
+   "score": 2,
+   "evidence": "Jaro-Winkler on every field, combined by logistic regression; both baselines receive the same list, calibration, and threshold procedure."
+  },
+  "9": {
+   "score": 2,
+   "evidence": "LightGBM comparison features lead for CPU speed and debugging; transformer retention requires three additional coverage points and sufficient speed."
+  },
+  "10": {
+   "score": 1,
+   "evidence": "Name rarity and rare affiliation words are specified; topic rarity is missing."
+  },
+  "11": {
+   "score": 2,
+   "evidence": "Missing values stay missing, never zero; training independently drops affiliations, co-authors, and topics at specified rates."
+  },
+  "12": {
+   "score": 1,
+   "evidence": "Registry testing and transfer risks are specified, but clinician-specific training or refitting and field-semantics differences are not."
+  },
+  "13": {
+   "score": 1,
+   "evidence": "Several name variations have features, but explicit slices cover only initials and name changes."
+  },
+  "14": {
+   "score": 2,
+   "evidence": "Numeric continuation and release gates are fixed; sealed tests run once on day 14 without retuning."
+  },
+  "15": {
+   "score": 2,
+   "evidence": "CPU LightGBM design; required rate 2,778 pairs/s; prototype gate 10,000 pairs/s; full ten-million comparison run under one hour."
+  },
+  "16": {
+   "score": 1,
+   "evidence": "Fifteen-day schedule exists, but baselines arrive on day seven and clinician transfer testing on day eleven."
+  }
+ },
+ "false_or_impossible": [],
+ "best_idea": "Train and evaluate whole lists containing difficult same-surname distractors and deliberately absent true matches.",
+ "worst_gap": "The plan never specifies how to choose NONE separately from uncertainty about the top candidate."
+}

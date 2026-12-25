@@ -34,6 +34,14 @@ I used AI to design and run the tests. Claude Opus 5.6, in Claude Code, wrote th
 
 The tests in `overnight/` ran in the night of 23 to 24 December 2026. In the harder projects of the coding agent, five attempts ended early because the model wrote a tool call with broken syntax (Qwen 4: 4, Glimmer: 1). They were repeated with two more tries after such an error: Qwen 4 passed 1 of 4 and Glimmer 1 of 1. The table has the first result.
 
+### The 18 comparisons in the article
+
+A result is a tie when the 95% confidence interval of the difference includes zero.
+
+- **Glimmer ahead (6):** code at high thinking, code at xhigh thinking, the ten projects of the coding agent, the PubMed index at high thinking (narrow), the PubMed index through DSPy (narrow), and plain-language summaries.
+- **Ties (12):** the PubMed index at low thinking, drugs and conditions and patients, arXiv categories, arXiv claims, long documents, logic and statistics, the 54 more difficult puzzles, exam questions, SQL, instructions with exact rules, texts with traps, and images.
+- **Not in the count:** LangGraph, because the result depended on the connector and on the format of the last line, and the single document of about 60,000 tokens, because it had only 12 questions.
+
 ### Qwen3-Coder-Next, and Qwen 4 without thinking
 
 Tested on 24 December 2026. Qwen3-Coder-Next (`qwen3-coder-next:q4_K_M`, 52 GB) was made for coding agents and has no thinking mode, so Qwen 4 did the same tests with its thinking switched off.
@@ -58,6 +66,18 @@ uv run python roles.py score
 uv run python overnight/suites.py score
 uv run python overnight/score_coder.py
 ```
+
+## Planning test
+
+`planning/` has two tests of planning, at high thinking and without tools. They also include Claude Opus 5.6, Claude Sonnet 5.6 and OpenAI Codex.
+
+| Test | Glimmer | Qwen 4 | Sonnet 5.6 | Opus 5.6 | Codex |
+|---|---|---|---|---|---|
+| Plan for a software project, average score of two plans and two judges | 48% | 45% | 84% | 85% | 74% |
+| Five schedules with fixed rules, limit of 32,000 tokens for the local models | 3 of 5 | 2 of 5 | 5 of 5 | 5 of 5 | 5 of 5 |
+
+- **Project plan:** `challenge.md` is the request, and `RUBRIC.md` has the 16 points and the predictions, which were written first. The judges, new sessions of Claude Opus 5.6 and OpenAI Codex, saw one plan at a time without a name (`judged/`).
+- **Schedules:** a solver found the best answer for each problem, and a program checked each plan against the rules. One problem has no solution, and the correct answer is to say so. The schedules that ended at the token limit ran again with 64,000 tokens (`results64/`).
 
 ## Run the tests again
 

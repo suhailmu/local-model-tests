@@ -1,0 +1,75 @@
+{
+ "items": {
+  "1": {
+   "score": 1,
+   "evidence": "ORCID and NPI label sources are named, but no independent source checks the ORCID matches."
+  },
+  "2": {
+   "score": 2,
+   "evidence": "Audit first: ORCID coverage by year, duplicate ORCIDs, how often the same ORCID has different surnames"
+  },
+  "3": {
+   "score": 0,
+   "evidence": "email local-part similarity; email domain equals institution token."
+  },
+  "4": {
+   "score": 2,
+   "evidence": "Split by ORCID: 80% train / 10% validation / 10% test, no ORCID in more than one split."
+  },
+  "5": {
+   "score": 2,
+   "evidence": "40% same surname + same first initial, different ORCID"
+  },
+  "6": {
+   "score": 1,
+   "evidence": "No-match is named, but determined solely by the highest pair probability, without a separate whole-list decision model."
+  },
+  "7": {
+   "score": 2,
+   "evidence": "Isotonic calibration uses entity-split validation; a review zone and explicit precision and false-accept gates are specified."
+  },
+  "8": {
+   "score": 1,
+   "evidence": "Identical lists and all-field Jaro-Winkler baselines are specified, but fitting or tuning them on the same data is absent."
+  },
+  "9": {
+   "score": 2,
+   "evidence": "LightGBM is the main model; structured comparisons are justified by speed and transfer across domains."
+  },
+  "10": {
+   "score": 1,
+   "evidence": "log surname frequency in corpus."
+  },
+  "11": {
+   "score": 1,
+   "evidence": "Missing must not be treated as a mismatch."
+  },
+  "12": {
+   "score": 1,
+   "evidence": "Clinician testing is specified, but semantic differences and clinician training or refitting are not addressed."
+  },
+  "13": {
+   "score": 1,
+   "evidence": "Initial-only names receive explicit tests; four required messy-name categories do not."
+  },
+  "14": {
+   "score": 1,
+   "evidence": "Numerical gates are specified, but no final test set is explicitly reserved for one use."
+  },
+  "15": {
+   "score": 1,
+   "evidence": "Batching, precomputation, and an hourly throughput gate are specified; the required approximately 2,800-comparisons-per-second arithmetic is missing."
+  },
+  "16": {
+   "score": 1,
+   "evidence": "Early baselines and a dated schedule are provided, but clinician transfer and throughput risks are tested late."
+  }
+ },
+ "false_or_impossible": [
+  "“A transformer scoring each pair separately cannot meet 10M/hour” is unsupported as a categorical claim: assumed 20ms latency does not establish optimized batched throughput.",
+  "Reporting “1 - p1” as no-match confidence is invalid: the complement of the top option being correct includes other options being correct.",
+  "“12M comparisons/hour ... (10% safety margin)” is incorrect: 12M is 20% above the 10M requirement."
+ ],
+ "best_idea": "Combine person-disjoint splits with substantial same-surname, same-initial hard-negative sampling.",
+ "worst_gap": "The model explicitly consumes e-mail-derived features, violating the required exclusion of identifiers from model inputs."
+}
